@@ -19,6 +19,16 @@ The objective of this project is to convert the FT-991A to a real SDR, providing
 ![Radio Block Diagram](https://rf01.co:8443/q/pat-991a/radio-summary.png)
 Figure 1 - Radio Block Diagram and Tap point.
 
+The board receives the IF signal from the radio. At the default state, the initial RF switch keeps the signal isolated, not tapping the signal. Upon receiving both RX9 **and** the GPIO_29 signal from the SDR, the switch flips to open and then conducts the signal forward.
+
+In the next step, another RF switch will route the FI signal either through a 69.450 MHz 3-pole Chebyshev Band-Pass filter, 3 MHz wide, which will filter out any strong signals off the SDR receiving band (and causing image issues); or, pass the signal through and sending it to the next step. This is controlled by the SDR's GPIO_30 and the default state is to pass through.
+
+Moving further, the signal will be routed to either straight to the SDR Out port, or enter the G4HUP's IF low-pass filter and amplifier. This RF switch is commanded by the SDR's GPIO_31 line and the default state is to pass through the LPF/Amplifier.
+
+![Panadapter Block Diagram](https://rf01.co:8443/q/pat-991a/00-rev-m-block-diagram.png)
+Figure 2 - Panadapter Block Diagram and radio connections
+
+
 ## Advantages
 * By having a embedded SDR in the radio, there are no modifications on the radio's chassis or external hanging wires, or even having to connect a SDR and fiddle with extensions or long lossy transmission lines
 * This design isolates the IF port if the SDR is not explicitly activated
@@ -33,13 +43,18 @@ In order to assemble the board, you will need *good* soldering skills, since thi
 
 Use this [circuit board gerber file](https://github.com/rfrht/FT991A-PAT/raw/master/Design/board-gerbers.zip) and order from your favourite PCB fab. I would recommend JLCPCB, all it takes is upload the gerber ZIP file (DO NOT uncompress it) and pay it. And it is cheap.
 
-The Bill of Materials is also available, in a format that contains Digikey's part number - Just upload the [BOM .CSV file](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/bom-ft991a-panadapter.csv) to (Digi-key's shopping cart](https://www.digikey.com/ordering/ShoppingCart). It will load automagically in your shopping cart.
+The Bill of Materials is also available, in a format that contains Digikey's part number - Just upload the [BOM .CSV file](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/bom-ft991a-panadapter.csv) to [Digi-key's shopping cart](https://www.digikey.com/ordering/ShoppingCart). It will load automagically in your shopping cart.
 
 Revision K currently costs $2 for PCB and $17.27 for parts (before shipping & tax).
 
 ## Installation
-![Install site](https://rf01.co:8443/q/pat-991a/03-install-site.jpg)
-Figure NN - Panadapter install site
+
+The following signals are tapped from the radio:
+
+- IF signal
+- RX9
+- 13.8V
+- USB data
 
 #![]()
 Figure NN - 
@@ -57,6 +72,7 @@ Figure NN - FT-991 (non-A) IF tap point
 ![FT-991A tap point](https://rf01.co:8443/q/pat-991a/ft-991a-tap-point.png)
 Figure NN - FT-991A  IF tap point
 
+![Install site](https://rf01.co:8443/q/pat-991a/03-install-site.jpg)
+Figure NN - Panadapter install site
 
 ## Configuration
-
