@@ -39,7 +39,7 @@ Figure 2 - Panadapter Block Diagram and radio connections
 * You have access to both HF and VHF/UHF bands just by selecting the band of interest in the radio
 
 ## Building the board
-In order to assemble the board, you will need *good* soldering skills, since this is a 100% SMD board and some footprints are really challenging, such as the PE4259 RF switch, the AND gate or even the tiny 0805-sized inductors.
+In order to assemble the board, you will need *good* soldering skills, since this is a [small](https://rf01.co:8443/q/pat-991a/02-pat-scale.jpg), 100% SMD board and some footprints are really challenging, such as the PE4259 RF switch, the AND gate or even the tiny 0805-sized inductors.
 
 Use this [circuit board gerber file](https://github.com/rfrht/FT991A-PAT/raw/master/Design/board-gerbers.zip) and order from your favourite PCB fab. I would recommend JLCPCB, all it takes is upload the gerber ZIP file (DO NOT uncompress it) and pay it. And it is cheap.
 
@@ -67,12 +67,24 @@ Figure NN -
 Figure NN - RX9 signal tap location
 
 ![FT-991 tap point](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/ft-991-tap-point.png)
-Figure NN - FT-991 (non-A) IF tap point
+Figure NN - FT-991 (non-A) IF tap point schematic
 
-![FT-991A tap point](https://rf01.co:8443/q/pat-991a/ft-991a-tap-point.png)
-Figure NN - FT-991A  IF tap point
+![FT-991A tap point schematic](https://rf01.co:8443/q/pat-991a/ft-991a-tap-point.png)
+Figure NN - FT-991A IF tap point schematic
+
+![FT-991A tap point](https://rf01.co:8443/q/pat-991a/06-mu-if-tap-usb-chip.jpg)
+Figure NN - FT-991A  IF tap point (see marking J26)
 
 ![Install site](https://rf01.co:8443/q/pat-991a/03-install-site.jpg)
 Figure NN - Panadapter install site
 
+![USB Controller pinout](https://rf01.co:8443/q/pat-991a/13-usb-controller.jpg)
+Figure NN - USB Controller pins of interest
+
 ## Configuration
+I am using HDSDR with OmniRig control. A few configurations has to be done:
+
+* OmniRig
+* Miscellaneous config
+* latency
+* SSB offset
