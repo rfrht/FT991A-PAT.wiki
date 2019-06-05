@@ -37,6 +37,7 @@ Figure 2 - Panadapter Block Diagram and radio connections
 * SDRs has no filtering, since it is manufactured to accept the whole spectrum, and suffers chronically with strong signal images. By
 * You do not need to use external clumsy antenna switches to your SDR
 * You have access to both HF and VHF/UHF bands just by selecting the band of interest in the radio
+* Takes full advantage of the [FT-991/A input band filter](/filters)
 
 ## Building the board
 In order to assemble the board, you will need *good* soldering skills, since this is a [small](https://rf01.co:8443/q/pat-991a/02-pat-scale.jpg), 100% SMD board and some footprints are really challenging, such as the PE4259 RF switch, the AND gate or even the tiny 0805-sized inductors.
