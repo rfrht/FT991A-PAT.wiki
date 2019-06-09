@@ -92,4 +92,7 @@ I am using HDSDR with OmniRig control. A few configurations has to be done:
 * SSB offset
 
 ![SSB offset](https://rf01.co:8443/q/pat-991a/17-offsets.png)
+
 Figure NN - HDSDR SSB Offsets
+
+## [Directly tuning the IF frequency]
