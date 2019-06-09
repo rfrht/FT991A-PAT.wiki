@@ -95,4 +95,4 @@ I am using HDSDR with OmniRig control. A few configurations has to be done:
 
 Figure NN - HDSDR SSB Offsets
 
-## [Directly tuning the IF frequency]
+## [Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
