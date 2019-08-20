@@ -8,3 +8,7 @@ No extra external wires, ports or drilling holes in the radio.
 There's a RF switch that either connects the IF tap to the amplifier, or grounds the amplifier. The default state is to ground the amplifier.
 
 In order to control any potential radio disturbance, the board is only powered when the USB port is connected to a PC. Otherwise, the board quiesce.
+
+![Panadapter Block Diagram](https://rf01.co:8443/q/pat-991a/00-rev-m-block-diagram.png)
+
+*Panadapter Block Diagram and radio connections*
