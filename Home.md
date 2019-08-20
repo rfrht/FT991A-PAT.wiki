@@ -9,10 +9,12 @@ This Wiki aims to document the PY2RAF's reinvent of G4HUP's (SK, RIP) Panadapter
 
 ## [04 - Building the Board](https://github.com/rfrht/FT991A-PAT/wiki/building-the-board)
 
-## [05 - Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation)
+## [05 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
 
-## [06 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
+## [06 - Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation)
 
-## [07 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
+## [07 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
+
+## [08 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
 
 ## [Appendix - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
