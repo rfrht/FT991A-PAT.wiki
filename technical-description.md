@@ -7,6 +7,10 @@ The objective of this project is to convert the FT-991A to a real SDR, providing
 
 In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` with a `USB2514BI` USB hub, in order to get another extra USB port to connect the SDR. Read more in [Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation).
 
+![Radio USB bus Enumeration](https://rf01.co:8443/q/pat-991a/usb-bus.png)
+
+*USB Enumeration of the Radio containing the Panadapter*
+
 The board has provisions to only tap the signal with both a user control (a GPIO signal from the SDR) **and** when the radio is not transmitting, using the RX9 signal from the Radio. You can work around it and apply a 2 ~ 5 V to the `RX_EN` line, and 9V to the `RX9` line.
 
 The IF signal is tapped on the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters (which would limit the bandwidth to a few kHz):
