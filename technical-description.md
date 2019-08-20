@@ -1,4 +1,4 @@
-## Technical Description
+# Technical Description
 The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency, taking advantage of the radio's pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters, along providing a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of other bands.
 
 ![Panadapter Block Diagram](https://rf01.co:8443/q/pat-991a/00-rev-m-block-diagram.png)
@@ -28,3 +28,5 @@ In the next step, another RF switch will route the IF signal either straight out
 *3 MHz-wide Band-Pass Filter centred at 69.450 MHz Band-Pass filter*
 
 In this last step, the signal will either enter a Low Noise Amplifier (default state) or else forwarded unamplified to the `SDR OUT` port. This RF switch is commanded by the SDR's `GPIO_31` line and the default state is to pass through the LPF/Amplifier. 
+
+## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
