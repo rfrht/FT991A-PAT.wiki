@@ -26,7 +26,7 @@ You WON'T want to run a cable straight off the new hub leads - These are **tiny*
 
 Instead, run a thin wire from each lead of interest and glue it on top of the chip. See below:
 
-![Chip lead terminals](https://rf01.co:8443/q/pat-991a/13-usb-controller.jpg)
+![Chip lead terminals](https://rf01.co:8443/q/pat-991a/replaced-usb-hub.jpg)
 *USB Controller and lead terminals - Hub Port 04*
 
 From here, make sure to **anchor** a thin wire somewhere else in the radio, so it **won't move** when you solder, move or work the cable's other side.
