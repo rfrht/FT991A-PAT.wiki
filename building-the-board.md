@@ -15,4 +15,4 @@ Last but not least, after finishing the board, do not skip the obvious testing: 
 
 Do yourself this favour.
 
-## [05 - Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation)
+## [05 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
