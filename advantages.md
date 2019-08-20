@@ -1,0 +1,9 @@
+## Advantages
+* By having a embedded SDR in the radio, there are no modifications on the radio's chassis or external hanging wires, or even having to connect a SDR and fiddle with extensions or long lossy transmission lines
+* This design isolates the IF port if the SDR is not explicitly activated
+* There are provisions to isolate the IF tap and ground the SDR when the radio is transmitting
+* This design powers off the amplifier and the SDR when the USB port is not connected, keeping disturbance at a minimum
+* SDRs has no filtering, since it is manufactured to accept the whole spectrum, and suffers chronically with strong signal images. By
+* You do not need to use external clumsy antenna switches to your SDR
+* You have access to both HF and VHF/UHF bands just by selecting the band of interest in the radio
+* Takes full advantage of the [FT-991/A input band filter](/rfrht/FT991A-PAT/wiki/FT-991---FT-991A-HF-VHF-UHF-RX-Filters)
