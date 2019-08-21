@@ -96,6 +96,18 @@ Route the GPIO cable and connect the respective GPIO cables to the `RX_EN`, `BPF
 
 *Panadapter install site*
 
----
+### It's DONE!
+Check and re-check every connection. If you have any questions, file a Github issue or contact me (I'm good on QRZ.com).
+
+At this point, you have completed the journey and (*should have*) a working Panadapter in your radio! \o/
+
+I'm positive that you did the obvious tests, dry runs and is now ready to turn on the radio, no magic smoke will come out of it and this is what will happen when you plug the USB port to your computer:
+
+![Radio USB bus Enumeration](https://rf01.co:8443/q/pat-991a/usb-bus.png)
+
+*USB Enumeration of the Radio containing the Panadapter*
+
+In order to see this tree, open the `Device Manager`, select `View` and select `Devices by connection`.
+Navigate the device tree to find the devices.
 
 ## [07 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
