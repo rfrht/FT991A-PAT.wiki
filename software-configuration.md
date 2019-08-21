@@ -1,10 +1,44 @@
-## Software Configuration
-I am using HDSDR with OmniRig control. A few configurations has to be done:
+# Software Configuration
+In my setup, I use the HDSDR SDR Software, [RTL-SDR ExtIO](https://www.youtube.com/watch?v=fVT5RwDCwLA) and OmniRig.
 
-* OmniRig
-* Miscellaneous config
-* latency
-* SSB offset
+The following configurations were made:
 
-![SSB offset](https://rf01.co:8443/q/pat-991a/17-offsets.png)
-HDSDR SSB Offsets
+## OmniRig setup
+
+Replace the `Port` with your own Radio port. Find out in Windows Device Manager.
+
+![OmniRig setup](https://rf01.co:8443/q/pat-991a/hdsdr-omnirig.png)
+
+*OmniRig setup*
+
+## Front-End configuration
+
+![SDR IF Configuration](https://rf01.co:8443/q/pat-991a/hdsdr-front-end.png)
+
+*HDSDR Front-End IF, tuning and offset configuration*
+
+## I/Q reversion
+
+When the signal is converted to the IF, there is a (beautiful article warning) [Spectral Inversion](https://www.dsprelated.com/showarticle/51.php). Configure HDSDR to act properly and get the spectrum in the right direction:
+
+![I/Q re-invert](https://rf01.co:8443/q/pat-991a/hdsdr-i-q.png)
+
+*I/Q re-invertion settings*
+
+## HDSDR OmniRig
+Enable HDSDR to use OmniRig for frequency and mode control via the CAT port
+
+![HDSDR OmniRig settings](https://rf01.co:8443/q/pat-991a/hdsdr-omnirig-settings.png)
+
+*HDSDR OmniRig settings*
+
+## Mouse wheel
+
+![HDSDR Mouse Wheel Config](https://rf01.co:8443/q/pat-991a/hdsdr-wheel.png)
+
+*Mouse wheel configuration for proper tuning*
+
+## That's all, folks!
+
+
+## [08 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
