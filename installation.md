@@ -20,9 +20,14 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 *FT-991/A 13.8V tap point*
 
 ### 5 V
-![FT-991/A 5V tap point](https://rf01.co:8443/q/pat-991a/5v.jpg)
+![FT-991/A 5V connector](https://rf01.co:8443/q/pat-991a/5v-tap-point-board.jpg)
 
-*FT-991/A 5V tap point*
+*FT-991/A 5V connector - Third lead from bottom to top*
+
+![FT-991/A 5V tap point](https://rf01.co:8443/q/pat-991a/5v-tap-point-schema.png)
+
+*FT-991/A 5V tap point - Use the solder pad Test Point*
+
 
 ### RX9
 ![FT-991/A RX9 tap point ](https://rf01.co:8443/q/pat-991a/14-rx9-tap.jpg)
