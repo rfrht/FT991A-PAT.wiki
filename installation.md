@@ -1,34 +1,96 @@
-## Installation
+# Install
 
-The following signals are tapped from the radio:
+First, prepare the tap of signals of interest coming from the radio. We will tap, namely:
 
 - IF signal
-- RX9
-- 13.8V
 - USB data
+- * RX9
+- * 5V
+- * 13.8V
+
+The signals requiring board soldering are marked with a white dot.
+
+## Preparing Voltage and RX9 terminals.
+As these signals does not require any special filtering, use a Female Jumper Cable terminal.
+
+
+### 13.8 V
+![FT-991/A 13.8V tap point](https://rf01.co:8443/q/pat-991a/16-13.8v.jpg)
+
+*FT-991/A 13.8V tap point*
+
+### 5 V
+![FT-991/A 5V tap point](https://rf01.co:8443/q/pat-991a/5v.jpg)
+
+*FT-991/A 5V tap point*
+
+### RX9
+![FT-991/A RX9 tap point ](https://rf01.co:8443/q/pat-991a/14-rx9-tap.jpg)
+
+*RX9 signal tap location*
+
+### FT-991 IF
+If using a FT-991 (non-A), you will also need to tap the signal using solder. Do it properly. Use a coax cable, be sure to ground it and tap the signal as per below schematic:
 
 ![FT-991 tap point](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/ft-991-tap-point.png)
-Figure NN - FT-991 (non-A) IF tap point schematic
 
-![FT-991A tap point schematic](https://rf01.co:8443/q/pat-991a/ft-991a-tap-point.png)
-Figure NN - FT-991A IF tap point (schematic)
+FT-991 (non-A) IF tap point schematic
+
+### FT-991A IF
+If you own a A model, then just plug a U.FL coax cable to the Scope unit port (`J26`):
 
 ![FT-991A tap point](https://rf01.co:8443/q/pat-991a/15-if-tap.jpg)
-Figure NN - FT-991A IF tap point (see marking J26)
 
-![FT-991A 13.8V tap point](https://rf01.co:8443/q/pat-991a/16-13.8v.jpg)
-Figure NN - FT-991A 13.8V tap point
+*FT-991A IF tap point*
 
-![RX9 tap point Schematic](https://rf01.co:8443/q/pat-991a/rx9-tap.png)
+### SDR
+The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB and SMA connector. You will need to strip it out entirely and get to the bare board.
 
-Figure NN - RX9 signal tap location (Schematic)
+* Solder a rather long (~15 cm) coax cable terminated with a U.FL connector where it had a SMA connector.
 
-![RX9 tap point ](https://rf01.co:8443/q/pat-991a/14-rx9-tap.jpg)
-Figure NN - RX9 signal tap location
+![RTL-SDR comparison](https://rf01.co:8443/q/pat-991a/12-sdr.jpg)
 
-![USB Controller pinout](https://rf01.co:8443/q/pat-991a/13-usb-controller.jpg)
-Figure NN - USB Controller pins of interest
+*RTL-SDR Comparison. Yup, the coax soldering is horrid. Fortunately, Yvo reworked and did a decent and good one.* 
 
+* Take a decently shielded USB cable and use it to solder its four leads to the GPIO ports. Solder the braid to some GND pad in the board. Notice the color sequence and the GPIO numbers!
 
+![RTL-SDR comparison](https://rf01.co:8443/q/pat-991a/sdr-gpio.jpg)
+
+*GPIO soldering* 
+
+* Take another string of the USB cable and solder the connector where it used to have a USB connector. Solder only the white (USBDP), green (USBDM) and the shield. Leave black and red unused. Leave the gun. Take the cannoli.
+
+* Solder a male Jumper Cable Connector to the +5V lead.
+
+* Solder a thick cable to some large ground pad in the SDR (hint: The holes where the USB connector were soldered).
+
+Use some Kapton tape to isolate your SDR (it would be a nice touch to leave the borders exposed, because they are ground planes) and wrap your dongle with copper tape. You should have something like this:
+
+![RTL-SDR ready for storage](https://rf01.co:8443/q/pat-991a/sdr-connections.jpg)
+
+*RTL-SDR with the needed connections*
+
+### Connecting
+Now it is only (grins) matter of connecting everything together.
+
+Mount back the SCP Unit. Do *not* connect the IF in back to the J26.
+
+Connect Main Unit's IF tap to the panadapter `IF IN` connector.
+Connect the SCP unit `IF` signal to the `SCP OUT` connector on the Panadapter.
+Connect the 13.8V line to the female connector.
+
+The SDR rest nicely near the front panel.
+
+Put the SDR at the desired position. Connect to the nearby 5V line.
+Unscrew a bit the nearby Main Unit screw and screw the GND cable to this screw, in order to secure a good ground connection.
+Route the IF signal coax following the ATU unit to the panadapter board.
+Route the GPIO cable and connect the respective GPIO cables to the `RX_EN`, `BPF` and `BYPASS` pads 
+
+---
 ![Install site](https://rf01.co:8443/q/pat-991a/03-install-site.jpg)
-Figure NN - Panadapter install site
+
+*Panadapter install site*
+
+---
+
+## [07 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
