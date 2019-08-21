@@ -1,5 +1,5 @@
 ﻿# Introduction
-This Wiki aims to document the PY2RAF's reinvent of G4HUP's (SK, RIP) Panadapter board, using the nifty [OE2DOR](https://github.com/Lightning1984/FT991A-PAT) design, tailored for a FT-991/A Transceiver.
+This Wiki aims to document the PY2RAF's reinvent of G4HUP's (SK, RIP) Panadapter board, using the nifty [OE2DOR](https://github.com/Lightning1984/FT991A-PAT) design, tailored for a FT-991/A Transceiver featuring a few extra nice hacks.
 
 ## [01 - Project Overview](https://github.com/rfrht/FT991A-PAT/wiki/project-overview)
 
@@ -11,7 +11,7 @@ This Wiki aims to document the PY2RAF's reinvent of G4HUP's (SK, RIP) Panadapter
 
 ## [05 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
 
-## [06 - Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation)
+## [06 - Install](https://github.com/rfrht/FT991A-PAT/wiki/installation)
 
 ## [07 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
 
