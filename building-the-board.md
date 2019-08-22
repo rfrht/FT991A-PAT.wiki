@@ -23,4 +23,15 @@ Last but not least, after finishing the board, do not skip the obvious testing: 
 
 Do yourself this favour.
 
+## Finished board
+
+![Revision N fully assembled board - bottom side](https://rf01.co:8443/q/pat-991a/assembled-board-bottom.jpg)
+
+*Revision N fully assembled board - bottom side*
+
+![Revision N fully assembled board - top side](https://rf01.co:8443/q/pat-991a/assembled-board-top.jpg)
+
+*Revision N fully assembled board - top side*
+
+
 ## [05 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
