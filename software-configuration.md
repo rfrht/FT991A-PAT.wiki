@@ -41,4 +41,4 @@ Enable HDSDR to use OmniRig for frequency and mode control via the CAT port
 ## That's all, folks!
 
 
-## [08 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
+## [09 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
