@@ -92,7 +92,7 @@ Route the IF signal coax following the ATU unit to the panadapter board.
 Route the GPIO cable and connect the respective GPIO cables to the `RX_EN`, `BPF` and `BYPASS` pads 
 
 ---
-![Install site](https://rf01.co:8443/q/pat-991a/03-install-site.jpg)
+![Install site](https://rf01.co:8443/q/pat-991a/panadapter-installed.jpg)
 
 *Panadapter install site*
 
