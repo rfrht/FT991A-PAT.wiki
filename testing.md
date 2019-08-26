@@ -20,7 +20,7 @@ This is the gain figure from Revision I board, using [J310](https://www.digikey.
 
 ### Band-Pass Filter
 
-From versions L onwards, I moved to a selectable (`off` by default) touted 3 MHz-wide centered in 69.450 MHz band-pass filter. However, while the [filter design looked good in theory](https://rf01.co:8443/q/pat-991a/cheb-69450.png), well, it was not so cool on the board. Actually, it was a heck of a insertion loss:
+From versions L onwards, I moved to a selectable (`off` by default) touted 3 MHz-wide centered in 69.450 MHz band-pass filter. However, while the [filter design looked good in theory](https://rf01.co:8443/q/pat-991a/cheb-69450.png), well, it was not so cool on the board. Actually, it was a heck of a signal blocker:
 
 ![69.450 MHz 3 MHZ wide BPF](https://rf01.co:8443/q/pat-991a/69.450-mhz-bpf.png)
 
