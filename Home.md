@@ -1,6 +1,8 @@
 ﻿# Introduction
 This Wiki aims to document the PY2RAF's reinvent of G4HUP's (SK, RIP) Panadapter board, using the nifty [OE2DOR](https://github.com/Lightning1984/FT991A-PAT) design, tailored for a FT-991/A Transceiver featuring a few extra nice hacks.
 
+Check the [video](https://people.redhat.com/rfreire/panadapter-final-test.mov) for a glance of the final version working.
+
 ## [01 - Project Overview](https://github.com/rfrht/FT991A-PAT/wiki/project-overview)
 
 ## [02 - Technical Details](https://github.com/rfrht/FT991A-PAT/wiki/technical-description)
