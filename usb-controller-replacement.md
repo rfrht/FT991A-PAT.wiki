@@ -19,7 +19,7 @@ First of all, you will need to remove remove the radio's `SCP Unit`. Carefully d
 
 With the hot air, the IC is replaced in less than 5 minutes. Remember that this is a ESD-sensitive device and special precautions should be taken in order to avoid device damage.
 
-![USB Controller](https://rf01.co:8443/q/pat-991a/13-usb-controller.jpg)
+![USB Controller](https://rf01.co:8443/q/pat-991a/13-usb-controller-pins.jpg)
 
 *USB Controller and pins of interest - Hub Port 03*
 
