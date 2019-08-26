@@ -2,6 +2,7 @@
 
 This board would not be possible with the help of many GREAT persons. A special thank you for:
 
+* My loving Wife and Daughter, for their patience during my long hours streak trying to figure this out;
 * [Gordon Hudson (AD5GG)](https://www.qrz.com/db/AD5GG) for his invaluable and experienced opinions on my *endless* (and a few stupid) questions
 * [Hugo Marçal (PY2UGO)](https://www.qrz.com/db/PY2UGO) for his patience, friendship, availability, opinions and ninja trick bag
 * [Yvo Muniz](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid) for his patience, ninja soldering skills and keeping my radio in great shape
