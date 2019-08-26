@@ -21,12 +21,8 @@ The IF signal is tapped on the Scope Unit output (right after the RF switch prio
 
 The board receives the IF signal from the radio. At the default state, the initial RF switch keeps the signal isolated, not tapping the signal. Upon receiving both `RX9` **and** the `GPIO_29` signal from the SDR, the switch flips to open and then conducts the IF signal forward in the board.
 
-In the next step, another RF switch will route the IF signal either straight out to the next step (default state) or route it through a 69.450 MHz 3-pole Chebyshev Band-Pass filter, 3 MHz wide, which will filter out any strong signals off the SDR receiving band (and causing image issues). This is controlled by the SDR's `GPIO_30` signal and the default state is to pass through.
+~~In the next step, another RF switch will route the IF signal either straight out to the next step (default state) or route it through a 69.450 MHz 3-pole Chebyshev Band-Pass filter, 3 MHz wide, which will filter out any strong signals off the SDR receiving band (and causing image issues). This is controlled by the SDR's `GPIO_30` signal and the default state is to pass through.~~
 
-![3 MHz-wide centred at 69.450 MHz Band-Pass filter](https://rf01.co:8443/q/pat-991a/cheb-69450.png)
-
-*3 MHz-wide Band-Pass Filter centred at 69.450 MHz Band-Pass filter*
-
-In this last step, the signal will either enter a Low Noise Amplifier (default state) or else forwarded unamplified to the `SDR OUT` port. This RF switch is commanded by the SDR's `GPIO_31` line and the default state is to pass through the LPF/Amplifier. 
+In this last step, the signal will either enter a Low Noise Amplifier (default state) or else forwarded unamplified to the `SDR OUT` port. This RF switch is commanded by the SDR's `GPIO_31` line and the default state is to pass through the Amplifier. 
 
 ## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
