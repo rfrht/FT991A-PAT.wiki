@@ -4,7 +4,7 @@
 * There are provisions to isolate the IF tap and ground the SDR when the radio is transmitting
 * This design powers off the amplifier when the USB port is not connected, keeping disturbance at a minimum
 * Avoiding potential ground loops
-* SDRs has no filtering, since it is manufactured to accept the whole spectrum, and suffers chronically with strong signal images. By taking advantage of the transceiver's preselector filters and the board's band-pass filter, you can get a cleaner spectrum output.
+* SDRs has no filtering, since it is manufactured to accept the whole spectrum, and suffers chronically with strong signal images. By taking advantage of the transceiver's preselector filters you can get a cleaner spectrum output.
 * You do not need to use external clumsy antenna switches to your radio / SDR
 * You have access to HF, VHF and UHF bands just by selecting the band of interest in the radio
 * Takes full advantage of the [FT-991/A input band filter](/rfrht/FT991A-PAT/wiki/FT-991---FT-991A-HF-VHF-UHF-RX-Filters)
