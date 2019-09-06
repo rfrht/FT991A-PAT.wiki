@@ -1,5 +1,5 @@
 # Technical Description
-The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency, taking advantage of the radio's pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters, along providing a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of other bands.
+The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency, taking advantage of the radio's pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters, along providing a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of other bands. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
 
 ![Panadapter Block Diagram](https://rf01.co:8443/q/pat-991a/00-rev-m-block-diagram.png)
 
