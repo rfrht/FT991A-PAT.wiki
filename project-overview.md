@@ -9,7 +9,7 @@ There's a RF switch that either connects the IF tap to the amplifier, or grounds
 
 There's also a bypass switch that will move forward the signal straight from the IF tap to the SDR port, without any preamp.
 
-![Panadapter Block Diagram](https://rf01.co:8443/q/pat-991a/00-rev-m-block-diagram.png)
+![Panadapter Block Diagram](https://rf01.org:8443/q/pat-991a/00-rev-m-block-diagram.png)
 
 *Panadapter Block Diagram and radio connections*
 
