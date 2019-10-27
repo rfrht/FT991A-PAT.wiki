@@ -20,7 +20,7 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 *FT-991/A 13.8V tap point*
 
 ### 5 V
-![FT-991/A 5V connector](https://rf01.org:8443/q/pat-991a/5v-tap-point-board.jpg)
+![FT-991/A 5V connector](https://rf01.org:8443/q/aa-pat-991a/aa-5v-tap-point-board.jpg)
 
 *FT-991/A 5V connector - Third lead from bottom to top*
 
@@ -30,7 +30,7 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 
 
 ### RX9
-![FT-991/A RX9 tap point ](https://rf01.org:8443/q/pat-991a/14-rx9-tap.jpg)
+![FT-991/A RX9 tap point ](https://rf01.org:8443/q/pat-991a/15-rx9-tap.jpg)
 
 *RX9 signal tap location*
 
@@ -53,7 +53,7 @@ The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB an
 
 * Solder a rather long (~15 cm) coax cable terminated with a U.FL connector where it had a SMA connector.
 
-![RTL-SDR comparison](https://rf01.org:8443/q/pat-991a/12-sdr.jpg)
+![RTL-SDR comparison](https://rf01.org:8443/q/pat-991a/aa-sdr.jpg)
 
 *RTL-SDR Comparison. Yup, the coax soldering is horrid. Fortunately, Yvo reworked and did a decent and good one.* 
 
