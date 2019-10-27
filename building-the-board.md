@@ -6,15 +6,15 @@ The Bill of Materials is provided in a format that contains Digikey's part numbe
 
 Revision N currently costs $2 for PCB and around $20 for parts (before shipping & tax).
 
-![Revision N unpopulated board - top side](https://rf01.co:8443/q/pat-991a/unpopulated-board-top.jpg)
+![Revision N unpopulated board - top side](https://rf01.org:8443/q/pat-991a/unpopulated-board-top.jpg)
 
 *Revision N unpopulated board - top side*
 
-![Revision N unpopulated board - bottom side](https://rf01.co:8443/q/pat-991a/unpopulated-board-bottom.jpg)
+![Revision N unpopulated board - bottom side](https://rf01.org:8443/q/pat-991a/unpopulated-board-bottom.jpg)
 
 *Revision N unpopulated board - bottom side*
 
-In order to assemble the board, you will need **good** soldering skills and a steady hand, since this is a [small](https://rf01.co:8443/q/pat-991a/02-pat-scale.jpg), 100% SMD board and some footprints are really challenging, such as the PE4259 RF switch, the AND gate or even the tiny 0805-sized inductors. If you don't have a professional solder station with a thin tip, you could resort to a USB Soldering Iron, powered by a Power Bank. Yup, it works!
+In order to assemble the board, you will need **good** soldering skills and a steady hand, since this is a [small](https://rf01.org:8443/q/pat-991a/02-pat-scale.jpg), 100% SMD board and some footprints are really challenging, such as the PE4259 RF switch, the AND gate or even the tiny 0805-sized inductors. If you don't have a professional solder station with a thin tip, you could resort to a USB Soldering Iron, powered by a Power Bank. Yup, it works!
 Estimated effort: Around 1h-1h30 to solder the entire board.
 
 Some devices (all Q and D devices) are ESD-sensitive. So ensure that you have countermeasures against it, especially in low humidity environments.
@@ -25,11 +25,11 @@ Do yourself this favour.
 
 ## Finished board
 
-![Revision N fully assembled board - bottom side](https://rf01.co:8443/q/pat-991a/assembled-board-bottom.jpg)
+![Revision N fully assembled board - bottom side](https://rf01.org:8443/q/pat-991a/assembled-board-bottom.jpg)
 
 *Revision N fully assembled board - bottom side*
 
-![Revision N fully assembled board - top side](https://rf01.co:8443/q/pat-991a/assembled-board-top.jpg)
+![Revision N fully assembled board - top side](https://rf01.org:8443/q/pat-991a/assembled-board-top.jpg)
 
 *Revision N fully assembled board - top side*
 
