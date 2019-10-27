@@ -15,22 +15,22 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 
 
 ### 13.8 V
-![FT-991/A 13.8V tap point](https://rf01.co:8443/q/pat-991a/16-13.8v.jpg)
+![FT-991/A 13.8V tap point](https://rf01.org:8443/q/pat-991a/16-13.8v.jpg)
 
 *FT-991/A 13.8V tap point*
 
 ### 5 V
-![FT-991/A 5V connector](https://rf01.co:8443/q/pat-991a/5v-tap-point-board.jpg)
+![FT-991/A 5V connector](https://rf01.org:8443/q/pat-991a/5v-tap-point-board.jpg)
 
 *FT-991/A 5V connector - Third lead from bottom to top*
 
-![FT-991/A 5V tap point](https://rf01.co:8443/q/pat-991a/5v-tap-point-schema.png)
+![FT-991/A 5V tap point](https://rf01.org:8443/q/pat-991a/5v-tap-point-schema.jpg)
 
 *FT-991/A 5V tap point - Use the solder pad Test Point*
 
 
 ### RX9
-![FT-991/A RX9 tap point ](https://rf01.co:8443/q/pat-991a/14-rx9-tap.jpg)
+![FT-991/A RX9 tap point ](https://rf01.org:8443/q/pat-991a/14-rx9-tap.jpg)
 
 *RX9 signal tap location*
 
@@ -44,7 +44,7 @@ FT-991 (non-A) IF tap point schematic
 ### FT-991A IF
 If you own a A model, then just plug a U.FL coax cable to the Scope unit port (`J26`):
 
-![FT-991A tap point](https://rf01.co:8443/q/pat-991a/15-if-tap.jpg)
+![FT-991A tap point](https://rf01.org:8443/q/pat-991a/15-if-tap.jpg)
 
 *FT-991A IF tap point*
 
@@ -53,13 +53,13 @@ The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB an
 
 * Solder a rather long (~15 cm) coax cable terminated with a U.FL connector where it had a SMA connector.
 
-![RTL-SDR comparison](https://rf01.co:8443/q/pat-991a/12-sdr.jpg)
+![RTL-SDR comparison](https://rf01.org:8443/q/pat-991a/12-sdr.jpg)
 
 *RTL-SDR Comparison. Yup, the coax soldering is horrid. Fortunately, Yvo reworked and did a decent and good one.* 
 
 * Take a decently shielded USB cable and use it to solder its four leads to the GPIO ports. Solder the braid to some GND pad in the board. Notice the color sequence and the GPIO numbers!
 
-![RTL-SDR comparison](https://rf01.co:8443/q/pat-991a/sdr-gpio.jpg)
+![RTL-SDR comparison](https://rf01.org:8443/q/pat-991a/sdr-gpio.jpg)
 
 *GPIO soldering* 
 
@@ -71,7 +71,7 @@ The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB an
 
 Use some Kapton tape to isolate your SDR (it would be a nice touch to leave the borders exposed, because they are ground planes) and wrap your dongle with copper tape. You should have something like this:
 
-![RTL-SDR ready for storage](https://rf01.co:8443/q/pat-991a/sdr-connections.jpg)
+![RTL-SDR ready for storage](https://rf01.org:8443/q/pat-991a/sdr-connections.jpg)
 
 *RTL-SDR with the needed connections*
 
@@ -92,7 +92,7 @@ Route the IF signal coax following the ATU unit to the panadapter board.
 Route the GPIO cable and connect the respective GPIO cables to the `RX_EN`, `BPF` and `BYPASS` pads 
 
 ---
-![Install site](https://rf01.co:8443/q/pat-991a/panadapter-installed.jpg)
+![Install site](https://rf01.org:8443/q/pat-991a/panadapter-installed.jpg)
 
 *Panadapter install site*
 
@@ -103,7 +103,7 @@ At this point, you have completed the journey and (*should have*) a working Pana
 
 I'm positive that you did the obvious tests, dry runs and is now ready to turn on the radio, no magic smoke will come out of it and this is what will happen when you plug the USB port to your computer:
 
-![Radio USB bus Enumeration](https://rf01.co:8443/q/pat-991a/usb-bus.png)
+![Radio USB bus Enumeration](https://rf01.org:8443/q/pat-991a/usb-bus.png)
 
 *USB Enumeration of the Radio containing the Panadapter*
 
