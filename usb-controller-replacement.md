@@ -13,13 +13,13 @@ First of all, you will need to remove remove the radio's `SCP Unit`. Carefully d
 
 *Note*. The Radio can work normally without the SCP Unit, in case you need for some test.
 
-![FT-991A Scope Unit](https://rf01.co:8443/q/pat-991a/05-if-scp.jpg)
+![FT-991A Scope Unit](https://rf01.org:8443/q/pat-991a/05-if-scp.jpg)
 
 *FT-991A SCP Unit*
 
 With the hot air, the IC is replaced in less than 5 minutes. Remember that this is a ESD-sensitive device and special precautions should be taken in order to avoid device damage.
 
-![USB Controller](https://rf01.co:8443/q/pat-991a/13-usb-controller-pins.jpg)
+![USB Controller](https://rf01.org:8443/q/pat-991a/13-usb-controller-pins.jpg)
 
 *USB Controller and pins of interest - Hub Port 03*
 
@@ -28,7 +28,7 @@ You WON'T want to run a cable straight off the new hub leads - These are **tiny*
 
 Instead, run a thin wire from each lead of interest and glue it on top of the chip. See below:
 
-![Chip lead terminals](https://rf01.co:8443/q/pat-991a/replaced-usb-hub.jpg)
+![Chip lead terminals](https://rf01.org:8443/q/pat-991a/replaced-usb-hub.jpg)
 
 *USB Controller and lead terminals - Hub Port 04*
 
