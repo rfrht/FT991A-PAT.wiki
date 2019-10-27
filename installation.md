@@ -20,7 +20,7 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 *FT-991/A 13.8V tap point*
 
 ### 5 V
-![FT-991/A 5V connector](https://rf01.org:8443/q/aa-pat-991a/aa-5v-tap-point-board.jpg)
+![FT-991/A 5V connector](https://rf01.org:8443/q/pat-991a/aa-5v-tap-point-board.jpg)
 
 *FT-991/A 5V connector - Third lead from bottom to top*
 
