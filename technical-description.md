@@ -1,13 +1,13 @@
 # Technical Description
 The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency, taking advantage of the radio's pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters, along providing a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of other bands. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
 
-![Panadapter Block Diagram](https://rf01.co:8443/q/pat-991a/00-rev-m-block-diagram.png)
+![Panadapter Block Diagram](https://rf01.org:8443/q/pat-991a/00-rev-m-block-diagram.png)
 
 *Panadapter Block Diagram and radio connections*
 
 In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` with a `USB2514BI` USB hub, in order to get another extra USB port to connect the SDR. Read more in [Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation).
 
-![Radio USB bus Enumeration](https://rf01.co:8443/q/pat-991a/usb-bus.png)
+![Radio USB bus Enumeration](https://rf01.org:8443/q/pat-991a/usb-bus.png)
 
 *USB Enumeration of the Radio containing the Panadapter*
 
@@ -15,7 +15,7 @@ The board has provisions to only tap the signal with both a user control (a GPIO
 
 The IF signal is tapped on the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters (which would limit the bandwidth to a few kHz):
 
-![Radio Block Diagram](https://rf01.co:8443/q/pat-991a/radio-summary.png)
+![Radio Block Diagram](https://rf01.org:8443/q/pat-991a/radio-summary.png)
 
 *Radio Block Diagram and Tap point*
 
