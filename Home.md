@@ -1,7 +1,7 @@
 ﻿# Introduction
 This Wiki aims to document the [PY2RAF's](https://www.qrz.com/db/PY2RAF) reinvent of G4HUP's (SK, RIP) Panadapter board, embedding a RTL-SDR in a FT-991/A Radio, using the radio's USB port to send the SDR traffic, with no extra cables, taps, chassis drill or IF ports, turning the FT-991/A into *a real SDR*.
 
-![HDSDR in 2m band](https://rf01.org:8443/q/pat-991a/hdsdr-main.png)
+![HDSDR in 2m band](https://rf3.org:8443/q/pat-991a/hdsdr-main.png)
 
 Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of the final version working.
 
