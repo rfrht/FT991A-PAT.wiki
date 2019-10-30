@@ -10,7 +10,7 @@
 * Takes full advantage of the [FT-991/A input band filter](/rfrht/FT991A-PAT/wiki/FT-991---FT-991A-HF-VHF-UHF-RX-Filters)
 * While the built-in Scope provides a 1 MHz maximum band width, the panadapter provides you 2.4 MHz band coverage.
 
-![SDR Frequency Span](https://rf01.org:8443/q/pat-991a/frequency-span.png)
+![SDR Frequency Span](https://rf3.org:8443/q/pat-991a/frequency-span.png)
 
 *SDR Frequency Span - Red box depicts the SCP span*
 
