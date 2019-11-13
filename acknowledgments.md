@@ -8,6 +8,7 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [Yvo Muniz](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid) for his patience, ninja soldering skills and keeping my radio in great shape
 * [Carl Laufer](http://rtl-sdr.com/) for kindly replying my RTL-SDR questions
 * [Rupert Dobrounig](https://www.qrz.com/db/OE2DOR) for sharing entirely [(project, schematics, board)](https://github.com/Lightning1984/FT991A-PAT/) his Panadapter project, that was a huge source of inspiration to me.
+* [John Ehrenreich (KC3LNW)](https://www.qrz.com/db/KC3LNW) for trying the project and giving a third-party perspective to the project and some great ideas
 * [The QRZ Community](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/)
 
 ## THANK YOU!! \o/
