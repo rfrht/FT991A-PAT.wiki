@@ -4,7 +4,7 @@ Prior to putting the panadapter to work, besides the obvious [testing](https://r
 
 And here are the results!
 
-![Testing the panadapter](https://rf3.org:8443/q/pat-991a/panadapter-debug-mode.jpg)
+[![Testing the panadapter](https://rf3.org:8443/q/pat-991a/panadapter-debug-mode.jpg)](https://rf3.org:8443/q/pat-991a/panadapter-debug-mode.jpg)
 
 *The Revision N in Debug Mode*
 
@@ -14,7 +14,7 @@ And here are the results!
 
 This is the gain figure from Revision I board, using [J310](https://www.digikey.com/product-detail/en/MMBFJ310/MMBFJ310CT-ND/2053134/?itemSeq=294282414) in tandem with [BFS17](https://www.digikey.com/product-detail/en/0/BFS17PE6327HTSA1CT-ND) and G4HUP's LPF:
 
-![Revision I Gain](https://rf3.org:8443/q/pat-991a/gain-rev-i.png)
+[![Revision I Gain](https://rf3.org:8443/q/pat-991a/gain-rev-i.png)](https://rf3.org:8443/q/pat-991a/gain-rev-i.png)
 
 *Revision I gain figures. Frequency of interest in the blue vertical line.*
 
@@ -22,7 +22,7 @@ This is the gain figure from Revision I board, using [J310](https://www.digikey.
 
 From versions L onwards, I moved to a selectable (`off` by default) touted 3 MHz-wide centered in 69.450 MHz band-pass filter. However, while the [filter design looked good in theory](https://rf3.org:8443/q/pat-991a/cheb-69450.png), well, it was not so cool on the board. Actually, it was a heck of a signal blocker:
 
-![69.450 MHz 3 MHZ wide BPF](https://rf3.org:8443/q/pat-991a/69.450-mhz-bpf.png)
+[![69.450 MHz 3 MHZ wide BPF](https://rf3.org:8443/q/pat-991a/69.450-mhz-bpf.png)](https://rf3.org:8443/q/pat-991a/69.450-mhz-bpf.png)
 
 *69.450 MHz 3 MHZ wide BPF* 
 
@@ -34,7 +34,7 @@ No signal came out of it. Darn.
 
 This new panadaptar presents hella lotta moar gain than Revision I. From a whooping -11.3 dB gain (well, loss :-P) and around 500 ohms of impedance, this new revision actually presents actual **gain**:
 a
-![Revision N Gain Figures - BFS17](https://rf3.org:8443/q/pat-991a/gain-rev-n-bfs17.png)
+[![Revision N Gain Figures - BFS17](https://rf3.org:8443/q/pat-991a/gain-rev-n-bfs17.png)](https://rf3.org:8443/q/pat-991a/gain-rev-n-bfs17.png)
 
 *Revision N Gain Figures using BFS17 LNA - Frequency of interest in the blue vertical line.*
 
@@ -46,7 +46,7 @@ Remember, BFS17 was the low noise amplifier in use in the original design by OE2
 
 So here is the result:
 
-![2SC5086 circuit gain figures](https://rf3.org:8443/q/pat-991a/gain-rev-n-2sc5086.png)
+[![2SC5086 circuit gain figures](https://rf3.org:8443/q/pat-991a/gain-rev-n-2sc5086.png)](https://rf3.org:8443/q/pat-991a/gain-rev-n-2sc5086.png)
 
 *Revision N and 2SC5086 LNA - Frequency of interest in the blue vertical line.*
 
@@ -56,7 +56,7 @@ We moved the needle from 0.7 to 0.8 dB - 13% more gain (in dB), yay! Impedance a
 
 This board revision also sports a *passthrough* mode, moving the signal straight from the tap to the SDR, bypassing amplifiers and stuff. Notice that this mode taps the signal, weakening your radio reception.
 
-![Panadapter Insertion Loss](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)
+[![Panadapter Insertion Loss](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)
 
 *Passthrough Insertion Loss Figures. Frequency of Interest in the blue vertical line.*
 
