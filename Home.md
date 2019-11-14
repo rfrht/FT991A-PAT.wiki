@@ -16,11 +16,11 @@ Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of t
 
 ## [04 - Building the Board](https://github.com/rfrht/FT991A-PAT/wiki/building-the-board)
 
-## [05 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
+## [05 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
 
-## [06 - Install](https://github.com/rfrht/FT991A-PAT/wiki/installation)
+## [06 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
 
-## [07 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
+## [07 - Install](https://github.com/rfrht/FT991A-PAT/wiki/installation)
 
 ## [08 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
 
