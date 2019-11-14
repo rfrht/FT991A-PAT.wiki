@@ -34,4 +34,4 @@ Do yourself this favour.
 *Revision N fully assembled board - top side*
 
 
-## [05 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
+## [05 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
