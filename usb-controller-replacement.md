@@ -38,4 +38,4 @@ From here, make sure to **anchor** a thin wire somewhere else in the radio, so i
 
 After anchoring properly the wire, carefully and patiently solder it to the terminal that you prepared in the previous step. Make sure it is FINAL and avoid any kind of experimentation.
 
-## [06 - Install](https://github.com/rfrht/FT991A-PAT/wiki/installation)
+## [07 - Install](https://github.com/rfrht/FT991A-PAT/wiki/installation)
