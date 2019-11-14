@@ -108,4 +108,4 @@ I'm positive that you did the obvious tests, dry runs and is now ready to turn o
 In order to see this tree, open the `Device Manager`, select `View` and select `Devices by connection`.
 Navigate the device tree to find the devices.
 
-## [07 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
+## [08 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
