@@ -1,6 +1,6 @@
 # Testing
 
-Prior to putting the panadapter to work, besides the obvious [testing](https://rf3.org:8443/q/pat-991a/testing.jpg), I wanted to compare how does the new board perform against the currently working Revision I board.
+Prior to integrate the panadapter with the radio, besides the obvious [testing](https://rf3.org:8443/q/pat-991a/testing.jpg), I wanted to compare how did the new board performed against the initial Revision I board.
 
 And here are the results!
 
@@ -8,7 +8,17 @@ And here are the results!
 
 *The Revision N in Debug Mode*
 
-## A Comparison between Rev. I and Rev. N
+## Power
+
+First of all, current draw. In Revision I, I got a current draw of approx. 10 mA at the 13.8 V line - That was a more complex power design, with three cascaded linear Voltage Regulators (13.8 -> 9; 9 -> 5; 5 -> 3.3).
+
+Revision N & later features a simpler configuration (thanks to powering the SDR from the radio's 5V line) and I assume the current draw to be even lower. Unfortunately, my ammeter is no longer working :-P
+
+[![Revision I Voltage & Current test](https://rf3.org:8443/q/pat-991a/03-current-draw-thumb.jpg)](https://rf3.org:8443/q/pat-991a/rev-i-tests/03-current-draw.jpg)
+
+*Revision I Board Current Test*
+
+## Signal Comparison between Rev. I and Rev. N
 
 [Revision I](https://github.com/rfrht/FT991A-PAT/tree/1229923e65076e3270b55f3ed081959d502874ed) board used G4HUP's LPF design, rolling down around 80-90 MHz. This design was used up to [Revision K](https://github.com/rfrht/FT991A-PAT/tree/f8704b47d58688ad61490a2bbd6183fa44a0cda4).
 
