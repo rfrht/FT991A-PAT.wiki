@@ -1,4 +1,4 @@
-# Appendix 1 - Using RTL-SDR GPIO
+# Appendix 2 - Using RTL-SDR GPIO
 
 In order to be able to use the RTL-SDR's GPIO ports, you will need the `rtl_biast` tool from this special [RTL-SDR Blog build]( https://github.com/rtlsdrblog/rtl_biast/releases/tag/1.0).
 
