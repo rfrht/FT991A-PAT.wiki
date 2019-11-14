@@ -72,4 +72,4 @@ From -2.5 dB in Passthrough mode to 0.8 dB with amplifier, we have 3.3 dB of net
 
 *SDR Gain Configuration*
 
-## [08 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
+## [06 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
