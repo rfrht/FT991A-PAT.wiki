@@ -26,4 +26,6 @@ Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of t
 
 ## [09 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
 
-## [Appendix - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
+## [Appendix 1 - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
+
+## [Appendix 2 - Using RTL-SDR GPIO Ports](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio)
