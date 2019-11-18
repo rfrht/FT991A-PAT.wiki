@@ -14,6 +14,13 @@ Replace the `Port` with your own Radio port. Find out in Windows Device Manager.
 
 *OmniRig setup*
 
+## HDSDR OmniRig
+Enable HDSDR to use OmniRig for frequency and mode control via the CAT port
+
+![HDSDR OmniRig settings](https://rf3.org:8443/q/pat-991a/hdsdr-omnirig-settings.png)
+
+*HDSDR OmniRig settings*
+
 ## Front-End configuration
 
 ![SDR IF Configuration](https://rf3.org:8443/q/pat-991a/hdsdr-front-end.png)
@@ -28,12 +35,17 @@ When the signal is converted to the IF, there is a (beautiful article warning) [
 
 *I/Q re-invertion settings*
 
-## HDSDR OmniRig
-Enable HDSDR to use OmniRig for frequency and mode control via the CAT port
+## DC Removal
 
-![HDSDR OmniRig settings](https://rf3.org:8443/q/pat-991a/hdsdr-omnirig-settings.png)
+You may notice a strong signal at the center of the tuned frequency - It is a signal artefact in the SDR, which fortunately, can be removed.
+In HDSDR, go to `Options` - `Calibration Settings` - and then select the `DC Removal Calibration for RX` tab.
 
-*HDSDR OmniRig settings*
+* In `Mode`, select IIR-Highpass (Auto)
+* In `Bandwidth [Hz]`, use 1
+
+![HDSDR DC Removal settings](https://rf3.org:8443/q/pat-991a/hdsdr-dc-removal.png)
+
+*HDSDR DC Removal settings*
 
 ## Mouse wheel
 
