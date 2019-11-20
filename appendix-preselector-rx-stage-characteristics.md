@@ -1,6 +1,6 @@
 # FT-991/A RX Stage Preselector Filters - Characterization
 
-The FT-991/A Technical Supplement does not specify the bandwidth of the first input preselector for HF, VHF & UHF bands. This is the result of the simulation  LTSpice simulation of the Schematic Preselector filter for each band.
+The FT-991/A Technical Supplement does not specify the bandwidth of the first input preselector for HF/6m, VHF & UHF bands. This is the result of the simulation  LTSpice simulation of the Schematic Preselector filter for each band.
 
 *Click the images to see in full screen.*
 
