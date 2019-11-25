@@ -8,13 +8,13 @@ Differently from the heterodyne technology, the IC-7300 does not provide a exter
 
 There's the beautifully crafted the [PTRX-7300 board](https://www.radioanalog.com/buy/) - at the hefty price tag of approx. $ 200 - a fifth of a new IC-7300 price.
 
-The PAT-991 could be a el-cheapo alternative, almost a order of magnitude less expensive - though, untested.
+The PAT-991 could be a el-cheapo alternative, almost a order of magnitude less expensive - though, untested. Matter of fact, the [Light Edition](https://github.com/rfrht/FT991A-PAT/tree/PAT-Light) board would be more suitable.
 
 ## I'm feeling adventurous!
 
 As aforementioned, the IC-7300 has no external Intermediate Frequency - So you have to tune the real frequency in the SDR, instead of the IF frequency conversion trickery.
 
-Since there are no Bandpass filters activated by default in the PAT-991, the board would amplify the resulting band after the IC-7300 initial bandpass ([there are 13 of them](https://rf3.org:8443/q/pat-991a/ic-7300-bpf.png), ensuring only band-of-interest signal to the SDR).
+Since there are no Bandpass filters activated by default in the PAT-991, the board would amplify the resulting band after the IC-7300 initial bandpass ([there are 13 of them](https://rf3.org:8443/q/pat-991a/ic-7300-bpf.png), ensuring only band-of-interest signal to the SDR) - Stick to the Light Edition](https://github.com/rfrht/FT991A-PAT/tree/PAT-Light) board.
 
 If you are interested in lodging the SDR inside the IC-7300, this is also possible: This equipment features a [4-port USB hub](http://www.ti.com/lit/ds/symlink/tusb2046b.pdf) from factory, so there's no need to replace / resolder the USB hub like in the FT-991/A: It is perfectly possible to lodge it inside the equipment and send it downstream to the  existing USB hub without having to exchange main unit components.
 
