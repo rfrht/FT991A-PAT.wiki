@@ -1,4 +1,4 @@
-# A lightweight variation: The Light Edition.
+# A lightweight variation: [The Light Edition](https://github.com/rfrht/FT991A-PAT/tree/PAT-Light)
 
 ### Why so complex?
 
