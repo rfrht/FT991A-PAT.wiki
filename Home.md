@@ -8,7 +8,7 @@ This Wiki aims to document the [PY2RAF's](https://www.qrz.com/db/PY2RAF) reinven
 
 Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of the final version working.
 
-**NEW**. Now there's also a [Light Edition](https://github.com/rfrht/FT991A-PAT/tree/PAT-Light), with fewer whistles and bells, simpler to build and potential more gain - be sure to check it prior to selecting the right one for you.
+**NEW**. Now there's also a [Light Edition](https://github.com/rfrht/FT991A-PAT/wiki/appendix-the-light-edition), with fewer whistles and bells, simpler to build and potential more gain - be sure to check it prior to selecting the right one for you.
 
 ## [01 - Project Overview](https://github.com/rfrht/FT991A-PAT/wiki/project-overview)
 
