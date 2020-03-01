@@ -52,3 +52,5 @@ This is when things gets an order of magnitude more complex. This requires the [
 
 **Cons:**
 * Way more complex: Requires replacing a Main Unit QFN IC (Which can be done easily (less than 5 minutes) by your local radio repair expert, though).
+
+## [Back to Home](https://github.com/rfrht/FT991A-PAT/wiki/)
