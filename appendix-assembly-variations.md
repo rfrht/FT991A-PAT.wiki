@@ -40,7 +40,9 @@ In this scenario, the panadapter and the SDR are lodged inside the radio - the o
 * Ground loop risk
 
 ## 3. Panadapter and SDR in the radio, internal USB connection
-![FT-991/A, internal panadapter and SDR, no external wires](https://rf3.org:8443/q/pat-991a/nomore-ext-usb-cable.jpg)
+![FT-991/A, internal panadapter and SDR, no external wires](https://rf3.org:8443/q/pat-991a/usb-bus.png)
+
+*FT-991/A, with replaced USB controller, USB lodged inside the radio - SDR is exposed by the radio's USB port, without extra wires coming out of it. Radio externally looks like stock.*
 
 This is when things gets an order of magnitude more complex. This requires the [replacement of the radio's USB hub](https://rf3.org:8443/q/pat-991a/13-usb-controller.jpg), a [super picky QFN solder](https://rf3.org:8443/q/pat-991a/replaced-usb-hub.jpg) - but by far with the most rewarding results.
 
