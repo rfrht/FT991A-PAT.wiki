@@ -28,10 +28,12 @@ Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of t
 
 ## [Appendix 1 - The Light Edition Board](https://github.com/rfrht/FT991A-PAT/wiki/appendix-the-light-edition)
 
-## [Appendix 2 - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
+## [Appendix 2 - Install mode variations](https://github.com/rfrht/FT991A-PAT/wiki/appendix-assembly-variations)
 
-## [Appendix 3 - Using RTL-SDR GPIO Ports](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio)
+## [Appendix 3 - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
 
-## [Appendix 4 - FT-991/A Input Preselector Filter characterization](https://github.com/rfrht/FT991A-PAT/wiki/appendix-preselector-rx-stage-characteristics)
+## [Appendix 4 - Using RTL-SDR GPIO Ports](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio)
 
-## [Appendix 5 - IC-7300 implementation](https://github.com/rfrht/FT991A-PAT/wiki/appendix-implementing-in-a-ic-7300)
+## [Appendix 5 - FT-991/A Input Preselector Filter characterization](https://github.com/rfrht/FT991A-PAT/wiki/appendix-preselector-rx-stage-characteristics)
+
+## [Appendix 6 - IC-7300 implementation](https://github.com/rfrht/FT991A-PAT/wiki/appendix-implementing-in-a-ic-7300)
