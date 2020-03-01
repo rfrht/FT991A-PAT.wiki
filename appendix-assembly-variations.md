@@ -24,7 +24,9 @@ This is by far the simplest and least intrusive design. Actually, this was my fi
 (*) - These can be mitigated if you attach an [SMA flange connector](https://www.google.com/search?client=firefox-b-d&q=sma+connector+flange) to your radio chassis 
 
 ## 2. Panadapter and SDR in the radio, external USB connection
-[FT-991/A with internal SDR, external USB cable (click here)](https://rf3.org:8443/q/pat-991a/rev-i-tests/12-chassis.jpg)
+![FT-991/A - SDR lodged inside the radio, SDR's USB cable coming out of the radio. Notice the 1-wind clip-on ferrite choke.](https://rf3.org:8443/q/pat-991a/ft991a-sdr-external-usb.jpg)
+
+*FT-991/A - SDR lodged inside the radio, SDR's USB cable coming out of the radio. Notice the 1-wind clip-on ferrite choke.*
 
 In this scenario, the panadapter and the SDR are lodged inside the radio - the only cable coming out of the radio is the USB cable that you will connect to your computer. The FI signal is contained inside the radio and not subjected to introducing noise to your radio RX block.
 
