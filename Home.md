@@ -28,7 +28,7 @@ Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of t
 
 ## [Appendix 1 - The Light Edition Board](https://github.com/rfrht/FT991A-PAT/wiki/appendix-the-light-edition)
 
-## [Appendix 2 - Install mode variations](https://github.com/rfrht/FT991A-PAT/wiki/appendix-assembly-variations)
+## [Appendix 2 - Other install possibilities](https://github.com/rfrht/FT991A-PAT/wiki/appendix-assembly-variations)
 
 ## [Appendix 3 - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
 
