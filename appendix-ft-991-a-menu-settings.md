@@ -7,7 +7,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 
 | [NAR/WIDE](#narwide) | [NB](#nb) | [AGC](#agc) | [5/10Hz](#510-hz) |
 | --- | --- | --- | --- |
-| [Page 10](#menu-10) | [ATT](#att) | [IPO](#ipo) | [Page 2](#menu-2) |
+| [<= BACK](#menu-10) | **[ATT](#att)** | **[IPO](#ipo)** | [FWD =>](#menu-2) |
 
 ## NAR/WIDE
 * **WHAT:** This toggles your transceiver receiving front-end width, from narrow or wide.
@@ -61,7 +61,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 
 | [NOTCH](#notch) | [CONT](#cont) | [DNR](#dnr) | [DNF](#dnf) |
 | --- | --- | --- | --- |
-| [Page 1](#menu-1) | [SHIFT](#shift) | [WIDTH](#width) | [Page 3](#menu-3) |
+| [<= BACK](#menu-1) | **[SHIFT](#shift)** | **[WIDTH](#width)** | [FWD =>](#menu-3) |
 
 ## NOTCH
 * **WHAT:** This is a special kind of filter that blanks out a narrow part of a signal.
@@ -115,7 +115,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 
 | [MOX](#mox) | [VOX](#vox) | [APF](#apf) | [MONI](#moni) |
 | --- | --- | --- | --- |
-| [Page 2](#menu-2) | [MIC-EQ)(#mic-eq) | [PROC](#proc) | [Page 4](#menu-4) |
+| [<= BACK](#menu-2) | **[MIC-EQ](#mic-eq)** | **[PROC](#proc)** | [FWD =>](#menu-4) |
 
 ## MOX
 * **WHAT:** "Manual Operation Transmit" puts the radio in a locked transmission mode. It can be the poor's man remote PTT, hold the radio in transmit mode while you sweep the band checking the VSWR, etc.
@@ -169,7 +169,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 
 | [ZIN](#zin) | [SPOT](#spot) | [PITCH](#pitch) | [KEYER](#keyer) |
 | --- | --- | --- | --- |
-| [Page 3](#menu-3) | [BK-IN](#bk-in) | [SPEED](#speed) | [Page 5](#menu-5) |
+| [<= BACK](#menu-3) | **[BK-IN](#bk-in)** | **[SPEED](#speed)** | [FWD =>](#menu-5) |
 
 ## ZIN
 * **WHAT:** 
