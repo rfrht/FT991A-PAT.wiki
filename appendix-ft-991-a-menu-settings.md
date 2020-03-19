@@ -18,20 +18,20 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **CAVEAT:** Use this setting in tandem with the [WIDTH](#width) function, so if you are using phone modes the narrow audio won't be too... Narrow. Also, if you are doing SSB and the audio reception might sound too tight, you might have unintentionally entered the "N" mode. Switch back to "W" mode.
 
 ## NB
-* **WHAT:** This is the noise blanker. What is a noise blanker? It is a filter that filters out quick spikes/impulse noise, like electric fence clicking, car ignition, brushed motors
+* **WHAT:** This is the noise blanker. What is a noise blanker? It is a filter that wipes out quick spikes/impulse noise, like electric fence clicking, car ignition, brushed motors
 * **AVAILABLE OPTIONS:** On or Off.
 * **RX or TX?** RX
 * **WHICH MODE?** All except FM & C4FM
 * **WHEN TO USE:** If you hear some repetitive clicking, give NB a go!
-* **CAVEAT:** This is also useful in digital modes.
+* **CAVEAT:** This is also useful in digital modes. And do not mistake with [DNR](#dnr)
 
 ## AGC
-* **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the **slow** behaviour.
+* **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the `Slow` behaviour. Now, if your AGC is set to `Fast`, the AGC recovers way faster and you will get to the signal in a shorter time. However, the fast tends to be uncomfortable in SSB listening when the participants have fair or better signal, moving the signal back to noise floor quickly and making noiser pauses.
 * **AVAILABLE OPTIONS:** Auto, Fast, Mid, Slow.
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
-* **WHEN TO USE:** If doing phone, leave it in Auto or Slow - Unless you are doing DX or hard to copy station, then the **Fast** is an must.
-* **CAVEAT:** The default **Auto** setting will define Fast for Digital / CW and Slow for SSB.
+* **WHEN TO USE:** If doing phone, leave it in `Auto` or `Slow` - Unless you are doing DX or hard to copy station, then the `Fast` is an must.
+* **CAVEAT:** The default `Auto` setting will define Fast for Digital / CW and `Slow` for SSB.
 
 ## 5/10 Hz
 * **WHAT:** This is the Clarifier minimum adjustment step.
@@ -45,15 +45,15 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHAT:** This function enables the Attenuator. Reduces the receiving signal by 4 S-units in the meter (-12 dB).
 * **AVAILABLE OPTIONS:** On, Off
 * **RX or TX?** RX
-* **WHICH MODE?** All modes, but HF only. Not available in VHF or UHF.
+* **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
 * **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.)
 * **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the IPO setting. Doesn't make much sense to attenuate what you are amplifying beforehand...
 
 ## IPO
-* **WHAT:** That's an horrid name for an very common feature: Signal Amplifier. 
+* **WHAT:** That's an horrid and counter-intuitive name for an very common feature: Signal Amplifier.
 * **AVAILABLE OPTIONS:** IPO (Amplifier off), AMP1 (Almost quadruplicates the signal, +10 dB gain), AMP2 (Almost 7-fold amplification of a signal, +20 dB gain)
 * **RX or TX?** RX
-* **WHICH MODE?** All modes, but HF only. Not available in VHF or UHF.
+* **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
 * **WHEN TO USE:** Do you have a **noise floor** less than S0? Hit AMP1. Is it still under S1? Hit AMP2!!!! Otherwise, your noise floor already greater than S1? Use it in IPO.
 * **CAVEAT:** Remember that when you are amplifying a signal, you are *also amplifying the noise* - It will *hardly* make your target signal more audible! Counter-act with filters, RF Gain, something else - the preamp won't make the miracle happen. Also, don't use amplifiers with the [attenuator](#att) turned on, because... Well, defeats the purpose.
 
@@ -72,7 +72,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **CAVEAT:** This is **GREAT** to defend from a strong signal in FT-8! Check [this article](https://forums.qrz.com/index.php?threads/a-few-ft-8-trickery-for-yaesu-and-other-radios.673842/). Ensure to have your menu setting `114 - IF Notch Width` set to `NARROW`.
 
 ## CONT
-* **WHAT:** Contour is an Yaesu Special filter that, on the flipside of a Notch filter that kills an target system, the contour only slightly attenuate around the target receiving audio frequency.
+* **WHAT:** Contour is an Yaesu Special filter that differently from a Notch filter that kills an target signal, the contour only slightly attenuate around the target receiving audio frequency.
 * **AVAILABLE OPTIONS:** Off, 10 to 3200 Hz
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
@@ -196,28 +196,28 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **CAVEAT:** 
 
 ## KEYER
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Toggles your CW encoder between regular key or iambic (keyer).
+* **AVAILABLE OPTIONS:** On / Off
+* **RX or TX?** TX
+* **WHICH MODE?** CW
+* **WHEN TO USE:** If you have an iambic paddle, set keyer to `On`. Otherwise if you have straight/standard key, leave it on `Off`.
+* **CAVEAT:** ---
 
 ## BK-IN
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Binds your CW key to the transmit stage.
+* **AVAILABLE OPTIONS:** Off, On
+* **RX or TX?** TX
+* **WHICH MODE?** CW
+* **WHEN TO USE:** You can actually use your transceiver to practice/test CW! Set BK-IN mode to `Off` and you will hear the beep feedback normally, without transmitting. When you are good to transmit, mark it `On` and then it will transmit your code.
+* **CAVEAT:** Are you encoding and the radio is not transmitting? Check BK-IN and move it from `Off` to `On`!
 
 ## SPEED
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Defines the [Keyer](#keyer) encoding speed in words per minutes (WPM).
+* **AVAILABLE OPTIONS:** 4 - 60 WPM
+* **RX or TX?** TX
+* **WHICH MODE?** CW
+* **WHEN TO USE:** Only relevant if you have enabled the built-in [Keyer](#keyer) and have it in iambic mode.
+* **CAVEAT:** ---
 
 # Menu 5
 
