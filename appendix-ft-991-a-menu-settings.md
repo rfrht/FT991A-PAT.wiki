@@ -328,6 +328,13 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
+# Menu 7
+
+| [RPT](#rpt) | [REV](#rev) | [SQL OFF](#sql-off) | [T.CALL](#tcall) |
+| --- | --- | --- | --- |
+| [<= BACK](#menu-6) | **[TONE/DCS](#tonedcs)** | **[MUTE](#mute)** | [FWD =>](#menu-8) |
+
+
 ## RPT
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
@@ -375,6 +382,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHICH MODE?** 
 * **WHEN TO USE:** 
 * **CAVEAT:** 
+
+# Menu 8
+
+| [GM](#gm) | [AMS](#ams) | [X](#x) | [DIGITAL](#digital) |
+| --- | --- | --- | --- |
+| [<= BACK](#menu-7) | **[TONE](#tone)** | **[DCS](#dcs)** | [FWD =>](#menu-9) |
 
 ## GM
 * **WHAT:** 
@@ -424,6 +437,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
+# Menu 9
+
+| [CH1](#ch1-4) | [CH2](#ch1-4) | [CH3](#ch1-4) | [CH4](#ch1-4) |
+| --- | --- | --- | --- |
+| [<= BACK](#menu-8) | **[CH5](#ch1-4)** | **[MEM](#mem)** | [FWD =>](#menu-10) |
+
 ## CH1-4
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
@@ -439,6 +458,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHICH MODE?** 
 * **WHEN TO USE:** 
 * **CAVEAT:** 
+
+# Menu 10
+
+| [SWAP F1](#swap-f1-f4) | [SWAP F2](#swap-f1-f4) | [SWAP F3](#swap-f1-f4) | [SWAP F4](#swap-f1-f4) |
+| --- | --- | --- | --- |
+| [<= BACK](#menu-9) |  |  | [FWD =>](#menu-1) |
 
 ## SWAP F1-F4
 * **WHAT:** 
