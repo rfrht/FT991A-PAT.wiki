@@ -201,7 +201,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **RX or TX?** TX
 * **WHICH MODE?** CW
 * **WHEN TO USE:** If you have an iambic paddle, set keyer to `On`. Otherwise if you have straight/standard key, leave it on `Off`.
-* **CAVEAT:** ---
+* **CAVEAT:** Is your transceiver producing a series of beeps in your straight key? Set KEYER to `Off`! Your iambic paddle is only sending a continuous beep? Set KEYER to `On`!
 
 ## BK-IN
 * **WHAT:** Binds your CW key to the transmit stage.
