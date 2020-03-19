@@ -3,6 +3,12 @@ I have found that the transceiver manual is um... Less than friendly, let's say.
 
 In order to help our fellow FT-991/A owners, I wanted to document each of the menus as much as possible.
 
+# Menu 1
+
+| [NAR/WIDE](#narwide) | [NB](#nb) | [AGC](#agc) | [5/10Hz](#510-hz) |
+| --- | --- | --- | --- |
+| [Page 10](#menu-10) | [ATT](#att) | [IPO](#ipo) | [Page 2](#menu-2) |
+
 ## NAR/WIDE
 * **WHAT:** This toggles your transceiver receiving front-end width, from narrow or wide.
 * **AVAILABLE OPTIONS:** W (wide) or N (narrow)
@@ -50,6 +56,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHICH MODE?** All modes, but HF only. Not available in VHF or UHF.
 * **WHEN TO USE:** Do you have a **noise floor** less than S0? Hit AMP1. Is it still under S1? Hit AMP2!!!! Otherwise, your noise floor already greater than S1? Use it in IPO.
 * **CAVEAT:** Remember that when you are amplifying a signal, you are *also amplifying the noise* - It will *hardly* make your target signal more audible! Counter-act with filters, RF Gain, something else - the preamp won't make the miracle happen. Also, don't use amplifiers with the [attenuator](#att) turned on, because... Well, defeats the purpose.
+
+# Menu 2
+
+| [NOTCH](#notch) | [CONT](#cont) | [DNR](#dnr) | [DNF](#dnf) |
+| --- | --- | --- | --- |
+| [Page 1](#menu-1) | [SHIFT](#shift) | [WIDTH](#width) | [Page 3](#menu-3) |
 
 ## NOTCH
 * **WHAT:** This is a special kind of filter that blanks out a narrow part of a signal.
@@ -99,6 +111,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHEN TO USE:** If you are receiving strong phone signals, you will want it as wide as possible. When working that challenging signal, move it to narrow and set a according bandwidth to the minimum copyable signal.
 * **CAVEAT:** In CW mode you will want it as narrow as possible.
 
+# Menu 3
+
+| [MOX](#mox) | [VOX](#vox) | [APF](#apf) | [MONI](#moni) |
+| --- | --- | --- | --- |
+| [Page 2](#menu-2) | [MIC-EQ)(#mic-eq) | [PROC](#proc) | [Page 4](#menu-4) |
+
 ## MOX
 * **WHAT:** "Manual Operation Transmit" puts the radio in a locked transmission mode. It can be the poor's man remote PTT, hold the radio in transmit mode while you sweep the band checking the VSWR, etc.
 * **AVAILABLE OPTIONS:** Off, On
@@ -146,6 +164,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHICH MODE?** 
 * **WHEN TO USE:** 
 * **CAVEAT:** 
+
+# Menu 4
+
+| [ZIN](#zin) | [SPOT](#spot) | [PITCH](#pitch) | [KEYER](#keyer) |
+| --- | --- | --- | --- |
+| [Page 3](#menu-3) | [BK-IN](#bk-in) | [SPEED](#speed) | [Page 5](#menu-5) |
 
 ## ZIN
 * **WHAT:** 
