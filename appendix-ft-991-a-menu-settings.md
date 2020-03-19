@@ -383,7 +383,7 @@ FM Functions
 * **RX or TX?** RX
 * **WHICH MODE?** FM, C4FM
 * **WHEN TO USE:** Use this functionality to check the repeater's uplink frequency - Use it to hear what the other party is actually transmitting to the repeater.
-* **CAVEAT:** Some uses: if you can hear someone transmitting in the uplink frequency, so you can determine if the fellow chap is nearby, or check the other party modulation to the repeater, etc.
+* **CAVEAT:** Only of use if you are using a repeater shift (+ or -). Some uses: if you can hear someone transmitting in the uplink frequency, so you can determine if the fellow chap is nearby, or check the other party modulation to the repeater, etc.
 
 ## SQL OFF
 * **WHAT:** Temporarily set your squelch to zero, opening the receiving audio
