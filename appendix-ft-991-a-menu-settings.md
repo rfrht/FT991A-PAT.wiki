@@ -309,12 +309,12 @@ Ancillary Tuning options
 | [<= BACK](#menu-5) | **[DEC/DEL](#decdel)** | **[SCAN](#scan)** | [FWD =>](#menu-7) |
 
 ## HOME
-* **WHAT:** Recalls the Home channel to the VFO
+* **WHAT:** Recalls the Home frequency to the VFO
 * **AVAILABLE OPTIONS:** Push-button
 * **RX or TX?** Tune function
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** This serves as a shortcut for recalling an favourite channel. Hit `HOME` and your radio moves back to it.
-* **CAVEAT:** How do you set the Home Channel:
+* **CAVEAT:** How do you set the Home Frequency:
     1. Push the `HOME` button
     2. Push the `BAND` rubber button and select the `ENT` (lower right corner of display)
     3. Type the desired frequency and hit `ENT`
