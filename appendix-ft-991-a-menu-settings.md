@@ -1,7 +1,7 @@
 # FT-991/A Main Menu Settings
 I have found that the transceiver manual is um... Less than friendly, let's say.
 
-In order to help our fellow FT-991/A owners, I wanted to document each of the menus as much as possible.
+This intends to be an easy-to-understand with a practical focus on 991/A menu and functionalities.
 
 # Menu 1
 
@@ -155,7 +155,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **RX or TX?** TX
 * **WHICH MODE?** AM, SSB
 * **WHEN TO USE:** On voice modes. This is one nice feature, but will require time and patience to get this set properly. Adjust your audio settings in Config Menu clauses `119` to `127`. EQ on, equalizer actuating as per the aforementioned configurations. EQ off, flat equalization, no audio transformation.
-* **CAVEAT:** The best way to equalize your audio is to do it real time with an remote SDR over the web. So you adjust, you talk, and hear from the web SDR your signal. Use an headphone for best results!!!
+* **CAVEAT:** The best way to equalize your audio is to do it real time with an remote SDR over the web. So you adjust, you talk, and hear from the web SDR your signal. Use an headphone for best results!!! The MIC-EQ has no effect in audio fed by the rear RTTY/Data or USB port.
 
 ## PROC
 * **WHAT:** Speech Processor
@@ -226,52 +226,63 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 | [<= BACK](#menu-4) | **[DT GAIN](#dt-gain)** | **[CH DIAL](#ch-dial)** | [FWD =>](#menu-6) |
 
 ## METER
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** This function changes the meter measurements during a transmission.
+* **AVAILABLE OPTIONS:** Below are the options:
+    * PO - Power output
+    * ALC - Automatic Level Control.
+    * SWR - Standing Wave Ratio
+    * COMP - Speech processor compression level
+    * IDD - TX stage current draw
+    * VDD - TX stage voltage
+* **RX or TX?** TX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** During transmissions :-)
+* **CAVEAT:** A few notes about meters:
+    * ALC - It is constant in FM, C4FM, AM and CW modes. It is very useful for SSB phone or digital modes. For SSB Phone, you will want the ALC level as ahead as possible inside the blue bar (ends around S9), without letting it move more than +10. For your digital modes, you will get more success on sending your signals with ALC between S2-4. *Do monitor your ALC mode in digital modes!*
+    * COMP - Use it when calibrating the [Processor Gain](#proc). Let peaks reach 20dB, don't let exceed.
 
 ## RF PWR
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Transmit Power
+* **AVAILABLE OPTIONS:** 5-100W HF-6m (AM: 40W); 5-50W 144 & 430
+* **RX or TX?** TX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** Set the proper transmit power.
+* **CAVEAT:** Monitor your TX power in tandem with ALC. If ALC is way back, that means that the transceiver is underdriven, needing more gain - or SWR too high! Ensure to [monitor](#meter) it properly.
 
 ## MIC GAIN
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Front Mic port gain
+* **AVAILABLE OPTIONS:** 1-100
+* **RX or TX?** TX
+* **WHICH MODE?** All modes but CW
+* **WHEN TO USE:** In SSB, use it in tandem with [ALC](#meter) monitor. Check the link reference for proper Mic gain level.
+* **CAVEAT:** You might have different mic gain levels for data modes, SSB, FM or even different bands.
 
 ## SWEEP
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Ah, the pesky sweep. This controls the spectrum waterfall. Keep reading.
+* **AVAILABLE OPTIONS:** Push-button
+* **RX or TX?** RX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** If you touch it quickly, it will stop the signal waterfall. To resume it, push and hold until you hear two beeps.
+* **CAVEAT:** If your waterfall is stuck, it is because you probably hit by accident (or tried) the Sweep button accidentally. Push and hold it to resume your signal waterfall.
 
 ## DT GAIN
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Similarly from [MIC GAIN](#mic-gain), this functionality controls the gain in the rear ports of the radio: The RTTY/Data DIN connector or the USB port. Those are controlled by DT GAIN.
+* **AVAILABLE OPTIONS:** 1-100
+* **RX or TX?** TX
+* **WHICH MODE?** All modes but CW
+* **WHEN TO USE:** If you are using SSB Digital modes, use it in tandem with [ALC](#meter) monitor.
+* **CAVEAT:** If you feed your voice audio from the rear USB coming from a computer, this is where you should adjust the gain, instead of [Mic Gain](#mic-gain)
 
 ## CH DIAL
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** One of my hottest and favourite: Super fast tuning using the Multi encoder
+* **AVAILABLE OPTIONS:**
+    * SSB, CW: 1 kHz, 2.5 kHz, 5 kHz
+    * FM, C4FM: 5 kHz, 6.25 kHz, 10 kHz, 12.5 kHz, 15 kHz, 20 kHz, 25 kHz
+    * AM: 2.5 kHz, 5 kHz, 9 kHz, 10 kHz, 12.5 kHz, 25 kHz
+* **RX or TX?** Tune function
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** I like tuning around in HF band using the CH Dial function, usually in 1 kHz step instead of the main VFO. Quicker movement. Push CH.DIAL, your display will show the `CH-D` indication and turn the encoder to tune to the desired signal.
+* **CAVEAT:** If you enable the `FAST` function in the radio, the steps are multiplied by 10.
 
 # Menu 6
 
