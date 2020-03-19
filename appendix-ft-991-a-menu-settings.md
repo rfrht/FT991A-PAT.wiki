@@ -386,36 +386,41 @@ FM Functions
 * **CAVEAT:** Some uses: if you can hear someone transmitting in the uplink frequency, so you can determine if the fellow chap is nearby, or check the other party modulation to the repeater, etc.
 
 ## SQL OFF
-* **WHAT:** Set
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Temporarily set your squelch to zero, opening the receiving audio
+* **AVAILABLE OPTIONS:** Push-Button
+* **RX or TX?** RX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** Useful when you are using squelched audio. Push the button and the squelch opens and you hear the audio, without having to reprogram the squelch level.
+* **CAVEAT:** Especially useful when you are receiving an mobile station or something with an variable signal - and you don't have time/want to reprogram your squelch level.
 
 ## T.CALL
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Sends an 1750 Hz Tone call
+* **AVAILABLE OPTIONS:** Push-Button
+* **RX or TX?** TX
+* **WHICH MODE?** FM
+* **WHEN TO USE:** Some repeaters requires an 1750 tone before you transmit, in order to arm the repeater. Hit `T.CALL` so the radio can activate the remote repeater.
+* **CAVEAT:** This is something more common in European continent. Do not mistake with CTSS/DCS tone, this is an entirely different animal.
 
 ## TONE/DCS
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Selects the radio tone or digital encoding to be sent along your signal.
+* **AVAILABLE OPTIONS:** A number of options:
+    1. **Off** - No tone/code encoding or decoding
+    2. **ENC** - *Transmission only* - Encodes the configured CTSS [Tone](#tone) along your transmission for proper remote squelch. Very used in FM repeaters.
+    3. **CTCSS** - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured CTSS [Tone](#tone) setting. Useful if you have a friend and you guys have combined an specific tone for your conversation - So when the signal matches the tone, your radio opens squelch and outputs the other party signal.
+    4. *D.ENC* - *Transmission only* - Encodes the configured [DCS](#dcs) code along your transmission for proper remote squelch. Very used in FM repeaters.
+    5. *DCS* - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured [DCS](#dcs) code setting. Useful if you have a friend and you guys have combined an specific DCS code for your conversation - So when the signal matches the code, your radio opens squelch and outputs the other party signal.
+* **RX or TX?** RX and TX
+* **WHICH MODE?** FM
+* **WHEN TO USE:** Explained in each option.
+* **CAVEAT:** --
 
 ## MUTE
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Quickly mute the receiving signal
+* **AVAILABLE OPTIONS:** Push-Button
+* **RX or TX?** RX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** Hit the Mute button if you find inconvenient to just reduce the main radio volume.
+* **CAVEAT:** I really can't find much of use of this functionality, what to say caveats...
 
 # Menu 8
 C4FM functions
@@ -428,7 +433,7 @@ C4FM functions
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
@@ -436,7 +441,7 @@ C4FM functions
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
@@ -444,7 +449,7 @@ C4FM functions
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
@@ -452,7 +457,7 @@ C4FM functions
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
@@ -460,7 +465,7 @@ C4FM functions
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** FM
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
@@ -468,7 +473,7 @@ C4FM functions
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** FM
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
