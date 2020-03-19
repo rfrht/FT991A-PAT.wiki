@@ -123,7 +123,7 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **RX or TX?** TX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Testing, activating in long transmission ragchew
-* **CAVEAT:** If you put the radio in Mox mode in SSB without modulating anything, it will transmit 0W power, because differently from CW, AM or FM, there's no carrier in SSB mode! So no talk, no power. You talk, you emit power.
+* **CAVEAT:** If you put the radio in Mox mode in SSB without modulating anything, it will transmit 0W power, because differently from CW, AM or FM, there's no carrier in SSB mode! So no talk, no power. You talk, you emit power. CW, FM or AM, conversely, will emit power, irrespective of having you talking or not.
 
 ## VOX
 * **WHAT:** "Voice Operator Transmit" is a very convenient mode - it will kick in the transmission automatically if it detects you talking. Conversely, it ends transmission if it detects mute time.
@@ -142,28 +142,28 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **CAVEAT:** 
 
 ## MONI
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Monitor - plays back in audio output the actual audio that is being modulated and sent to the radio transmit block.
+* **AVAILABLE OPTIONS:** Off, 0-100
+* **RX or TX?** TX
+* **WHICH MODE?** AM, SSB, Digital
+* **WHEN TO USE:** The MONI function is very useful for check what you are actually putting the radio to transmit. So you can check how are you sounding, the equalization, the processor level, etc. The down point is that... Well, as you speak you don't have much of an ability to hear yourself properly. The 0-100 level sets how loud will be the feedback.
+* **CAVEAT:** Use headphones - this will help a bit, instead of using the radio's speaker. 
 
 ## MIC-EQ
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Microphone Equalization.
+* **AVAILABLE OPTIONS:** Off, On
+* **RX or TX?** TX
+* **WHICH MODE?** AM, SSB
+* **WHEN TO USE:** On voice modes. This is one nice feature, but will require time and patience to get this set properly. Adjust your audio settings in Config Menu clauses `119` to `127`. EQ on, equalizer actuating as per the aforementioned configurations. EQ off, flat equalization, no audio transformation.
+* **CAVEAT:** The best way to equalize your audio is to do it real time with an remote SDR over the web. So you adjust, you talk, and hear from the web SDR your signal. Use an headphone for best results!!!
 
 ## PROC
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Speech Processor
+* **AVAILABLE OPTIONS:** Off, 1-99
+* **RX or TX?** TX
+* **WHICH MODE?** AM, SSB
+* **WHEN TO USE:** Useful in phone modes. Adds "punch" or "talk power" to your modulation, by a number of audio processing techniques performed by the transceiver's DSP. If you are really curious how speech processors work, check [this datasheet](https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/SSM2165.PDF).
+* **CAVEAT:** Too much compression is no good. Do your test audio transmission, set your [Meter](#meter) to `COMP`, tune the multi encoder to set the level and monitor the transmit bar - Ideally, this should be only *peaking* the -20dB position.
 
 # Menu 4
 
@@ -218,7 +218,6 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHICH MODE?** 
 * **WHEN TO USE:** 
 * **CAVEAT:** 
-
 
 # Menu 5
 
