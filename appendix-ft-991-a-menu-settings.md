@@ -3,7 +3,19 @@ I have found that the transceiver manual is um... Less than friendly, let's say.
 
 This intends to be an easy-to-understand with a practical focus on 991/A menu and functionalities.
 
-# Menu 1
+## Table of Contents
+
+| The menu items are grouped | In approximate function groups |
+| --- | --- |
+| [Menu 1 - Front-End signal treatment](#menu-1) | [Menu 2 - Signal treatment and filtering](#menu-2) |
+| [Menu 3 - Miscellaneous](#menu-3) | [Menu 4 - CW Functions](#menu-4) |
+| [Menu 5 - Power & Gain Settings](#menu-5) | [Menu 6 - Ancillary Tuning options](#menu-6) |
+| [Menu 7 - FM Functions](#menu-7) | [Menu 8 - C4FM functions](#menu-8) |
+| [Menu 9 - Pre-recorded playback messages](#menu-9) | [Menu 10 - Bottom Row Configuration Menu](#menu-10) |
+
+***
+
+# Menu 1 - Front-End signal treatment
 
 | [NAR/WIDE](#narwide) | [NB](#nb) | [AGC](#agc) | [5/10Hz](#510-hz) |
 | --- | --- | --- | --- |
@@ -57,7 +69,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** Do you have a **noise floor** less than S0? Hit AMP1. Is it still under S1? Hit AMP2!!!! Otherwise, your noise floor already greater than S1? Use it in IPO.
 * **CAVEAT:** Remember that when you are amplifying a signal, you are *also amplifying the noise* - It will *hardly* make your target signal more audible! Counter-act with filters, RF Gain, something else - the preamp won't make the miracle happen. Also, don't use amplifiers with the [attenuator](#att) turned on, because... Well, defeats the purpose.
 
-# Menu 2
+# Menu 2 - Digital Signal treatment and filtering
 
 | [NOTCH](#notch) | [CONT](#cont) | [DNR](#dnr) | [DNF](#dnf) |
 | --- | --- | --- | --- |
@@ -111,7 +123,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** If you are receiving strong phone signals, you will want it as wide as possible. When working that challenging signal, move it to narrow and set a according bandwidth to the minimum copyable signal.
 * **CAVEAT:** In CW mode you will want it as narrow as possible.
 
-# Menu 3
+# Menu 3 - Miscellaneous 
 
 | [MOX](#mox) | [VOX](#vox) | [APF](#apf) | [MONI](#moni) |
 | --- | --- | --- | --- |
@@ -165,7 +177,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** Useful in phone modes. Adds "punch" or "talk power" to your modulation, by a number of audio processing techniques performed by the transceiver's DSP. If you are really curious how speech processors work, check [this datasheet](https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/SSM2165.PDF).
 * **CAVEAT:** Too much compression is no good. Do your test audio transmission, set your [Meter](#meter) to `COMP`, tune the multi encoder to set the level and monitor the transmit bar - Ideally, this should be only *peaking* the -20dB position.
 
-# Menu 4
+# Menu 4 - CW Functions
 
 | [ZIN](#zin) | [SPOT](#spot) | [PITCH](#pitch) | [KEYER](#keyer) |
 | --- | --- | --- | --- |
@@ -219,7 +231,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** Only relevant if you have enabled the built-in [Keyer](#keyer) and have it in iambic mode.
 * **CAVEAT:** ---
 
-# Menu 5
+# Menu 5 - Power & Gain Settings
 
 | [METER](#meter) | [RF PWR](#rf-pwr) | [MIC GAIN](#mic-gain) | [SWEEP](#sweep) |
 | --- | --- | --- | --- |
@@ -284,7 +296,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** I like tuning around in HF band using the CH Dial function, usually in 1 kHz step instead of the main VFO. Quicker movement. Push CH.DIAL, your display will show the `CH-D` indication and turn the encoder to tune to the desired signal.
 * **CAVEAT:** If you enable the `FAST` function in the radio, the steps are multiplied by 10.
 
-# Menu 6
+# Menu 6 - Ancillary Tuning options
 
 | [HOME](#home) | [SQL](#sql) | [MCH](#MCH) | [GRP](#grp) |
 | --- | --- | --- | --- |
@@ -344,31 +356,30 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** If you want to scan the band or the memories for activity
 * **CAVEAT:** If you are in [MCH](#mch) mode and hit scan, the scan will be performed in the memories. Exit `MCH` if you want to scan the band. Ensure to set a proper [Squelch](#SQL) level for an enjoyable scan.
 
-# Menu 7
+# Menu 7 - FM Functions
 
 | [RPT](#rpt) | [REV](#rev) | [SQL OFF](#sql-off) | [T.CALL](#tcall) |
 | --- | --- | --- | --- |
 | [<= BACK](#menu-6) | **[TONE/DCS](#tonedcs)** | **[MUTE](#mute)** | [FWD =>](#menu-8) |
 
-
 ## RPT
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Selects the shift direction (above or below frequency) for proper repeater configuration.
+* **AVAILABLE OPTIONS:** Simp, +, -
+* **RX or TX?** TX
+* **WHICH MODE?** FM, C4FM
+* **WHEN TO USE:** This option is used when using the radio to hit an repeater. Usually, repeaters needs an upper or lower TX frequency offset, so the repeater gets your signal in this different uplink frequency for spreading in the repeater main frequency.
+* **CAVEAT:** The frequency shift is governed by standard values - and your 991A is aware of these frequencies and can calculate it. This is named *ARS - Automatic Repeater Shift*. If you set your radio configurations `084` and `085` to `On`, then the radio automatically calculates the transmit frequency.
 
 ## REV
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Listen to **Reverse** Frequency
+* **AVAILABLE OPTIONS:** Push-button
+* **RX or TX?** RX
+* **WHICH MODE?** FM, C4FM
+* **WHEN TO USE:** Use this functionality to check the repeater's uplink frequency - Use it to hear what the other party is actually transmitting to the repeater.
+* **CAVEAT:** Some uses: if you can hear someone transmitting in the uplink frequency, so you can determine if the fellow chap is nearby, or check the other party modulation to the repeater, etc.
 
 ## SQL OFF
-* **WHAT:** 
+* **WHAT:** Set
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
 * **WHICH MODE?** 
@@ -399,7 +410,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
-# Menu 8
+# Menu 8 - C4FM functions
 
 | [GM](#gm) | [AMS](#ams) | [X](#x) | [DIGITAL](#digital) |
 | --- | --- | --- | --- |
@@ -453,7 +464,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
-# Menu 9
+# Menu 9 - Pre-recorded playback messages
 
 | [CH1](#ch1-4) | [CH2](#ch1-4) | [CH3](#ch1-4) | [CH4](#ch1-4) |
 | --- | --- | --- | --- |
@@ -475,7 +486,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
-# Menu 10
+# Menu 10 - Bottom Row Configuration Menu
 
 | [SWAP F1](#swap-f1-f4) | [SWAP F2](#swap-f1-f4) | [SWAP F3](#swap-f1-f4) | [SWAP F4](#swap-f1-f4) |
 | --- | --- | --- | --- |
