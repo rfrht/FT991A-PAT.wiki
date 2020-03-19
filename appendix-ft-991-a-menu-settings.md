@@ -219,6 +219,13 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
+
+# Menu 5
+
+| [METER](#meter) | [RF PWR](#rf-pwr) | [MIC GAIN](#mic-gain) | [SWEEP](#sweep) |
+| --- | --- | --- | --- |
+| [<= BACK](#menu-4) | **[DT GAIN](#dt-gain)** | **[CH DIAL](#ch-dial)** | [FWD =>](#menu-6) |
+
 ## METER
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
@@ -266,6 +273,12 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHICH MODE?** 
 * **WHEN TO USE:** 
 * **CAVEAT:** 
+
+# Menu 6
+
+| [HOME](#home) | [SQL](#sql) | [MCH](#MCH) | [GRP](#grp) |
+| --- | --- | --- | --- |
+| [<= BACK](#menu-5) | **[DEC/DEL](#decdel)** | **[SCAN](#scan)** | [FWD =>](#menu-7) |
 
 ## HOME
 * **WHAT:** 
