@@ -46,8 +46,8 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **AVAILABLE OPTIONS:** On, Off
 * **RX or TX?** RX
 * **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
-* **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.)
-* **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the IPO setting. Doesn't make much sense to attenuate what you are amplifying beforehand...
+* **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.). Otherwise, you will want the attenuator to `Off`.
+* **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the IPO setting. If you see the `AMP1` or `AMP2` marking in display, move it back to IPO first. Doesn't make much sense to attenuate what you are amplifying beforehand...
 
 ## IPO
 * **WHAT:** That's an horrid and counter-intuitive name for an very common feature: Signal Amplifier.
@@ -291,28 +291,34 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 | [<= BACK](#menu-5) | **[DEC/DEL](#decdel)** | **[SCAN](#scan)** | [FWD =>](#menu-7) |
 
 ## HOME
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Recalls the Home channel to the VFO
+* **AVAILABLE OPTIONS:** Push-button
+* **RX or TX?** Tune function
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** This serves as a shortcut for recalling an favourite channel. Hit `HOME` and your radio moves back to it.
+* **CAVEAT:** How do you set the Home Channel:
+    1. Push the `HOME` button
+    2. Push the `BAND` rubber button and select the `ENT` (lower right corner of display)
+    3. Type the desired frequency and hit `ENT`
 
 ## SQL
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** That controls the squelch level.
+* **AVAILABLE OPTIONS:** 0-100
+* **RX or TX?** RX
+* **WHICH MODE?** All Modes
+* **WHEN TO USE:** Mostly in AM or FM. In SSB usually you leave it in `0` setting.
+* **CAVEAT:** If your squelch level is too tight, you may not be able to receive C4FM! Ensure that the squelch is adjusted sufficiently to open in the presence of the C4FM signal.
 
 ## MCH
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Sets the Multi Encoder to scroll **Memory** channels
+* **AVAILABLE OPTIONS:** Push-button
+* **RX or TX?** Tune function
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** Pay attention here.
+    1. Use only if you have memories set in your equipment;
+    2. If you have memories and want to scroll them, **first enter the Memory mode** by pushing the `V/M` button.
+    3. And then use the encoder to scroll throught the memories.
+* **CAVEAT:** If your radio has the `MCH` mode active (see in display), you are in VFO mode (instead of memory) and you turn the Multi encoder, expect for a pain in the ass. To exit this mode, press the `F M-List` button and set the multi to something else, like [CH Dial](#ch-dial), otherwise it will get back to presenting a list of channels in the display.
 
 ## GRP
 * **WHAT:** 
@@ -331,12 +337,12 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 * **CAVEAT:** 
 
 ## SCAN
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Engages scan mode.
+* **AVAILABLE OPTIONS:** Push-Button
+* **RX or TX?** RX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** If you want to scan the band or the memories for activity
+* **CAVEAT:** If you are in [MCH](#mch) mode and hit scan, the scan will be performed in the memories. Exit `MCH` if you want to scan the band. Ensure to set a proper [Squelch](#SQL) level for an enjoyable scan.
 
 # Menu 7
 
