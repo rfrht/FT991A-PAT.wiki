@@ -462,20 +462,20 @@ C4FM functions
 * **CAVEAT:** 
 
 ## TONE
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
+* **WHAT:** Defines the CTSS tone to be encoded or decoded in function [TONE/DCS](#tonedcs)
+* **AVAILABLE OPTIONS:** All standard tones, from `67.0 Hz` to `254.1 Hz`.
+* **RX or TX?** RX and TX
 * **WHICH MODE?** FM
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHEN TO USE:** This is used in conjunction with the [TONE/DCS](#tonedcs) setting, defining the CTSS tone to be encoded or the tone to be received and open squelch.
+* **CAVEAT:** --
 
 ## DCS
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
+* **WHAT:** Defines the DCS Code to be encoded or decoded in function [TONE/DCS](#tonedcs)
+* **AVAILABLE OPTIONS:** DCS codes from `023` to `754`.
+* **RX or TX?** RX and TX
 * **WHICH MODE?** FM
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHEN TO USE:** Also, this setting is used in conjunction with the [TONE/DCS](#tonedcs) setting, defining the DCS code to be encoded or the code to be received and open squelch.
+* **CAVEAT:** ---
 
 # Menu 9
 Pre-recorded playback messages
