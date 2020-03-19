@@ -83,7 +83,327 @@ In order to help our fellow FT-991/A owners, I wanted to document each of the me
 * **WHEN TO USE:** Do you know those operators that tune over the active frequency? Yes, those uneducated and pesky ones. Just hit DNF and get rid of them. Like magic. Unfortunately, it can't zero out whistles. Dang.
 * **CAVEAT:** 
 
-## 
+## SHIFT
+* **WHAT:** The shift function "shift" your receiving bandpass to above or below (or left or right), narrowing your signal.
+* **AVAILABLE OPTIONS:** -1200 Hz, 0 (no shift, disabled), +1200 Hz
+* **RX or TX?** TX
+* **WHICH MODE?** AM, SSB, CW
+* **WHEN TO USE:** The primary use is to defend from an adjacent signal over the lower or higher edge of your receiving signal. Use shift to dodge this interfering signal.
+* **CAVEAT:** This is also useful to make the receiving less tiring, irrespective of having or not an interfering signal - Using the shift and making the signal a bit more 'bassy' might make your reception a bit more comfortable. This option is quicker than reducing the audio [bandwidth](#width)
+
+## WIDTH
+* **WHAT:** Reduces the receiving Audio/signal Bandpass. The larger, more detailed (or full, or rich, or heavy) the audio (and more interference too), the narrow, less detail (and less interference) too.
+* **AVAILABLE OPTIONS:** Varies with each mode. For example sake, in SSB in [Narrow](#narwide) mode goes from 200-1800 Hz, while in [Wide](#narwide) the bandpass goes from 1800-3200 Hz.
+* **RX or TX?** RX
+* **WHICH MODE?** SSB, CW, RRY/PSK
+* **WHEN TO USE:** If you are receiving strong phone signals, you will want it as wide as possible. When working that challenging signal, move it to narrow and set a according bandwidth to the minimum copyable signal.
+* **CAVEAT:** In CW mode you will want it as narrow as possible.
+
+## MOX
+* **WHAT:** "Manual Operation Transmit" puts the radio in a locked transmission mode. It can be the poor's man remote PTT, hold the radio in transmit mode while you sweep the band checking the VSWR, etc.
+* **AVAILABLE OPTIONS:** Off, On
+* **RX or TX?** TX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** Testing, activating in long transmission ragchew
+* **CAVEAT:** If you put the radio in Mox mode in SSB without modulating anything, it will transmit 0W power, because differently from CW, AM or FM, there's no carrier in SSB mode! So no talk, no power. You talk, you emit power.
+
+## VOX
+* **WHAT:** "Voice Operator Transmit" is a very convenient mode - it will kick in the transmission automatically if it detects you talking. Conversely, it ends transmission if it detects mute time.
+* **AVAILABLE OPTIONS:** Off, On
+* **RX or TX?** TX
+* **WHICH MODE?** All modes
+* **WHEN TO USE:** That's for the lazy, and lazy is good. If you have an microphone close to you, and you don't want to bother on PTT, just enable Vox, start talking and the equipment does the magic. Be sure to configure it properly the trigger level in Menu `143 - Vox Gain` and the trailing grace period in Menu `144 - Vox Delay`.
+* **CAVEAT:** It is super useful for digital modes that doesn't have PTT control. You feed the audio, poof, the radio transmits. If you are feeding audio via the USB port, ensure to set the Menu `142 - Vox Select` to `Data`. [More details here](https://forums.qrz.com/index.php?threads/going-software-defined.650584/#post-5131572), check the "Radio Config" section (there's a number of other settings to be done too). Also ensure you don't have any nearby TV, stereo, other radios, your significant one (especially when picking up a fight or intimate moments) with Vox activated. Otherwise, you will certainly have assured audience.
+
+## APF
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## MONI
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## MIC-EQ
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## PROC
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## ZIN
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SPOT
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## PITCH
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## KEYER
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## BK-IN
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SPEED
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## METER
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## RF PWR
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## MIC GAIN
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SWEEP
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## DT GAIN
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## CH DIAL
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## HOME
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SQL
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## MCH
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## GRP
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## DEC/DEL
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SCAN
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## RPT
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## REV
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SQL OFF
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## T.CALL
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## TONE/DCS
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## MUTE
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## GM
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## AMS
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## X
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## DIGITAL
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## TONE
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## DCS
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## CH1-4
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## MEM
+* **WHAT:** 
+* **AVAILABLE OPTIONS:** 
+* **RX or TX?** 
+* **WHICH MODE?** 
+* **WHEN TO USE:** 
+* **CAVEAT:** 
+
+## SWAP F1-F4
 * **WHAT:** 
 * **AVAILABLE OPTIONS:** 
 * **RX or TX?** 
