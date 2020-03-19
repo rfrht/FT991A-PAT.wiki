@@ -375,7 +375,7 @@ FM Functions
 * **RX or TX?** TX
 * **WHICH MODE?** FM, C4FM
 * **WHEN TO USE:** This option is used when using the radio to hit an repeater. Usually, repeaters needs an upper or lower TX frequency offset, so the repeater gets your signal in this different uplink frequency for spreading in the repeater main frequency.
-* **CAVEAT:** The frequency shift is governed by standard values - and your 991A is aware of these frequencies and can calculate it. This is named *ARS - Automatic Repeater Shift*. If you set your radio configurations `084` and `085` to `On`, then the radio automatically calculates the transmit frequency.
+* **CAVEAT:** The frequency shift is governed by standard values - and your 991A is aware of these frequencies and can calculate it. This is named *ARS - Automatic Repeater Shift*. If you set your radio configurations `084` and `085` to `On`, then the radio automatically calculates the proper transmit shift frequency.
 
 ## REV
 * **WHAT:** Listen to **Reverse** Frequency
@@ -383,7 +383,7 @@ FM Functions
 * **RX or TX?** RX
 * **WHICH MODE?** FM, C4FM
 * **WHEN TO USE:** Use this functionality to check the repeater's uplink frequency - Use it to hear what the other party is actually transmitting to the repeater.
-* **CAVEAT:** Only of use if you are using a repeater shift (+ or -). Some uses: if you can hear someone transmitting in the uplink frequency, so you can determine if the fellow chap is nearby, or check the other party modulation to the repeater, etc.
+* **CAVEAT:** Only of use if you are using a repeater shift (+ or -). Some examples: if you can hear someone transmitting in the uplink frequency, so you can determine if the fellow chap is nearby, or check the other party modulation to the repeater, etc.
 
 ## SQL OFF
 * **WHAT:** Temporarily set your squelch to zero, opening the receiving audio
@@ -407,8 +407,8 @@ FM Functions
     1. **Off** - No tone/code encoding or decoding
     2. **ENC** - *Transmission only* - Encodes the configured CTSS [Tone](#tone) along your transmission for proper remote squelch. Very used in FM repeaters.
     3. **CTCSS** - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured CTSS [Tone](#tone) setting. Useful if you have a friend and you guys have combined an specific tone for your conversation - So when the signal matches the tone, your radio opens squelch and outputs the other party signal.
-    4. *D.ENC* - *Transmission only* - Encodes the configured [DCS](#dcs) code along your transmission for proper remote squelch. Very used in FM repeaters.
-    5. *DCS* - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured [DCS](#dcs) code setting. Useful if you have a friend and you guys have combined an specific DCS code for your conversation - So when the signal matches the code, your radio opens squelch and outputs the other party signal.
+    4. **D.ENC** - *Transmission only* - Encodes the configured [DCS](#dcs) code along your transmission for proper remote squelch. Very used in FM repeaters.
+    5. **DCS** - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured [DCS](#dcs) code setting. Useful if you have a friend and you guys have combined an specific DCS code for your conversation - So when the signal matches the code, your radio opens squelch and outputs the other party signal.
 * **RX or TX?** RX and TX
 * **WHICH MODE?** FM
 * **WHEN TO USE:** Explained in each option.
