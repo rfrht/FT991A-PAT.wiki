@@ -150,7 +150,7 @@ Miscellaneous
 
 ## APF
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** Tune function
 * **WHICH MODE?** CW
 * **WHEN TO USE:** 
@@ -189,7 +189,7 @@ CW Functions
 
 ## ZIN
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** 
 * **WHICH MODE?** CW
 * **WHEN TO USE:** 
@@ -197,7 +197,7 @@ CW Functions
 
 ## SPOT
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** 
 * **WHICH MODE?** CW
 * **WHEN TO USE:** 
@@ -276,7 +276,7 @@ Power & Gain Settings
 
 ## SWEEP
 * **WHAT:** Ah, the pesky sweep. This controls the spectrum waterfall. Keep reading.
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** If you touch it quickly, it will stop the signal waterfall. To resume it, push and hold until you hear two beeps.
@@ -310,7 +310,7 @@ Ancillary Tuning options
 
 ## HOME
 * **WHAT:** Recalls the Home frequency to the VFO
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** Tune function
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** This serves as a shortcut for recalling an favourite channel. Hit `HOME` and your radio moves back to it.
@@ -329,7 +329,7 @@ Ancillary Tuning options
 
 ## MCH
 * **WHAT:** Sets the Multi Encoder to scroll **Memory** channels
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** Tune function
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Pay attention here.
@@ -340,7 +340,7 @@ Ancillary Tuning options
 
 ## GRP
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** 
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** 
@@ -348,7 +348,7 @@ Ancillary Tuning options
 
 ## DEC/DEL
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** 
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** 
@@ -356,7 +356,7 @@ Ancillary Tuning options
 
 ## SCAN
 * **WHAT:** Engages scan mode.
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** If you want to scan the band or the memories for activity
@@ -379,7 +379,7 @@ FM Functions
 
 ## REV
 * **WHAT:** Listen to **Reverse** Frequency
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** RX
 * **WHICH MODE?** FM, C4FM
 * **WHEN TO USE:** Use this functionality to check the repeater's uplink frequency - Use it to hear what the other party is actually transmitting to the repeater.
@@ -387,7 +387,7 @@ FM Functions
 
 ## SQL OFF
 * **WHAT:** Temporarily set your squelch to zero, opening the receiving audio
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Useful when you are using squelched audio. Push the button and the squelch opens and you hear the audio, without having to reprogram the squelch level.
@@ -395,7 +395,7 @@ FM Functions
 
 ## T.CALL
 * **WHAT:** Sends an 1750 Hz Tone call
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** TX
 * **WHICH MODE?** FM
 * **WHEN TO USE:** Some repeaters requires an 1750 tone before you transmit, in order to arm the repeater. Hit `T.CALL` so the radio can activate the remote repeater.
@@ -416,7 +416,7 @@ FM Functions
 
 ## MUTE
 * **WHAT:** Quickly mute the receiving signal
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Hit the Mute button if you find inconvenient to just reduce the main radio volume.
@@ -431,7 +431,7 @@ C4FM functions
 
 ## GM
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** 
 * **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
@@ -447,7 +447,7 @@ C4FM functions
 
 ## X
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** Push buttonon
+* **AVAILABLE OPTIONS:** Push button
 * **RX or TX?** 
 * **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
