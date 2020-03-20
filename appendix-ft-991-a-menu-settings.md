@@ -7,7 +7,7 @@ This intends to be an easy-to-understand with a practical focus on 991/A menu an
 
 | The menu items are grouped | In approximate function groups |
 | --- | --- |
-| [Menu 1 - Front-End signal treatment](#menu-1) | [Menu 2 - Signal treatment and filtering](#menu-2) |
+| [Menu 1 - Front-End signal treatment](#menu-1) | [Menu 2 - Digital Signal Processing and filtering](#menu-2) |
 | [Menu 3 - Miscellaneous](#menu-3) | [Menu 4 - CW Functions](#menu-4) |
 | [Menu 5 - Power & Gain Settings](#menu-5) | [Menu 6 - Ancillary Tuning options](#menu-6) |
 | [Menu 7 - FM Functions](#menu-7) | [Menu 8 - C4FM functions](#menu-8) |
@@ -27,7 +27,7 @@ Front-End signal treatment
 * **AVAILABLE OPTIONS:** W (wide) or N (narrow)
 * **RX or TX?** RX
 * **WHICH MODE?** All modes except C4FM
-* **WHEN TO USE** While the "Wide" (W) will be more comfortable for listening for signals, there may be times where you have a strong neighbouring throwing some signal in your passband. Move it to Narrow (N), so you can (try to) escape the interfering signal.
+* **WHEN TO USE** While the "Wide" (W) will be more comfortable for listening for signals, there may be times where you have a strong neighbouring throwing some signal in your passband. Move it to Narrow (N), so you can (try to) escape the interfering signal. Also, if you are DXing, you might want to use an narrower bandwidth, because with narrower signal, you also get less noise to cope with.
 * **CAVEAT:** Use this setting in tandem with the [WIDTH](#width) function, so if you are using phone modes the narrow audio won't be too... Narrow. Also, if you are doing SSB and the audio reception might sound too tight, you might have unintentionally entered the "N" mode. Switch back to "W" mode.
 
 ## NB
@@ -36,10 +36,10 @@ Front-End signal treatment
 * **RX or TX?** RX
 * **WHICH MODE?** All except FM & C4FM
 * **WHEN TO USE:** If you hear some repetitive clicking, give NB a go!
-* **CAVEAT:** This is also useful in digital modes. And do not mistake with [DNR](#dnr)
+* **CAVEAT:** This is also useful in SSB digital modes. And do not mistake with [DNR](#dnr).
 
 ## AGC
-* **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the `Slow` behaviour. Now, if your AGC is set to `Fast`, the AGC recovers way faster and you will get to the signal in a shorter time. However, the fast tends to be uncomfortable in SSB listening when the participants have fair or better signal, moving the signal back to noise floor quickly and making noiser pauses.
+* **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the `Slow` behaviour. Now, if your AGC is set to `Fast`, the AGC recovers way faster and you will get to the signal in a shorter time. However, the fast tends to be uncomfortable in SSB listening when the participants have fair or better signal, moving the signal back to noise floor quickly and making noisier pauses.
 * **AVAILABLE OPTIONS:** Auto, Fast, Mid, Slow.
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
@@ -51,7 +51,7 @@ Front-End signal treatment
 * **AVAILABLE OPTIONS:** 10 Hz, 5 Hz
 * **RX or TX?** RX
 * **WHICH MODE?** SSB and CW.
-* **WHEN TO USE:** If you have really picky ears, use 5 Hz steps. Otherwise 10 Hz is ought be good nuff for ya.
+* **WHEN TO USE:** If you have golden ears, use 5 Hz steps. Otherwise 10 Hz is ought be good nuff for ya.
 * **CAVEAT:** --
 
 ## ATT
@@ -60,18 +60,18 @@ Front-End signal treatment
 * **RX or TX?** RX
 * **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
 * **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.). Otherwise, you will want the attenuator to `Off`.
-* **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the IPO setting. If you see the `AMP1` or `AMP2` marking in display, move it back to IPO first. Doesn't make much sense to attenuate what you are amplifying beforehand...
+* **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the `IPO` setting. If you see the `AMP1` or `AMP2` marking in display, move it back to `IPO` first. Doesn't make much sense to attenuate what you are amplifying beforehand...
 
 ## IPO
 * **WHAT:** That's an horrid and counter-intuitive name for an very common feature: Signal Amplifier.
 * **AVAILABLE OPTIONS:** IPO (Amplifier off), AMP1 (Almost quadruplicates the signal, +10 dB gain), AMP2 (Almost 7-fold amplification of a signal, +20 dB gain)
 * **RX or TX?** RX
 * **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
-* **WHEN TO USE:** Do you have a **noise floor** less than S0? Hit AMP1. Is it still under S1? Hit AMP2!!!! Otherwise, your noise floor already greater than S1? Use it in IPO.
-* **CAVEAT:** Remember that when you are amplifying a signal, you are *also amplifying the noise* - It will *hardly* make your target signal more audible! Counter-act with filters, RF Gain, something else - the preamp won't make the miracle happen. Also, don't use amplifiers with the [attenuator](#att) turned on, because... Well, defeats the purpose.
+* **WHEN TO USE:** Do you have a **noise floor** (noise floor: The amount of signal you get in idle band, without anyone transmitting) less than S0? Hit `AMP1`. Is the noise floor still under S1? You are blessed - hit `AMP2`!!!! Otherwise, your noise floor already greater than S1? Use it in `IPO`.
+* **CAVEAT:** I found amplifiers to be useful in digital modes, even with noise floor higher than S1. Also, remember that when you are amplifying a signal, you are *also amplifying the noise* - It will *hardly* make your target signal more audible! Counter-act with filters, RF Gain, something else - the preamp won't make the miracle happen. Also, don't use amplifiers with the [attenuator](#att) turned on, because... Well, defeats the purpose.
 
 # Menu 2
-Digital Signal treatment and filtering
+Digital Signal Processing and filtering
 
 | [NOTCH](#notch) | [CONT](#cont) | [DNR](#dnr) | [DNF](#dnf) |
 | --- | --- | --- | --- |
@@ -79,23 +79,23 @@ Digital Signal treatment and filtering
 
 ## NOTCH
 * **WHAT:** This is a special kind of filter that blanks out a narrow part of a signal.
-* **AVAILABLE OPTIONS:** Off, 10 to 3200 Hz
+* **AVAILABLE OPTIONS:** Off, 10 to 3200 Hz. Use with "Multi" encoder.
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
-* **WHEN TO USE:** Very but *VERY* useful in digital modes. In phone mode, it is supplanted by the [DNF](#dnf) function (see below). Enable it to knock-out the interfering signal. Works better if you have a visualization of the interfering signal, otherwise you will have to seek turning the multi encoder until you get rid of the offending beat/signal.
+* **WHEN TO USE:** Very but *VERY* useful in digital modes. In phone mode, it is supplanted by the [DNF](#dnf) function (see link). Enable it to knock-out the interfering signal. Works better if you have a visualization of the interfering signal, otherwise you will have to seek turning the multi encoder until you get rid of the offending beat/signal.
 * **CAVEAT:** This is **GREAT** to defend from a strong signal in FT-8! Check [this article](https://forums.qrz.com/index.php?threads/a-few-ft-8-trickery-for-yaesu-and-other-radios.673842/). Ensure to have your menu setting `114 - IF Notch Width` set to `NARROW`.
 
 ## CONT
 * **WHAT:** Contour is an Yaesu Special filter that differently from a Notch filter that kills an target signal, the contour only slightly attenuate around the target receiving audio frequency.
-* **AVAILABLE OPTIONS:** Off, 10 to 3200 Hz
+* **AVAILABLE OPTIONS:** Off, 10 to 3200 Hz. Use with "Multi" encoder.
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
-* **WHEN TO USE:** Do you know that strident audio from some operator? You can turn on the Contour and make that signal sound a bit better and least harsh.
+* **WHEN TO USE:** Do you know that strident audio from some operator? You can enable Contour filter, tune it around and make that signal sound a bit better and least harsh.
 * **CAVEAT:** Not of super duper use in Digital modes. More useful in phone modes.
 
 ## DNR
 * **WHAT:** This is one of the finest functions of this equipment: The Digital Noise Reducer. The task is performed by the radio's DSP (Digital Signal Processor) and the aim is to remove as much as possible the shhhhhhhhhhhhhh noise from a signal.
-* **AVAILABLE OPTIONS:** Off, 1-15
+* **AVAILABLE OPTIONS:** Off, 1-15. Use with "Multi" encoder.
 * **RX or TX?** RX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** Nice to make your receiving less tiring, getting rid of the regular band noise. The settings 1-15 are actually different DSP *programs*. Start with 1, stick to the one that yields the most comfortable receiving. Do *not* use in digital modes!
@@ -111,7 +111,7 @@ Digital Signal treatment and filtering
 
 ## SHIFT
 * **WHAT:** The shift function "shift" your receiving bandpass to above or below (or left or right), narrowing your signal.
-* **AVAILABLE OPTIONS:** -1200 Hz, 0 (no shift, disabled), +1200 Hz
+* **AVAILABLE OPTIONS:** -1200 Hz, 0 (no shift, disabled), +1200. Hz Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** The primary use is to defend from an adjacent signal over the lower or higher edge of your receiving signal. Use shift to dodge this interfering signal.
@@ -119,7 +119,7 @@ Digital Signal treatment and filtering
 
 ## WIDTH
 * **WHAT:** Reduces the receiving Audio/signal Bandpass. The larger, more detailed (or full, or rich, or heavy) the audio (and more interference too), the narrow, less detail (and less interference) too.
-* **AVAILABLE OPTIONS:** Varies with each mode. For example sake, in SSB in [Narrow](#narwide) mode goes from 200-1800 Hz, while in [Wide](#narwide) the bandpass goes from 1800-3200 Hz.
+* **AVAILABLE OPTIONS:** Varies with each mode. For example sake, in SSB in [Narrow](#narwide) mode goes from 200-1800 Hz, while in [Wide](#narwide) the bandpass goes from 1800-3200 Hz. Use with "Multi" encoder.
 * **RX or TX?** RX
 * **WHICH MODE?** SSB, CW, RRY/PSK
 * **WHEN TO USE:** If you are receiving strong phone signals, you will want it as wide as possible. When working that challenging signal, move it to narrow and set a according bandwidth to the minimum copyable signal.
@@ -150,15 +150,15 @@ Miscellaneous
 
 ## APF
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
+* **AVAILABLE OPTIONS:** Push buttonon
+* **RX or TX?** Tune function
+* **WHICH MODE?** CW
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
 ## MONI
 * **WHAT:** Monitor - plays back in audio output the actual audio that is being modulated and sent to the radio transmit block.
-* **AVAILABLE OPTIONS:** Off, 0-100
+* **AVAILABLE OPTIONS:** Off, 0-100. Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** AM, SSB, Digital
 * **WHEN TO USE:** The MONI function is very useful for check what you are actually putting the radio to transmit. So you can check how are you sounding, the equalization, the processor level, etc. The down point is that... Well, as you speak you don't have much of an ability to hear yourself properly. The 0-100 level sets how loud will be the feedback.
@@ -174,7 +174,7 @@ Miscellaneous
 
 ## PROC
 * **WHAT:** Speech Processor
-* **AVAILABLE OPTIONS:** Off, 1-99
+* **AVAILABLE OPTIONS:** Off, 1-99. Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** AM, SSB
 * **WHEN TO USE:** Useful in phone modes. Adds "punch" or "talk power" to your modulation, by a number of audio processing techniques performed by the transceiver's DSP. If you are really curious how speech processors work, check [this datasheet](https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/SSM2165.PDF).
@@ -189,23 +189,23 @@ CW Functions
 
 ## ZIN
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** CW
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
 ## SPOT
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** CW
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
 ## PITCH
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Use with "Multi" encoder.
 * **RX or TX?** 
 * **WHICH MODE?** 
 * **WHEN TO USE:** 
@@ -229,7 +229,7 @@ CW Functions
 
 ## SPEED
 * **WHAT:** Defines the [Keyer](#keyer) encoding speed in words per minutes (WPM).
-* **AVAILABLE OPTIONS:** 4 - 60 WPM
+* **AVAILABLE OPTIONS:** 4 - 60 WPM. Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** CW
 * **WHEN TO USE:** Only relevant if you have enabled the built-in [Keyer](#keyer) and have it in iambic mode.
@@ -260,7 +260,7 @@ Power & Gain Settings
 
 ## RF PWR
 * **WHAT:** Transmit Power
-* **AVAILABLE OPTIONS:** 5-100W HF-6m (AM: 40W); 5-50W 144 & 430
+* **AVAILABLE OPTIONS:** 5-100W HF-6m (AM: 40W); 5-50W 144 & 430. Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Set the proper transmit power.
@@ -268,7 +268,7 @@ Power & Gain Settings
 
 ## MIC GAIN
 * **WHAT:** Front Mic port gain
-* **AVAILABLE OPTIONS:** 1-100
+* **AVAILABLE OPTIONS:** 1-100. Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** All modes but CW
 * **WHEN TO USE:** In SSB, use it in tandem with [ALC](#meter) monitor. Check the link reference for proper Mic gain level.
@@ -276,7 +276,7 @@ Power & Gain Settings
 
 ## SWEEP
 * **WHAT:** Ah, the pesky sweep. This controls the spectrum waterfall. Keep reading.
-* **AVAILABLE OPTIONS:** Push-button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** If you touch it quickly, it will stop the signal waterfall. To resume it, push and hold until you hear two beeps.
@@ -284,7 +284,7 @@ Power & Gain Settings
 
 ## DT GAIN
 * **WHAT:** Similarly from [MIC GAIN](#mic-gain), this functionality controls the gain in the rear ports of the radio: The RTTY/Data DIN connector or the USB port. Those are controlled by DT GAIN.
-* **AVAILABLE OPTIONS:** 1-100
+* **AVAILABLE OPTIONS:** 1-100. Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** All modes but CW
 * **WHEN TO USE:** If you are using SSB Digital modes, use it in tandem with [ALC](#meter) monitor.
@@ -310,7 +310,7 @@ Ancillary Tuning options
 
 ## HOME
 * **WHAT:** Recalls the Home frequency to the VFO
-* **AVAILABLE OPTIONS:** Push-button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** Tune function
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** This serves as a shortcut for recalling an favourite channel. Hit `HOME` and your radio moves back to it.
@@ -321,7 +321,7 @@ Ancillary Tuning options
 
 ## SQL
 * **WHAT:** That controls the squelch level.
-* **AVAILABLE OPTIONS:** 0-100
+* **AVAILABLE OPTIONS:** 0-100. Use with "Multi" encoder.
 * **RX or TX?** RX
 * **WHICH MODE?** All Modes
 * **WHEN TO USE:** Mostly in AM or FM. In SSB usually you leave it in `0` setting.
@@ -329,7 +329,7 @@ Ancillary Tuning options
 
 ## MCH
 * **WHAT:** Sets the Multi Encoder to scroll **Memory** channels
-* **AVAILABLE OPTIONS:** Push-button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** Tune function
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Pay attention here.
@@ -340,23 +340,23 @@ Ancillary Tuning options
 
 ## GRP
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** All modes
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
 ## DEC/DEL
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** 
-* **WHICH MODE?** 
+* **WHICH MODE?** All modes
 * **WHEN TO USE:** 
 * **CAVEAT:** 
 
 ## SCAN
 * **WHAT:** Engages scan mode.
-* **AVAILABLE OPTIONS:** Push-Button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** If you want to scan the band or the memories for activity
@@ -379,7 +379,7 @@ FM Functions
 
 ## REV
 * **WHAT:** Listen to **Reverse** Frequency
-* **AVAILABLE OPTIONS:** Push-button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** RX
 * **WHICH MODE?** FM, C4FM
 * **WHEN TO USE:** Use this functionality to check the repeater's uplink frequency - Use it to hear what the other party is actually transmitting to the repeater.
@@ -387,7 +387,7 @@ FM Functions
 
 ## SQL OFF
 * **WHAT:** Temporarily set your squelch to zero, opening the receiving audio
-* **AVAILABLE OPTIONS:** Push-Button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Useful when you are using squelched audio. Push the button and the squelch opens and you hear the audio, without having to reprogram the squelch level.
@@ -395,7 +395,7 @@ FM Functions
 
 ## T.CALL
 * **WHAT:** Sends an 1750 Hz Tone call
-* **AVAILABLE OPTIONS:** Push-Button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** TX
 * **WHICH MODE?** FM
 * **WHEN TO USE:** Some repeaters requires an 1750 tone before you transmit, in order to arm the repeater. Hit `T.CALL` so the radio can activate the remote repeater.
@@ -416,7 +416,7 @@ FM Functions
 
 ## MUTE
 * **WHAT:** Quickly mute the receiving signal
-* **AVAILABLE OPTIONS:** Push-Button
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Hit the Mute button if you find inconvenient to just reduce the main radio volume.
@@ -431,7 +431,7 @@ C4FM functions
 
 ## GM
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** 
 * **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
@@ -447,7 +447,7 @@ C4FM functions
 
 ## X
 * **WHAT:** 
-* **AVAILABLE OPTIONS:** 
+* **AVAILABLE OPTIONS:** Push buttonon
 * **RX or TX?** 
 * **WHICH MODE?** C4FM
 * **WHEN TO USE:** 
@@ -463,7 +463,7 @@ C4FM functions
 
 ## TONE
 * **WHAT:** Defines the CTSS tone to be encoded or decoded in function [TONE/DCS](#tonedcs)
-* **AVAILABLE OPTIONS:** All standard tones, from `67.0 Hz` to `254.1 Hz`.
+* **AVAILABLE OPTIONS:** All standard tones, from `67.0 Hz` to `254.1 Hz`. Use with "Multi" encoder.
 * **RX or TX?** RX and TX
 * **WHICH MODE?** FM
 * **WHEN TO USE:** This is used in conjunction with the [TONE/DCS](#tonedcs) setting, defining the CTSS tone to be encoded or the tone to be received and open squelch.
@@ -471,34 +471,34 @@ C4FM functions
 
 ## DCS
 * **WHAT:** Defines the DCS Code to be encoded or decoded in function [TONE/DCS](#tonedcs)
-* **AVAILABLE OPTIONS:** DCS codes from `023` to `754`.
+* **AVAILABLE OPTIONS:** DCS codes from `023` to `754`. Use with "Multi" encoder.
 * **RX or TX?** RX and TX
 * **WHICH MODE?** FM
 * **WHEN TO USE:** Also, this setting is used in conjunction with the [TONE/DCS](#tonedcs) setting, defining the DCS code to be encoded or the code to be received and open squelch.
 * **CAVEAT:** ---
 
 # Menu 9
-Pre-recorded playback messages
+Record & playback pre-recorded messages
 
-| [CH1](#ch1-4) | [CH2](#ch1-4) | [CH3](#ch1-4) | [CH4](#ch1-4) |
+| [CH1](#ch1-5) | [CH2](#ch1-5) | [CH3](#ch1-5) | [CH4](#ch1-5) |
 | --- | --- | --- | --- |
-| [<= BACK](#menu-8) | **[CH5](#ch1-4)** | **[MEM](#mem)** | [FWD =>](#menu-10) |
+| [<= BACK](#menu-8) | **[CH5](#ch1-5)** | **[MEM](#mem)** | [FWD =>](#menu-10) |
 
-## CH1-4
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+## CH1-5
+* **WHAT:** Plays an previously recorded message.
+* **AVAILABLE OPTIONS:** Push Buton
+* **RX or TX?** TX
+* **WHICH MODE?** CW, SSB, AM
+* **WHEN TO USE:** This is a useful tool to play repetitive messages, like CQ, reports, etc.
+* **CAVEAT:** You will only get the feedback if you enable the [Moni](#moni) function. Also, you will only actually transmit if you have the [BK-IN](#bk-in) enabled. With BK-IN off, you will only hear the playback without transmitting (if you have enabled Moni and in a suitable volume). These playbacks are also done by the Remote Control unit FH-2. **IF** you are into the Do-It-Yourself, instead of coughing around $100 in a new one, you can build yours for less than $10 - [Check this project](https://github.com/rfrht/RFH-2).
 
 ## MEM
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Records a new message for [CH 1-5](#ch1-5) buttons
+* **AVAILABLE OPTIONS:** Push Button
+* **RX or TX?** --
+* **WHICH MODE?** CW, SSB, AM
+* **WHEN TO USE:** Hit the `MEM` button and then the desired [CH 1-5](#ch1-5) button to assign a voice message to that button.
+* **CAVEAT:** To start the recording, hold PTT. To end the recording, push the `MEM` button. You are limited to 20 seconds for each button.
 
 # Menu 10
 Bottom Row Configuration Menu
@@ -508,11 +508,11 @@ Bottom Row Configuration Menu
 | [<= BACK](#menu-9) |  |  | [FWD =>](#menu-1) |
 
 ## SWAP F1-F4
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
-* **WHICH MODE?** 
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHAT:** Reprograms the bottom button row of your transceiver to any function you like!
+* **AVAILABLE OPTIONS:** Push button
+* **RX or TX?** --
+* **WHICH MODE?** All Modes
+* **WHEN TO USE:** *Do not miss it!* This is a handy function that will enable you to have four of your most favourite and useful functions at your reach in the bottom row of the menu! Just hit the button, the bottom row button will start flashing, find your desired function, push it and poof - it will show in the bottom line. Simple as that. A MUST.
+* **CAVEAT:** Each mode (C4FM, CW, SSB, FM, AM) has its own setting for the bottom row! Be sure to customize the bottom row with the most used settings by you in each mode! For example, in FM I have [Meter](#meter), [Vox](#vox), [MCH](#mch) and [Scan](#scan). In SSB on the other hand, I have [Meter](#meter), [Ch Dial](#ch-dial), [Vox](#vox) and [DNR](#dnr).
 
 ![Yaesu FT-991A Menu Settings](https://rf3.org:8443/q/wink-menus.png)
