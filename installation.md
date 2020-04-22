@@ -28,6 +28,11 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 
 
 ### RX9
+
+**BIG FAT WARNING**
+
+The RX9 is only used up to Revision N! If you are building Revision O, **be sure to check for [this post](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/page-3)**! From Rev. O onwards we will be using **TX9** instead, which is tapped from a different point!
+
 ![FT-991/A RX9 tap point ](https://rf3.org:8443/q/pat-991a/15-rx9-tap.jpg)
 
 *RX9 signal tap location*
