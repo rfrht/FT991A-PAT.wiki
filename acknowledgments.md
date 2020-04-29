@@ -10,5 +10,6 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [Rupert Dobrounig](https://www.qrz.com/db/OE2DOR) for sharing entirely [(project, schematics, board)](https://github.com/Lightning1984/FT991A-PAT/) his Panadapter project, that was a huge source of inspiration to me.
 * [John Ehrenreich (KC3LNW)](https://www.qrz.com/db/KC3LNW) for trying the project and giving a third-party perspective to the project and some great ideas
 * [The QRZ Community](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/)
+* [Trent Pierce](https://www.qrz.com/db/N5NXZ) for providing [FT-991 tap pictures](../installation#ft-991-if) and the [heads up](https://forums.qrz.com/index.php?threads/ft-991-panadapter-and-hdsdr-huge-signal-at-tuned-frequency.703576/) on HupRF suggested tap point and its slew of problems.
 
 ## THANK YOU!! \o/
