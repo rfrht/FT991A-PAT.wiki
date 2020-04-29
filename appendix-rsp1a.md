@@ -4,7 +4,7 @@ Some people are "Go Big or Die Trying".
 
 [Seth Rhodes](https://www.qrz.com/db/KN4ZXN) ran the extra mile and thanks to an defective RTL-SDR, he scored bonus awesomeness points and managed to deploy an SDRPlay RSP1A inside the radio - and with that comes superior hardware, BPF, etc. - Tips hat! o/
 
-A few pictures from his enterprise.
+A few pictures from his enterprise. Click on images to enlarge.
 
 ## Lodging
 [![RSP1A positioning inside FT-991A](https://rf3.org:8443/q/pat-991a/rsp-inside-radio-scaled.jpg)](https://rf3.org:8443/q/pat-991a/rsp-inside-radio.jpg)
