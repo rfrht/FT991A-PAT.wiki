@@ -42,7 +42,11 @@ If using a FT-991 (non-A), you will also need to tap the signal using solder. Do
 
 ![FT-991 tap point](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/ft-991-tap-point.png)
 
-FT-991 (non-A) IF tap point schematic
+*FT-991 (non-A) IF tap point schematic*
+
+![FT-991 (non-A) IF tap point picture](https://rf3.org:8443/q/pat-991a/ft-991-if-tap-point.jpg)
+
+*FT-991 (Non-A) IF tap point picture - In this sample, [N5NXZ](https://www.qrz.com/db/N5NXZ) chosen to tap from the first RF switch. Notice that due to picture angle, it might suggest that he tapped the edge pin - it is not, it is the middle pin.*
 
 ### FT-991A IF
 If you own a A model, then just plug a U.FL coax cable to the Scope unit port (`J26`):
