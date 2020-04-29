@@ -11,5 +11,6 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [John Ehrenreich (KC3LNW)](https://www.qrz.com/db/KC3LNW) for trying the project and giving a third-party perspective to the project and some great ideas
 * [The QRZ Community](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/)
 * [Trent Pierce](https://www.qrz.com/db/N5NXZ) for providing [FT-991 tap pictures](installation#ft-991-if) and the [heads up](https://forums.qrz.com/index.php?threads/ft-991-panadapter-and-hdsdr-huge-signal-at-tuned-frequency.703576/) on HupRF suggested tap point and its slew of problems.
+* [Seth Rhodes](https://www.qrz.com/db/KN4ZXN) for trying the project and running the extra mile: He actually deployed an [RSP1A](https://www.sdrplay.com/rsp1a/) in his 991A instead of the RTL-SDR!
 
 ## THANK YOU!! \o/
