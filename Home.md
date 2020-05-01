@@ -10,32 +10,36 @@ While the project originally aimed to make everything contained inside the radio
 
 **NEW**. Now there's also a [Light Edition](https://github.com/rfrht/FT991A-PAT/wiki/appendix-the-light-edition), with fewer whistles and bells, simpler to build and potential more gain - be sure to check it prior to selecting the right one for you.
 
-## [01 - Project Overview](https://github.com/rfrht/FT991A-PAT/wiki/project-overview)
+## [01 - Project Overview](project-overview)
 
-## [02 - Technical Details](https://github.com/rfrht/FT991A-PAT/wiki/technical-description)
+## [02 - Technical Details](technical-description)
 
-## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
+## [03 - Advantages](advantages)
 
-## [04 - Building the Board](https://github.com/rfrht/FT991A-PAT/wiki/building-the-board)
+## [04 - Building the Board](building-the-board)
 
-## [05 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
+## [05 - Testing](testing)
 
-## [06 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
+## [06 - Main Unit USB Controller Replacement](usb-controller-replacement)
 
-## [07 - Install](https://github.com/rfrht/FT991A-PAT/wiki/installation)
+## [07 - Install](installation)
 
-## [08 - Software Configuration](https://github.com/rfrht/FT991A-PAT/wiki/software-configuration)
+## [08 - Software Configuration](software-configuration)
 
-## [09 - Acknowledgments](https://github.com/rfrht/FT991A-PAT/wiki/acknowledgments)
+## [09 - Acknowledgments](acknowledgments)
 
-## [Appendix 1 - The Light Edition Board](https://github.com/rfrht/FT991A-PAT/wiki/appendix-the-light-edition)
+## [Appendix 1 - The Light Edition Board](appendix-the-light-edition)
 
-## [Appendix 2 - Other install possibilities](https://github.com/rfrht/FT991A-PAT/wiki/appendix-assembly-variations)
+## [Appendix 2 - Other install possibilities](appendix-assembly-variations)
 
-## [Appendix 3 - Directly tuning the IF frequency](https://github.com/rfrht/FT991A-PAT/wiki/Directly-Tune-FT-991-A-IF-Frequency)
+## [Appendix 3 - Directly tuning the IF frequency](Directly-Tune-FT-991-A-IF-Frequency)
 
-## [Appendix 4 - Using RTL-SDR GPIO Ports](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio)
+## [Appendix 4 - Using RTL-SDR GPIO Ports](appendix-rtl-sdr-gpio)
 
-## [Appendix 5 - FT-991/A Input Preselector Filter characterization](https://github.com/rfrht/FT991A-PAT/wiki/appendix-preselector-rx-stage-characteristics)
+## [Appendix 5 - FT-991/A Input Preselector Filter characterization](appendix-preselector-rx-stage-characteristics)
 
-## [Appendix 6 - IC-7300 implementation](https://github.com/rfrht/FT991A-PAT/wiki/appendix-implementing-in-a-ic-7300)
+## [Appendix 6 - Sharing your serial port with other applications](appendix-sharing-serial-port)
+
+## [Appendix 7 - Raising the bar: Embedding an RSP1A instead of an RTL-SDR](appendix-rsp1a)
+
+## [Appendix 8 - IC-7300 implementation](https://github.com/rfrht/FT991A-PAT/wiki/appendix-implementing-in-a-ic-7300)
