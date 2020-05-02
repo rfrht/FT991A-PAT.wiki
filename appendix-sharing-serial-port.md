@@ -5,7 +5,7 @@ A very common shortcoming with our CAT-enabled transceivers is the lack of shari
 One alternative is to use HRD, but that depends on:
 
 1. You having a software that can talk to the HRD API;
-2. Paying for it.
+2. Actually having HRD running - and I'm not super fond of this software.
 
 Some hams wants to use CAT while doing FT8 for example and using N1MM. Or something else.
 
