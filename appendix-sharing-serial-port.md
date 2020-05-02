@@ -7,7 +7,7 @@ One alternative is to use HRD, but that depends on:
 1. You having a software that can talk to the HRD API;
 2. Actually having HRD running - and I'm not super fond of this software.
 
-Some hams wants to use CAT while doing FT8 for example and using N1MM. Or something else.
+Some hams wants to use CAT while doing FT8 for example and using N1MM. Or something else. In my case, having my Panadapter running while using my [CAT buttons](https://github.com/rfrht/Voicemeeter-FT-991A/).
 
 A viable solution involves using [Eterlogic's VSPE](http://www.eterlogic.com/Products.VSPE.html).
 
