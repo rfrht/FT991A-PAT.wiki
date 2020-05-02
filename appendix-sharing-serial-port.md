@@ -61,3 +61,5 @@ Without further ado, let's proceed to the instructions.
 You have to **first** start VSPE prior to opening your programs! Otherwise, it will not work! That's why I have suggested steps 11 and 12, so you can make this as seamless as possible.
 
 Enjoy!
+
+![yay!](https://rf3.org:8443/q/wink-serial.png)
