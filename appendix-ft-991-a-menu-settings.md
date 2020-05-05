@@ -99,7 +99,7 @@ Digital Signal Processing and filtering
 * **RX or TX?** RX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** Nice to make your receiving less tiring, getting rid of the regular band noise. The settings 1-15 are actually different DSP *programs*. Start with 1, stick to the one that yields the most comfortable receiving. Do *not* use in digital modes!
-* **CAVEAT:** This is not an signal maker or an miraculous godsend: If the target signal is pretty marginal and close to the noise level, you will definitely hear the "bubblish" or "waterish" audio. Because, the DSP just doesn't have enough signal to filter out, it confounds the signal and noise level. The solution? Better antenna.
+* **CAVEAT:** This is not an signal maker or an miraculous godsend: If the target signal is pretty marginal and close to the noise level, you will definitely hear the "bubblish" or "waterish" audio. Because, the DSP just doesn't have enough signal to filter out, it confounds the signal and noise level. The solution? [Check this article](/rfrht/FT-991A/wiki/FT-991A-DSP-and-DNR-performance), there are some tactics over here to help counteract interferences.
 
 ## DNF
 * **WHAT:** Digital Noise Filter, AKA Autonotch, is one of my favourite functions of this radio. When enabled, it "listens" to what you are receiving, and if is there any beats / carrier / beep / tune, the DNF will intercept and kill that signal off. Automagically. Yea.
