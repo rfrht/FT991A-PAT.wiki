@@ -3,6 +3,8 @@ I have found that the transceiver manual is um... Less than friendly, let's say.
 
 This intends to be an easy-to-understand with a practical focus on 991/A menu and functionalities.
 
+See also: [FT-991/A Articles, hints, tips and tricks](https://github.com/rfrht/FT-991A/wiki)
+
 ## Table of Contents
 
 | The menu items are grouped | In approximate function groups |
