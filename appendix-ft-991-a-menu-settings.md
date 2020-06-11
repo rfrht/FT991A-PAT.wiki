@@ -112,8 +112,8 @@ Digital Signal Processing and filtering
 * **CAVEAT:** UNLESS you have an constant interfering signal, you won't want the DNF on all the time - gives some kind of 'bottled' effect to the audio, due to the DSP scanning and trying to neutralize potential offending signals. So unless in need, keep it `OFF`.
 
 ## SHIFT
-* **WHAT:** The shift function "shift" (doh) your receiving bandpass to above or below (or left or right), removing either the bass or treble part of the signal depending to the direction that you set the shift - narrowing the received signal.
-* **AVAILABLE OPTIONS:** -1200 Hz, 0 (no shift, disabled), +1200. Hz Use with "Multi" encoder.
+* **WHAT:** The shift function "shifts" (doh again) your receiving bandpass to above or below (or left or right), removing either the bass or treble part of the signal depending to the direction that you set the shift - narrowing the received signal.
+* **AVAILABLE OPTIONS:** -1200 Hz to +1200 Hz.  `0` means no shift, disabled. Set with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** The primary use is to defend from an adjacent signal over the lower or higher edge of your receiving signal. Use shift to dodge this interfering signal.
