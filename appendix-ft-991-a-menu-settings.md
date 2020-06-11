@@ -29,7 +29,7 @@ Front-End signal treatment
 * **AVAILABLE OPTIONS:** W (wide) or N (narrow)
 * **RX or TX?** RX
 * **WHICH MODE?** All modes except C4FM
-* **WHEN TO USE** While the "Wide" (W) will be more comfortable for listening for signals, there may be times where you have a strong neighbouring throwing some signal in your passband. Move it to Narrow (N), so you can (try to) escape the interfering signal. Also, if you are DXing, you might want to use an narrower bandwidth, because with narrower signal, you also get less noise to cope with.
+* **WHEN TO USE** While the *Wide* (W) will be more comfortable for listening for signals, there may be times where you have a strong neighbouring throwing some signal in your passband. Move it to *Narrow* (N), so you can (try to) escape the interfering signal. Also, if you are DXing, you might want to use an narrower bandwidth, because with narrower signal, you also get less noise to cope with. The *Narrow* mode is also useful in digital modes and FT8, so you can dodge that nearby QRO station attacking your AGC - Learn more in [this article](/rfrht/FT-991A/wiki/Using-FT-991A-Filters-to-Improve-your-FT-8-Reception).
 * **CAVEAT:** Use this setting in tandem with the [WIDTH](#width) function, so if you are using phone modes the narrow audio won't be too... Narrow. Also, if you are doing SSB and the audio reception might sound too tight, you might have unintentionally entered the "N" mode. Switch back to "W" mode.
 
 ## NB
@@ -41,11 +41,11 @@ Front-End signal treatment
 * **CAVEAT:** This is also useful in SSB digital modes. And do not mistake with [DNR](#dnr).
 
 ## AGC
-* **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the `Slow` behaviour. Now, if your AGC is set to `Fast`, the AGC recovers way faster and you will get to the signal in a shorter time. However, the fast tends to be uncomfortable in SSB listening when the participants have fair or better signal, moving the signal back to noise floor quickly and making noisier pauses.
+* **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the `Slow` behaviour. Now, if your AGC is set to `Fast`, the AGC recovers way faster and you will get to the signal in a shorter time. However, the `Fast` tends to be uncomfortable in SSB phone when the participants have fair or better signal, getting back to the noise floor quickly and making noisier speech pauses/silence.
 * **AVAILABLE OPTIONS:** Auto, Fast, Mid, Slow.
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
-* **WHEN TO USE:** If doing phone, leave it in `Auto` or `Slow` - Unless you are doing DX or hard to copy station, then the `Fast` is an must.
+* **WHEN TO USE:** If doing phone, leave it in `Auto` or `Slow` - Unless you are doing DX or hard to copy station, then the `Fast` is a must.
 * **CAVEAT:** The default `Auto` setting will define Fast for Digital / CW and `Slow` for SSB.
 
 ## 5/10 Hz
@@ -61,7 +61,7 @@ Front-End signal treatment
 * **AVAILABLE OPTIONS:** On, Off
 * **RX or TX?** RX
 * **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
-* **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.). Otherwise, you will want the attenuator to `Off`.
+* **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.) - that's actually a good trick! Otherwise, you will want the attenuator to `Off`.
 * **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the `IPO` setting. If you see the `AMP1` or `AMP2` marking in display, move it back to `IPO` first. Doesn't make much sense to attenuate what you are amplifying beforehand...
 
 ## IPO
@@ -85,7 +85,7 @@ Digital Signal Processing and filtering
 * **RX or TX?** RX
 * **WHICH MODE?** CW, SSB, AM
 * **WHEN TO USE:** Very but *VERY* useful in digital modes. In phone mode, it is supplanted by the [DNF](#dnf) function (see link). Enable it to knock-out the interfering signal. Works better if you have a visualization of the interfering signal, otherwise you will have to seek turning the multi encoder until you get rid of the offending beat/signal.
-* **CAVEAT:** This is **GREAT** to defend from a strong signal in FT-8! Check [this article](https://forums.qrz.com/index.php?threads/a-few-ft-8-trickery-for-yaesu-and-other-radios.673842/). Ensure to have your menu setting `114 - IF Notch Width` set to `NARROW`.
+* **CAVEAT:** This is **GREAT** to defend from a strong signal in FT-8! Check [this article](/rfrht/FT-991A/wiki/Using-FT-991A-Filters-to-Improve-your-FT-8-Reception). Ensure to have your menu setting `114 - IF Notch Width` set to `NARROW`.
 
 ## CONT
 * **WHAT:** Contour is an Yaesu Special filter that differently from a Notch filter that kills an target signal, the contour only slightly attenuate around the target receiving audio frequency.
@@ -104,20 +104,20 @@ Digital Signal Processing and filtering
 * **CAVEAT:** This is not an signal maker or an miraculous godsend: If the target signal is pretty marginal and close to the noise level, you will definitely hear the "bubblish" or "waterish" audio. Because, the DSP just doesn't have enough signal to filter out, it confounds the signal and noise level. The solution? [Check this article](/rfrht/FT-991A/wiki/FT-991A-DSP-and-DNR-performance), there are some tactics over here to help counteract interferences.
 
 ## DNF
-* **WHAT:** Digital Noise Filter, AKA Autonotch, is one of my favourite functions of this radio. When enabled, it "listens" to what you are receiving, and if is there any beats / carrier / beep / tune, the DNF will intercept and kill that signal off. Automagically. Yea.
+* **WHAT:** Digital Noise Filter, AKA Autonotch, is one of my favourite functions of this radio. When enabled, it "listens" to what you are receiving, and if is there any beats / carrier / birdies / beep / tune, the DNF will intercept and kill that signal off. Automagically. Yea.
 * **AVAILABLE OPTIONS:** On, Off
 * **RX or TX?** RX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** Do you know those operators that likes tune over the active frequency? Yes, those uneducated and pesky ones. Just hit DNF and get rid of them. Like magic. Unfortunately, it can't zero out whistles. Dang.
-* **CAVEAT:** 
+* **CAVEAT:** UNLESS you have an constant interfering signal, you won't want the DNF on all the time - gives some kind of 'bottled' effect to the audio, due to the DSP scanning and trying to neutralize potential offending signals. So unless in need, keep it `OFF`.
 
 ## SHIFT
-* **WHAT:** The shift function "shift" your receiving bandpass to above or below (or left or right), removing either the bass or treble part of the signal depending to the direction that you set the shift - narrowing the received signal.
+* **WHAT:** The shift function "shift" (doh) your receiving bandpass to above or below (or left or right), removing either the bass or treble part of the signal depending to the direction that you set the shift - narrowing the received signal.
 * **AVAILABLE OPTIONS:** -1200 Hz, 0 (no shift, disabled), +1200. Hz Use with "Multi" encoder.
 * **RX or TX?** TX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** The primary use is to defend from an adjacent signal over the lower or higher edge of your receiving signal. Use shift to dodge this interfering signal.
-* **CAVEAT:** This is also useful to make the receiving less tiring, irrespective of having or not an interfering signal - Using the shift and making the signal a bit more 'bassy' might make your reception a bit more comfortable.
+* **CAVEAT:** This is also useful to make the receiving less tiring, irrespective of having or not an interfering signal - Try using Shift between `-600` and `-200` together with [DNR](#DNR) - I promise you will love it!
 
 ## WIDTH
 * **WHAT:** Changes the receiving Audio/signal Bandpass. The larger, more detailed (or full, or rich, or heavy) the audio (and more interference too); the narrow, less detail, more strong on mid-level tones (and less interference) too.
