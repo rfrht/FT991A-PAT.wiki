@@ -7,6 +7,8 @@ No extra external wires, ports or drilling holes in the radio.
 
 There's a RF switch that either connects the IF tap to the amplifier, or grounds the amplifier. The default state is to ground the amplifier.
 
+Generally, you will want to stick to the Lite version and steer clear from the Rev O-Full.
+
 **Revision O Full extras**
 
 Revision O-Full also sports an selectable 3 MHz Band-pass Filter centered in 67 MHz, in order to mitigate signal images and interferences in the Panadapter. The BPF is enable by driving a 3V signal to the `BPF` pad in the board.
