@@ -4,11 +4,11 @@ First, prepare the tap of signals of interest coming from the radio. We will tap
 
 - IF signal
 - USB data
-- RX9
+- TX9
 - 5V
 - 13.8V
 
-## Preparing Voltage and RX9 terminals.
+## Preparing Voltage and TX9 terminals.
 As these signals does not require any special filtering, use a Female Jumper Cable terminal.
 
 
@@ -27,15 +27,14 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 *FT-991/A 5V tap point - Use the solder pad Test Point*
 
 
-### RX9
+### TX9
+The TX9 signal causes the panadapter board to disconnect from the IF line during transmissions, in order to avoid (or mitigate) possibly strong signals in the SDR with potential damage.
 
-**BIG FAT WARNING**
+The signal is tapped from the Main Unit, and it causes the RF Switch to connect the RF line to a RF ground, essentially disconnecting the SDR from the IF line during transmissions.
 
-The RX9 is only used up to Revision N! If you are building Revision O, **be sure to check for [this post](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/page-3)**! From Rev. O onwards we will be using **TX9** instead, which is tapped from a different point!
+![FT-991/A TX9 tap point ](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/tx9.jpg)
 
-![FT-991/A RX9 tap point ](https://rf3.org:8443/q/pat-991a/15-rx9-tap.jpg)
-
-*RX9 signal tap location*
+*TX9 signal tap location*
 
 ### FT-991 IF
 If using a FT-991 (non-A), you will also need to tap the signal using solder. Do it properly. Use a coax cable, be sure to ground it and tap the signal as per below schematic:
@@ -68,7 +67,7 @@ The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB an
 
 ![RTL-SDR comparison](https://rf3.org:8443/q/pat-991a/sdr-gpio.jpg)
 
-*GPIO soldering* 
+*GPIO soldering (only in Full version, ==>> no need in Lite version <<==)*
 
 * Take another string of the USB cable and solder the connector where it used to have a USB connector. Solder only the white (USBDP), green (USBDM) and the shield. Leave black and red unused. Leave the gun. Take the cannoli.
 
@@ -78,7 +77,7 @@ The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB an
 
 Use some Kapton tape to isolate your SDR (it would be a nice touch to leave the borders exposed, because they are ground planes) and wrap your dongle with copper tape. You should have something like this:
 
-![RTL-SDR ready for storage](https://rf3.org:8443/q/pat-991a/sdr-connections.jpg)
+![RTL-SDR ready for lodging](https://rf3.org:8443/q/pat-991a/sdr-connections.jpg)
 
 *RTL-SDR with the needed connections*
 
@@ -91,17 +90,18 @@ Connect Main Unit's IF tap to the panadapter `IF IN` connector.
 Connect the SCP unit `IF` signal to the `SCP OUT` connector on the Panadapter.
 Connect the 13.8V line to the female connector.
 
-The SDR rest nicely near the front panel.
+The SDR rest nicely near the front panel, over the flat cables.
 
 Put the SDR at the desired position. Connect to the nearby 5V line.
 Unscrew a bit the nearby Main Unit screw and screw the GND cable to this screw, in order to secure a good ground connection.
 Route the IF signal coax following the ATU unit to the panadapter board.
-Route the GPIO cable and connect the respective GPIO cables to the `RX_EN`, `BPF` and `BYPASS` pads 
+
+**ONLY IN FULL VERSION, NO NEED IN LITE VERSION** Route the GPIO cable and connect the respective GPIO cables to the `BYP`, `BPF` and `DIS` pads 
 
 ---
-![Install site](https://rf3.org:8443/q/pat-991a/panadapter-installed.jpg)
+![Install site](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/FT991-PAT_Installed.jpg)
 
-*Panadapter install site*
+*Panadapter and SDR Installed in FT-991A*
 
 ### It's DONE!
 Check and re-check every connection. If you have any questions, file a Github issue or contact me (I'm good on QRZ.com).
