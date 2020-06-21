@@ -1,28 +1,36 @@
 # Technical Description
-The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency, taking advantage of the radio's pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters, along providing a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of other bands. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
+The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency (69.450 MHz), taking advantage of the radio's front-end pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters.
+
+The board has provisions to only tap the signal when the radio is not transmitting, using the `TX9` signal from the Radio. As soon the `TX9` signal is present, the RF switch isolates the SDR, avoiding potentially strong signals that could damage your SDR.
+
+This provides a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of other bands. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
+
+I got a report of a [successful deployment of SDRPlay RSP1A](/rfrht/FT991A-PAT/wiki/appendix-rsp1a) instead of the RTL-SDR, which provides stunning 6 MHz of bandwidth.
 
 ![Panadapter Block Diagram](https://rf3.org:8443/q/pat-991a/00-rev-m-block-diagram.png)
 
 *Panadapter Block Diagram and radio connections*
 
-In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` with a `USB2514BI` USB hub, in order to get another extra USB port to connect the SDR. Read more in [Installation](https://github.com/rfrht/FT991A-PAT/wiki/installation).
+In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` with a `USB2514BI` USB hub, in order to get another extra USB port to connect the SDR. Read more in [Installation](/rfrht/FT991A-PAT/wiki/installation).
+
+*Radio Block Diagram and Tap point*
+
+In order to disrupt the IF signal to a minimal, the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
 
 ![Radio USB bus Enumeration](https://rf3.org:8443/q/pat-991a/usb-bus.png)
 
 *USB Enumeration of the Radio containing the Panadapter*
 
-The board has provisions to only tap the signal with both a user control (a GPIO signal from the SDR) **and** when the radio is not transmitting, using the RX9 signal from the Radio. You can work around it and apply a 2 ~ 5 V to the `RX_EN` line, and 9V to the `RX9` line.
+## Revision O-Full extras
+Revision O-Full also sports an selectable 3 MHz Band-pass Filter centered in 67 MHz, in order to mitigate signal images and interferences in the Panadapter. The BPF is enable by driving a 3V signal to the `BPF` pad in the board.
+In this step, another RF switch will route the IF signal either straight out to the next step (default state) or route it through a 69.450 MHz 3-pole Chebyshev Band-Pass filter, 3 MHz wide, which will filter out any strong signals off the SDR receiving band (and causing image issues). This is controlled by the `BPF` pad, activating in the presence of 3V in this pad.
 
-The IF signal is tapped on the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters (which would limit the bandwidth to a few kHz):
+There is also a "Bypass" switch, that will cause the IF signal to bypass the amplifier and go straight to the SDR. Notice that it imposes a signal penalty to the Scope Unit and general radio sensitivity - generally you will not want to play with it, unless you really know what you are doing. Enable the "Bypass" mode by driving a 3V signal do the `BYP` pad in the board.
+
+Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line.
+
+The IF signal is tapped from the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters.
 
 ![Radio Block Diagram](https://rf3.org:8443/q/pat-991a/radio-summary.png)
-
-*Radio Block Diagram and Tap point*
-
-The board receives the IF signal from the radio. At the default state, the initial RF switch keeps the signal isolated, not tapping the signal. Upon receiving both `RX9` **and** the `GPIO_29` signal from the SDR, the switch flips to open and then conducts the IF signal forward in the board.
-
-~~In the next step, another RF switch will route the IF signal either straight out to the next step (default state) or route it through a 69.450 MHz 3-pole Chebyshev Band-Pass filter, 3 MHz wide, which will filter out any strong signals off the SDR receiving band (and causing image issues). This is controlled by the SDR's `GPIO_30` signal and the default state is to pass through.~~
-
-In this last step, the signal will either enter a Low Noise Amplifier (default state) or else forwarded unamplified to the `SDR OUT` port. This RF switch is commanded by the SDR's `GPIO_31` line and the default state is to pass through the Amplifier. 
 
 ## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
