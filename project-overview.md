@@ -7,7 +7,7 @@ No extra external wires, ports or drilling holes in the radio.
 
 There's a RF switch that either connects the IF tap to the amplifier, or grounds the amplifier. The default state is to ground the amplifier.
 
-![Panadapter Block Diagram](https://user-images.githubusercontent.com/3044503/85232330-83915580-b3d4-11ea-8d0a-2743a9f660d0.png)
+[![Panadapter Block Diagram](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)
 
 *Panadapter Block Diagram and radio connections*
 
