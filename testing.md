@@ -4,9 +4,8 @@ Prior to integrate the panadapter with the radio, besides the obvious [testing](
 
 And here are the results!
 
-[![Testing the panadapter](/rfrht/FT991A-PAT/blob/PAT-Light/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/PAT-Light/Design/dut.jpg)
-
-*The Revision O - Lite in Debug Mode*
+## Equipments
+Besides the obligatory multimeter, it helps *a lot* to have an VNA and knowing how to run it in S21 mode - This is how you can measure the gain and ensure that you have a working board.
 
 ## Power
 Revision N & later features a simpler configuration: The MC78L09A provides max. 100 mA when regulating from 13.8V to 9V - And the NCP553 provides max. 80 mA current to the 3V lines. Expect the 13.8V current draw to be less than 20 mA.
@@ -100,5 +99,30 @@ The linearity improves a lot if you disable the amplifier and put the board in B
 I'm positive that with a few pF here and there I can get the filter to where I aimed.
 
 Tips hat to Karl! **Thank you**.
+
+## Troubleshooting
+If your board does not work right off the bat, do not panic. It happens - yes!
+
+In my case, it was because of forgetting entirely to solder the other side of a component, wrong orientation, shorts, insufficient soldering.
+
+How to track the problem?
+
+Start with the basics - Power. Ensure that you have 3V in the NCP553 regulator - if you got voltage, that automatically implies that you have 13.8V and 9V a-ok.
+
+Next step, use your VNA as a signal generator (it generates a signal when sweeping for VSWR) at, say 30 MHz, for example (this is the max. frequency that some antenna testers can do and older 'scopes can view too).
+
+[![Testing the panadapter](/rfrht/FT991A-PAT/blob/PAT-Light/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/PAT-Light/Design/dut.jpg)
+
+*The Revision O - Lite in Debug Mode. Click to enlarge*
+
+If you have it - use the [probe tip ground spring](https://electronics.stackexchange.com/questions/491355/oscilloscope-probe-points), in order to provide a way cleaner output to your Oscilloscope. Use the ground plane holes to anchor the coil. Use the scale around 200 mV in your scope.
+
+The 1 nF caps are your friends - They are large, easy to identify, access and are only involved in RF stages. Inject the signal in the `IF_IN` port and follow it in the first 1 nF cap, before the RF switch - you should have a strong signal here. That's your reality check. If it is not, you have a problem with your UMCC connector or the signal generator.
+
+So, sanity check done - got the signal, start following it. Start with the 1nF right after the IF port. Then, the 1 nF after the RF switch.
+
+To test the J310, remove the 1K resistor near the NCP553 regulator - And then test the left side of the 1 nF between the 2SC5086 and the J310. If you have signal at the left side of the cap, it's your 2SC5086 soldering. Happened to me, twice.
+
+After you got this working, then try the upper side of the 1 nF next to the 100R - that's the final DC isolation prior to the SDR out.
 
 ## [06 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
