@@ -13,7 +13,7 @@ The board has provisions to only tap the signal when the radio is not transmitti
 
 This provides a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of VHF and UHF bands within the 2.4 MHz bandwidth. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
 
-![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232330-83915580-b3d4-11ea-8d0a-2743a9f660d0.png)
+[![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)
 
 *Panadapter, Revision O - Lite Version, Block diagram*
 
@@ -33,7 +33,7 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line.
 
-[![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232516-a96b2a00-b3d5-11ea-9bde-915a01e40bcb.png)](https://user-images.githubusercontent.com/3044503/85232516-a96b2a00-b3d5-11ea-9bde-915a01e40bcb.png)
+[![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232657-02878d80-b3d7-11ea-86f6-3b920bb49556.png)](https://user-images.githubusercontent.com/3044503/85232657-02878d80-b3d7-11ea-86f6-3b920bb49556.png)
 
 *Panadapter, Revision O - Full Version, Block diagram. Click to enlarge.*
 
