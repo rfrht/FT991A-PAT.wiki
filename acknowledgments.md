@@ -2,7 +2,6 @@
 
 This board would not be possible with the help of many GREAT persons. A special thank you for:
 
-* My loving Wife and Daughter, for their patience during my long hours streak trying to figure this out;
 * [Gordon Hudson (AD5GG)](https://www.qrz.com/db/AD5GG) for his invaluable and experienced opinions on my *endless* (and a few stupid) questions
 * [Hugo Marçal (PY2UGO)](https://www.qrz.com/db/PY2UGO) for his patience, friendship, availability, opinions and ninja trick bag
 * [Yvo Muniz](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid) for his patience, ninja soldering skills and keeping my radio in great shape
@@ -12,5 +11,6 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [The QRZ Community](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/)
 * [Trent Pierce](https://www.qrz.com/db/N5NXZ) for providing [FT-991 tap pictures](installation#ft-991-if) and the [heads up](https://forums.qrz.com/index.php?threads/ft-991-panadapter-and-hdsdr-huge-signal-at-tuned-frequency.703576/) on HupRF suggested tap point and its slew of problems.
 * [Seth Rhodes](https://www.qrz.com/db/KN4ZXN) for trying the project and running the extra mile: He actually [deployed an RSP1A](appendix-rsp1a) in his 991A instead of the RTL-SDR!
+* [Karl-Arne](https://www.qrz.com/db/SM0AOM) for the [BPF design](https://github.com/rfrht/FT991A-PAT/wiki/testing#band-pass-filter)
 
 ## THANK YOU!! \o/
