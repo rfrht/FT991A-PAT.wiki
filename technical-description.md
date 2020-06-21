@@ -13,13 +13,15 @@ I got a report of a [successful deployment of SDRPlay RSP1A](/rfrht/FT991A-PAT/w
 
 In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` with a `USB2514BI` USB hub, in order to get another extra USB port to connect the SDR. Read more in [Installation](/rfrht/FT991A-PAT/wiki/installation).
 
-*Radio Block Diagram and Tap point*
-
-In order to disrupt the IF signal to a minimal, the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
-
 ![Radio USB bus Enumeration](https://rf3.org:8443/q/pat-991a/usb-bus.png)
 
 *USB Enumeration of the Radio containing the Panadapter*
+
+In order to disrupt the IF signal to a minimal, the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
+
+![Radio Block Diagram](https://rf3.org:8443/q/pat-991a/radio-summary.png)
+
+*Radio Block Diagram and Tap point*
 
 ## Revision O-Full extras
 Revision O-Full also sports an selectable 3 MHz Band-pass Filter centered in 67 MHz, in order to mitigate signal images and interferences in the Panadapter. The BPF is enable by driving a 3V signal to the `BPF` pad in the board.
@@ -30,7 +32,5 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line.
 
 The IF signal is tapped from the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters.
-
-![Radio Block Diagram](https://rf3.org:8443/q/pat-991a/radio-summary.png)
 
 ## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
