@@ -7,10 +7,10 @@ No extra external wires, ports or drilling holes in the radio.
 
 There's a RF switch that either connects the IF tap to the amplifier, or grounds the amplifier. The default state is to ground the amplifier.
 
-In Rev. O-Full, there are a few controllable functions (described in next chapter), but generally, you will want to stick to the Lite version and steer clear from the Rev O-Full.
-
-![Panadapter Block Diagram](https://rf3.org:8443/q/pat-991a/00-rev-m-block-diagram.png)
+![Panadapter Block Diagram](https://user-images.githubusercontent.com/3044503/85232330-83915580-b3d4-11ea-8d0a-2743a9f660d0.png)
 
 *Panadapter Block Diagram and radio connections*
+
+In Rev. O-Full, there are a few controllable functions (described in next chapter), but generally, you will want to stick to the Lite version and steer clear from the Rev O-Full.
 
 ## [02 - Technical Details](https://github.com/rfrht/FT991A-PAT/wiki/technical-description)
