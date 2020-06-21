@@ -3,15 +3,19 @@ The objective of this project is to convert the FT-991A to a real SDR, providing
 
 The IF signal is tapped from the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters.
 
-In order to disrupt the IF signal to a minimal, the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
-
 ![Radio Block Diagram](https://rf3.org:8443/q/pat-991a/radio-summary.png)
 
 *Radio Block Diagram and Tap point*
 
+In order to disrupt the IF signal to a minimal, the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
+
 The board has provisions to only tap the signal when the radio is not transmitting, using the `TX9` signal from the Radio. As soon the `TX9` signal is present, the RF switch isolates the SDR, avoiding potentially strong signals that could damage your SDR.
 
 This provides a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of VHF and UHF bands within the 2.4 MHz bandwidth. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
+
+![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232330-83915580-b3d4-11ea-8d0a-2743a9f660d0.png)
+
+*Panadapter, Revision O - Lite Version, Block diagram*
 
 I got a report of a [successful deployment of SDRPlay RSP1A](/rfrht/FT991A-PAT/wiki/appendix-rsp1a) instead of the RTL-SDR, which provides stunning 6 MHz of bandwidth.
 
@@ -29,8 +33,8 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line.
 
-![Panadapter Block Diagram](https://rf3.org:8443/q/pat-991a/00-rev-m-block-diagram.png)
+![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232516-a96b2a00-b3d5-11ea-9bde-915a01e40bcb.png)
 
-*Panadapter Block Diagram and radio connections*
+*Panadapter, Revision O - Full Version, Block diagram*
 
 ## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
