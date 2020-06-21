@@ -18,7 +18,7 @@ Coupled with a [rosin pen](https://www.digikey.com/product-detail/en/mg-chemical
 
 2. The Bill of Materials is provided in a format that contains Digikey's part number - Just upload the [BOM .CSV file](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/bom-ft991-panadapter.csv) to [Digi-key's shopping cart](https://www.digikey.com/ordering/ShoppingCart). It will load automagically in your shopping cart.
 
-Revision N currently costs $2 for PCB and around $25 for parts (before shipping & tax).
+Revision O - Lite Version currently costs $2 for PCB and around $14 for parts (before shipping & tax).
 
 ![Revision N unpopulated board - top side](https://user-images.githubusercontent.com/3044503/85232894-38c60c80-b3d9-11ea-8f6c-947286e7b079.jpg)
 
