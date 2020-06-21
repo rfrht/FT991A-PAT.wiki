@@ -2,7 +2,7 @@
 
 ## A testimonial on SMD soldering and required tools
 
-I won't be discussing here the main unit USB hub replacement - **that** requires advanced soldering skills, way beyond my par.
+I won't be discussing here the main unit USB hub replacement - **that** requires advanced soldering skills, way beyond my par and [deserves an chapter of its own](/rfrht/FT991A-PAT/wiki/usb-controller-replacement).
 
 Coming back to the board, I didn't (and still don't) have a strong background on soldering stuff - This was actually my first SMD enterprise - but guess what: I enjoyed a *lot*.
 
