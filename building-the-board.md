@@ -20,11 +20,11 @@ Coupled with a [rosin pen](https://www.digikey.com/product-detail/en/mg-chemical
 
 Revision N currently costs $2 for PCB and around $25 for parts (before shipping & tax).
 
-![Revision N unpopulated board - top side](https://rf3.org:8443/q/pat-991a/unpopulated-board-top.jpg)
+![Revision N unpopulated board - top side](https://user-images.githubusercontent.com/3044503/85232894-38c60c80-b3d9-11ea-8f6c-947286e7b079.jpg)
 
 *Revision N unpopulated board - top side*
 
-![Revision N unpopulated board - bottom side](https://rf3.org:8443/q/pat-991a/unpopulated-board-bottom.jpg)
+![Revision N unpopulated board - bottom side](https://user-images.githubusercontent.com/3044503/85232892-3663b280-b3d9-11ea-985d-51dca8d7ff63.jpg)
 
 *Revision N unpopulated board - bottom side*
 
@@ -43,7 +43,7 @@ Do yourself this favour.
 
 Look ma, no hands!
 
-![Revision O - Lite fully assembled board - bottom side](/rfrht/FT991A-PAT/blob/PAT-Light/Design/board-bottom.jpg)
+![Revision O - Lite fully assembled board - bottom side](https://user-images.githubusercontent.com/3044503/85232888-32d02b80-b3d9-11ea-9ec0-6748dcaf4b3d.jpg)
 
 *Revision O - Lite fully assembled board - bottom side*
 
