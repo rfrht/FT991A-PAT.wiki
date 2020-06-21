@@ -2,9 +2,11 @@
 
 ## A testimonial on SMD soldering and required tools
 
-I won't be discussing here the main unit USB hub replacement - **that** requires advanced soldering skills, way lower than my par.
+I won't be discussing here the main unit USB hub replacement - **that** requires advanced soldering skills, way beyond my par.
 
 Coming back to the board, I didn't (and still don't) have a strong background on soldering stuff - This was actually my first SMD enterprise - but guess what: I enjoyed a *lot*.
+
+The RF Switch (PE4259) and the LNA (2SC5086) will be more challenging to solder - but entirely doable with an looking glass.
 
 All it took was a thin tip soldering iron - My friend [Hugo](https://www.qrz.com/db/PY2UGO) was kind enough to lend me one of those [El Cheapo Amazon USB soldering irons](https://www.amazon.com/DAOKI-Professional-Soldering-Indicator-Portable/dp/B01EE4WBJU/ref=sr_1_9?crid=2IYCYROLPJ9C7&keywords=usb+soldering+iron&qid=1574894738&s=electronics&sprefix=usb+sold%2Celectronics%2C276&sr=1-9) - and oh boy, they are **perfect** for the job: Thin tip, heats in a jiffy, lightweight, very malleable and comfortable!
 
@@ -41,13 +43,12 @@ Do yourself this favour.
 
 Look ma, no hands!
 
-![Revision N fully assembled board - bottom side](https://rf3.org:8443/q/pat-991a/assembled-board-bottom.jpg)
+![Revision O - Lite fully assembled board - bottom side](/rfrht/FT991A-PAT/blob/PAT-Light/Design/board-bottom.jpg)
 
-*Revision N fully assembled board - bottom side*
+*Revision O - Lite fully assembled board - bottom side*
 
 ![Revision N fully assembled board - top side](https://rf3.org:8443/q/pat-991a/assembled-board-top.jpg)
 
 *Revision N fully assembled board - top side*
-
 
 ## [05 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
