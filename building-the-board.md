@@ -24,13 +24,13 @@ Revision O - Lite Version currently costs $2 for PCB and around $14 for parts (b
 
 Consider buying extra quantity of components in order to be able to fix any wrongdoing.
 
-![Revision N unpopulated board - top side](https://user-images.githubusercontent.com/3044503/85232894-38c60c80-b3d9-11ea-8f6c-947286e7b079.jpg)
+![Panadapter Board FT-991 Revision O Lite board - top side](https://user-images.githubusercontent.com/3044503/85232894-38c60c80-b3d9-11ea-8f6c-947286e7b079.jpg)
 
-*Revision N unpopulated board - top side*
+*Revision O Lite Version unpopulated board - top side*
 
-![Revision N unpopulated board - bottom side](https://user-images.githubusercontent.com/3044503/85232892-3663b280-b3d9-11ea-985d-51dca8d7ff63.jpg)
+![Panadapter Board FT-991 Revision O Lite board - bottom side](https://user-images.githubusercontent.com/3044503/85232892-3663b280-b3d9-11ea-985d-51dca8d7ff63.jpg)
 
-*Revision N unpopulated board - bottom side*
+*Revision O Lite Version - bottom side*
 
 ## Assembling the board
 
@@ -38,6 +38,8 @@ In order to assemble the board, you will need reasonable soldering skills and a 
 Estimated effort: Around 1h-1h30 to solder the entire board.
 
 Some devices (all Q and D devices) are ESD-sensitive. So ensure that you have countermeasures against it, especially in low humidity environments.
+
+I also found (the hard way) that the El-Cheapo soldering iron that not only is not isolated, but it is also **hot on 5V** in its tip! So ensure to not have your board grounded when soldering it, otherwise you might zap the components.
 
 Another *pro-tip*: Ensure to have the CAD file opened nearby so you can check pin 1 layout from some ICs - It doesn't hurt to thave the Data Sheet of the ICs handy too.
 
@@ -52,9 +54,5 @@ Look ma, no hands!
 ![Revision O - Lite fully assembled board - bottom side](https://user-images.githubusercontent.com/3044503/85232888-32d02b80-b3d9-11ea-9ec0-6748dcaf4b3d.jpg)
 
 *Revision O - Lite fully assembled board - bottom side*
-
-![Revision N fully assembled board - top side](https://rf3.org:8443/q/pat-991a/assembled-board-top.jpg)
-
-*Revision N fully assembled board - top side*
 
 ## [05 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
