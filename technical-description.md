@@ -33,8 +33,8 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line.
 
-![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232516-a96b2a00-b3d5-11ea-9bde-915a01e40bcb.png)
+[![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232516-a96b2a00-b3d5-11ea-9bde-915a01e40bcb.png)](https://user-images.githubusercontent.com/3044503/85232516-a96b2a00-b3d5-11ea-9bde-915a01e40bcb.png)
 
-*Panadapter, Revision O - Full Version, Block diagram*
+*Panadapter, Revision O - Full Version, Block diagram. Click to enlarge.*
 
 ## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
