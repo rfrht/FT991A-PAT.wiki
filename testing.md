@@ -84,7 +84,7 @@ In Revision O Full Version, [Karl-Arne](https://www.qrz.com/db/SM0AOM) [helped m
 
 Considering the intricacies of such filter, to my surprise we got a near-hit in the filter!
 
-While originally we projected the filter center frequency around 69.5 MHz, I got a fully working BPF centered at 67 MHz and around 2 MHz wide!
+While originally we [projected the filter center frequency around 69.5 MHz](https://user-images.githubusercontent.com/3044503/85908507-af08ab80-b7eb-11ea-8404-67eba5e752c5.png), I got a fully working BPF centered at 67 MHz and around 2 MHz wide - only a 2.5 MHz miss! <grins>
 
 [![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)
 
@@ -96,9 +96,9 @@ The linearity improves a lot if you disable the amplifier and put the board in B
 
 *Revision O Full Version Band-Pass Filter - Without amplifier*
 
-I'm positive that with a few pF here and there I can get the filter to where I aimed.
+By playing with component values in LTSpice, I found that changing the 62 pF cap to 56 pF might do the trick. Will test it in the coming months.
 
-Tips hat to Karl! **Thank you**.
+Tips hat to Karl-Arne - **Thank you**.
 
 ## Troubleshooting
 If your board does not work right off the bat, do not panic. It happens - yes!
