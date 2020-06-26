@@ -96,7 +96,7 @@ The linearity improves a lot if you disable the amplifier and put the board in B
 
 *Revision O Full Version Band-Pass Filter - Without amplifier*
 
-By playing with component values in LTSpice, I found that changing the 62 pF cap to 56 pF might do the trick. Will test it in the coming months.
+By playing with component values in LTSpice, I found that changing the 62 pF caps to 56 pF might do the trick - at least in LTSpice I got the [BPF skewed towards higher frequencies](https://user-images.githubusercontent.com/3044503/85908693-7cab7e00-b7ec-11ea-8107-274c6a912918.png). Will test it in the coming months.
 
 Tips hat to Karl-Arne - **Thank you**.
 
