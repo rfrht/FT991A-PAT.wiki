@@ -86,13 +86,13 @@ Considering the intricacies of such filter, to my surprise we got a near-hit in 
 
 While originally we projected the filter center frequency around 69.5 MHz, I got a fully working BPF centered at 67 MHz and around 2 MHz wide!
 
-![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)
+[![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)
 
 *Revision O Full Version Band-Pass Filter - With amplifier*
 
 The linearity improves a lot if you disable the amplifier and put the board in Bypass mode:
 
-![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224028-c1bf5280-b39d-11ea-8fa9-9a3cd1ac49c6.png)
+[![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224028-c1bf5280-b39d-11ea-8fa9-9a3cd1ac49c6.png)](https://user-images.githubusercontent.com/3044503/85224028-c1bf5280-b39d-11ea-8fa9-9a3cd1ac49c6.png)
 
 *Revision O Full Version Band-Pass Filter - Without amplifier*
 
