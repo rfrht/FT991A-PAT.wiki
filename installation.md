@@ -13,14 +13,22 @@ As these signals does not require any special filtering, use a Female Jumper Cab
 
 
 ### 13.8 V
+Use **this exact side of the component** to tap the 13.8V power - it is at the load side of the fuse. If something goes wrong with your board, it will blow the fuse, instead of blowing your radio 13.8V line. And we don't want it.
+
 ![FT-991/A 13.8V tap point](https://rf3.org:8443/q/pat-991a/16-13.8v.jpg)
 
 *FT-991/A 13.8V tap point*
 
 ### 5 V
+Use the test point right after the connector - it is a small solder blob next to the connector.
+
+The 5V line is indicated in the picture for reference only: **Do not tap from the connector! Use the test point depicted in the next picture!**
+
 ![FT-991/A 5V connector](https://rf3.org:8443/q/pat-991a/aa-5v-tap-point-board.jpg)
 
 *FT-991/A 5V connector - Third lead from bottom to top*
+
+Solder your 5V line to the test point
 
 ![FT-991/A 5V tap point](https://rf3.org:8443/q/pat-991a/5v-tap-point-schema.jpg)
 
@@ -32,12 +40,12 @@ The TX9 signal causes the panadapter board to disconnect from the IF line during
 
 The signal is tapped from the Main Unit, and it causes the RF Switch to connect the RF line to a RF ground, essentially disconnecting the SDR from the IF line during transmissions.
 
-![FT-991/A TX9 tap point ](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/tx9.jpg)
+[![FT-991/A TX9 tap point ](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/tx9.jpg)](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/tx9.jpg)
 
-*TX9 signal tap location*
+*TX9 signal tap location - click to enlarge*
 
 ### FT-991 IF
-If using a FT-991 (non-A), you will also need to tap the signal using solder. Do it properly. Use a coax cable, be sure to ground it and tap the signal as per below schematic:
+If you have a FT-991 **(non-A)**, you will also need to tap the signal using solder. Do it properly. Use a coax cable, be sure to ground it and tap the signal as per below schematic:
 
 ![FT-991 tap point](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/ft-991-tap-point.png)
 
@@ -48,16 +56,16 @@ If using a FT-991 (non-A), you will also need to tap the signal using solder. Do
 *FT-991 (Non-A) IF tap point picture - In this sample, [N5NXZ](https://www.qrz.com/db/N5NXZ) chosen to tap from the first RF switch. Notice that due to picture angle, it might suggest that he tapped the edge pin - it is not, it is the middle pin.*
 
 ### FT-991A IF
-If you own a A model, then just plug a U.FL coax cable to the Scope unit port (`J26`):
+If you own a **991A** model, then just plug a U.FL coax cable to the Scope unit port (`J26`):
 
 ![FT-991A tap point](https://rf3.org:8443/q/pat-991a/15-if-tap.jpg)
 
 *FT-991A IF tap point*
 
 ### SDR
-The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB and SMA connector. You will need to strip it out entirely and get to the bare board.
+The RTL-SDR will not fit inside the radio as is with its aluminum cover, USB and SMA connector. You will need to strip it out entirely and get to the bare board.
 
-* Solder a rather long (~15 cm) coax cable terminated with a U.FL connector where it had a SMA connector.
+* Solder a rather long (~15 cm) [coax cable terminated with a U.FL connector](https://www.digikey.com/product-detail/en/molex/0731160075/WM9564-ND/3880891) where it had a SMA connector.
 
 ![RTL-SDR comparison](https://rf3.org:8443/q/pat-991a/aa-sdr.jpg)
 
@@ -67,7 +75,7 @@ The RTL-SDR will not fit inside the radio as is, with its aluminum cover, USB an
 
 ![RTL-SDR comparison](https://rf3.org:8443/q/pat-991a/sdr-gpio.jpg)
 
-*GPIO soldering (only in Full version, ==>> no need in Lite version <<==)*
+*GPIO soldering (only in Full version, ==>> not needed in Lite version <<==)*
 
 * Take another string of the USB cable and solder the connector where it used to have a USB connector. Solder only the white (USBDP), green (USBDM) and the shield. Leave black and red unused. Leave the gun. Take the cannoli.
 
@@ -82,19 +90,17 @@ Use some Kapton tape to isolate your SDR (it would be a nice touch to leave the 
 *RTL-SDR with the needed connections*
 
 ### Connecting
-Now it is only (grins) matter of connecting everything together.
-
-Mount back the SCP Unit. Do *not* connect the IF in back to the J26.
-
-Connect Main Unit's IF tap to the panadapter `IF IN` connector.
-Connect the SCP unit `IF` signal to the `SCP OUT` connector on the Panadapter.
-Connect the 13.8V line to the female connector.
+* Now it is only (grins) matter of connecting everything together.
+* Mount back the SCP Unit. Do *not* connect the IF in back to the J26.
+* Connect Main Unit's IF tap to the panadapter `IF IN` connector.
+* Connect the SCP unit `IF` signal to the `SCP OUT` connector on the Panadapter.
+* Connect the 13.8V line to the female connector.
 
 The SDR rest nicely near the front panel, over the flat cables.
 
-Put the SDR at the desired position. Connect to the nearby 5V line.
-Unscrew a bit the nearby Main Unit screw and screw the GND cable to this screw, in order to secure a good ground connection.
-Route the IF signal coax following the ATU unit to the panadapter board.
+* Put the SDR at the desired position. Connect to the nearby 5V line.
+* Unscrew a bit the nearby Main Unit screw and screw the GND cable to this screw, in order to secure a good ground connection.
+* Route the IF signal coax following the ATU unit to the panadapter board.
 
 **ONLY IN FULL VERSION, NO NEED IN LITE VERSION** Route the GPIO cable and connect the respective GPIO cables to the `BYP`, `BPF` and `DIS` pads 
 
