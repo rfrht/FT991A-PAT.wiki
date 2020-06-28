@@ -1,0 +1,27 @@
+# pSemi PE4259 RF port behaviour when port is not selected
+
+Let the below circuit:
+
+![psemi-circuit1](https://user-images.githubusercontent.com/3044503/85957646-72f95600-b965-11ea-83fb-5f7290bdc805.png)
+
+The RF switch taps the signal between X4 and X5, and feeds to the `RF2` (the normally connected) port of the PE4259.
+
+When the Inhibit signal goes high, the RF switch connects the `RFC` line to the `RF1` - which I have designed as grounded.
+
+But - What happens to the `RF2` port when Inhibit is high - and we have `RF1` connected to `RFC`?
+
+When testing the Panadapter boards, I found in the VNA testing to X4 and X5 (I was measuring the board's insertion loss; S21), that when Inhibit is high, I have an non-neglectable signal loss in `RF2` line - I expected the RF switch, when the port is not selected, to disturb the signal to a minimum. See the VNA sweep from 10-100 MHz:
+
+![pat-lite-tx9-il](https://user-images.githubusercontent.com/3044503/85957664-8e646100-b965-11ea-9848-a3866a0556c2.png)
+
+When the Inhibit signal is "Low", then I find the marginal Insertion Loss that I expected to have when testing S21 between X4 and X5. But, when Inhibit is high, there's this huge signal attenuation - which I expected to be undisturbed.
+
+Reading the [datasheet](https://www.psemi.com/pdf/datasheets/pe4259ds.pdf), it clearly states that PE4259 is an reflective type RF switch - Thus, again, I expected it to just reflect the signal back, without any termination - or grounding.
+
+However, in a closer look in the PE4259 diagram in datasheet reveals the following:
+
+![psemi-circuit2](https://user-images.githubusercontent.com/3044503/85957647-742a8300-b965-11ea-92d2-e3bf51539985.png)
+
+Notice the red circles - For what I can see here, the default state for an unconnected `RF` port, is to have it **grounded inside the chip** - which would explain the signal loss.
+
+Consulted pSemi Tech Support - let's see what's the official word about that.
