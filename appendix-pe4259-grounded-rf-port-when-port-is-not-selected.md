@@ -24,10 +24,8 @@ However, in a closer look in the PE4259 diagram in datasheet reveals the followi
 
 Notice the red circles - For what I can see here, the default state for an unconnected `RF` port, is to have it **grounded inside the chip** - which would explain the signal loss.
 
-Consulted pSemi Tech Support - let's see what's the official word about that.
-
 # Resolution
-The always competent Gordon Brown from [IntegralRF](https://integralrf.com/) explained me that while the PE4259 is indeed an **reflective** RF switch, there are *Reflective Open* and *Reflective Short* subtypes - And the PE4529 belongs to the **reflective short** RF switch type - which causes the **unselected** `RF` port to be in short to the ground state.
+The always competent Gordon Brown from [IntegralRF](https://integralrf.com/) explained me (and I got this confirmed from Peregrine Semiconductor, the RF switch manufacturer, tips hat to Alex o/) that while the PE4259 is indeed an **reflective** RF switch, there are *Reflective Open* and *Reflective Short* subtypes - And the PE4529 belongs to the **reflective short** RF switch type - which causes the **unselected** `RF` port to be in short to the ground state.
 
 In order to counteract it, I have flipped the RF Switch - and as a bonus point, taking advantage of the switch design, I was even able to get rid of a cap.
 
