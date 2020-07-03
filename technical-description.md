@@ -13,13 +13,13 @@ The board has provisions to only tap the signal when the radio is not transmitti
 
 This provides a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of VHF and UHF bands within the 2.4 MHz bandwidth. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
 
-[![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)
+[![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/86501212-3d8da780-bd6d-11ea-9667-4a524179a8db.png)](https://user-images.githubusercontent.com/3044503/86501212-3d8da780-bd6d-11ea-9667-4a524179a8db.png)
 
 *Panadapter, Revision O - Lite Version, Block diagram*
 
 I got a report of a [successful deployment of SDRPlay RSP1A](/rfrht/FT991A-PAT/wiki/appendix-rsp1a) instead of the RTL-SDR, which provides stunning 6 MHz of bandwidth.
 
-In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` with a `USB2514BI` USB hub, in order to get another extra USB port to connect the SDR. Read more in [Installation](/rfrht/FT991A-PAT/wiki/installation).
+In my implementation, I choose to actually lodge the SDR **inside** the radio, and expose it to the computer using the built-in USB Hub. That requires to replace the `USB2512BI` USB Hub with a `USB2514BI` 4-port variant, in order to get another extra USB port to connect the SDR. Read more in [Installation](/rfrht/FT991A-PAT/wiki/installation).
 
 ![Radio USB bus Enumeration](https://rf3.org:8443/q/pat-991a/usb-bus.png)
 
@@ -33,7 +33,7 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line - read more in [this article](https://github.com/rfrht/FT991A-PAT/wiki/appendix-pe4259-grounded-rf-port-when-port-is-not-selected). This is slated for resolution in the upcoming Revision P.
 
-[![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/85232657-02878d80-b3d7-11ea-86f6-3b920bb49556.png)](https://user-images.githubusercontent.com/3044503/85232657-02878d80-b3d7-11ea-86f6-3b920bb49556.png)
+[![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)
 
 *Panadapter, Revision O - Full Version, Block diagram. Click to enlarge.*
 
