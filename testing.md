@@ -61,7 +61,7 @@ We moved the needle from 0.7 to 0.8 dB - 13% more gain (in dB), yay!
 
 ### Passthrough
 
-Revision O Full Board also sports a *passthrough* mode, moving the signal straight from the tap to the SDR, bypassing amplifiers and stuff. Notice that this mode taps (splits) the signal, weakening your radio reception. -3dB loss, right off the bat. The below chart depicts the panadapter board insertion loss - from the IF tap port to the SDR port, in Passhtrough mode.
+Revision O **Full** Board also sports a *passthrough* mode, moving the signal straight from the tap to the SDR, bypassing amplifiers and stuff. Notice that this mode taps (splits) the signal, weakening your radio reception. -3dB loss, right off the bat. The below chart depicts the panadapter board insertion loss - from the IF tap port to the SDR port, in Passhtrough mode.
 
 [![Panadapter Insertion Loss](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)
 
@@ -107,7 +107,9 @@ In my case, it was because of forgetting entirely to solder the other side of a 
 
 How to track the problem?
 
-Start with the basics - Power. Ensure that you have 3V in the NCP553 regulator - if you got voltage, that automatically implies that you have 13.8V and 9V a-ok.
+Start with the basics - Power. Ensure that you have 3V in the NCP553 regulator - if you got voltage, that automatically implies that you have 13.8V and 9V a-ok. From Revision P Onwards there are test points for 3V and 9V lines.
+
+Still on basic trobleshooting, check the `sw` test pad - that's the the RF switch control. You should have no voltage in that line during RX mode. Conversely, it is expected to have around 3V in that test pad when 9V is applied in the `TX9` test pad.
 
 Next step, use your VNA as a signal generator (it generates a signal when sweeping for VSWR) at, say 30 MHz, for example (this is the max. frequency that some antenna testers can do and older 'scopes can view too).
 
