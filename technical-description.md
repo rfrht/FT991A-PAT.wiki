@@ -25,16 +25,16 @@ In my implementation, I choose to actually lodge the SDR **inside** the radio, a
 
 *USB Enumeration of the Radio containing the Panadapter*
 
-## Revision O Full Version extras
-Revision O-Full also sports an selectable 3 MHz Band-pass Filter centered in 67 MHz, in order to mitigate signal images and interferences in the Panadapter. The BPF is enabled by driving a 3V signal to the `BPF` pad in the board.
+## Full Version extras
+The [Full Version](https://github.com/rfrht/FT991A-PAT/tree/Rev-P-Full) also sports an selectable 3 MHz Band-pass Filter centered in 67 MHz, in order to mitigate signal images and interferences in the Panadapter. The BPF is enabled by driving a 3V signal to the `BPF` pad in the board.
 In this step, another RF switch will route the IF signal either straight out to the next step (default state) or route it through the a 3-pole Chebyshev Band-Pass filter, ~ 3 MHz wide, which aims to filter out any strong signals off the SDR receiving bandpass (and causing image issues). This feature is especially useful if you have out-of-band strong signals (broadcast, trunk radio, etc.) which causes RTL-SDR overload and images in the received spectra.
 
 There is also a "Bypass" switch, that will cause the IF signal to bypass the amplifier and go straight to the SDR. Notice that it imposes a signal penalty to the Scope Unit - instead of having the IF signal 'tickling' the J310 FET, you are actually tapping it - translating to a -3dB decrease to the general IF signal - and causing to lose some sensitivity. Generally, you will not want to play with it, unless you really know what you are doing. Enable the "Bypass" mode by driving a 3V signal do the `BYP` pad in the board.
 
-Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR and **also grounds the IF line**. This is due to the RF switch design - which grounds the line that is not selected. Another feature that you might not want to use, but... Well, it is there, documented. FWIW it imposes a -9dB loss to the IF line - read more in [this article](https://github.com/rfrht/FT991A-PAT/wiki/appendix-pe4259-grounded-rf-port-when-port-is-not-selected). This is slated for resolution in the upcoming Revision P.
+Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR, separating and effectively isolating from the IF line.
 
-[![Panadapter, Revision O - Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)
+[![Panadapter, Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)
 
-*Panadapter, Revision O - Full Version, Block diagram. Click to enlarge.*
+*Panadapter, Full Version, Block diagram. Click to enlarge.*
 
 ## [03 - Advantages](https://github.com/rfrht/FT991A-PAT/wiki/advantages)
