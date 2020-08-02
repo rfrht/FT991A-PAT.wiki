@@ -11,6 +11,6 @@ There's a RF switch that either connects the IF signal to the amplifier, or isol
 
 *Panadapter Block Diagram and radio connections*
 
-In Rev. O-Full, there are a few controllable functions (described in next chapter), but generally, you will want to stick to the Lite version and steer clear from the Rev O-Full.
+In the [Full Version](https://github.com/rfrht/FT991A-PAT/tree/Rev-P-Full), there are a few controllable functions (described in next chapter), but generally, you will want to stick to the Lite version and steer clear from the Full Version.
 
 ## [02 - Technical Details](https://github.com/rfrht/FT991A-PAT/wiki/technical-description)
