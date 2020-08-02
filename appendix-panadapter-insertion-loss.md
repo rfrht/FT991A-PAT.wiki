@@ -12,7 +12,7 @@ While G4HUP came out with a clever design that minimizes the insertion loss of t
 During the PAT-991A initial iterations, I tested the PAT-991A losses with less than empirical modes - since my (then) preferred band was 40m, I limited to watch the S-Meter in a known signal and looking for any kind of signal fading in the 991A built-in band scope, and of course, noticing the signal that was being outputted from the speakers. I found no S-Meter, Scope or Audio influence - and deemed that as kosher and moved along.
 
 ## BG0AUB findings
-Feng Zhao, and avid QO-100 gave PAT-991A a try and reported in [QRZ Thread](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/page-6#post-5552512) that the PAT-Board was consuming a full S-Unit (in FT-991A that translates to 3 dB, or, again and for extra drama, eating half the power of the received signal).
+Feng Zhao, and avid QO-100 operator gave PAT-991A a try and reported in [QRZ Thread](https://forums.qrz.com/index.php?threads/hard-hack-embedding-a-sdr-in-ft-991a-need-rf-designers-review.650840/page-6#post-5552512) that the PAT-Board was consuming a full S-Unit (in FT-991A that translates to 3 dB, or, again and for extra drama, eating half the power of the received signal).
 
 Feng was absolutely right - I was able to reproduce this issue: When unplugging the Panadapter board, I got one more S-Unit in signal strength in both VHF and UHF bands.
 
@@ -27,7 +27,7 @@ I used my PocketVNA to generate an VHF signal in 143 MHz (I went offband because
 I could not perceive any significant difference. This test was recorded and can be watched in [this video](https://youtu.be/yeTeMTJRBIg)
 
 ## Insertion Loss tests
-Feng (which I'm thankful) let me worried - was it indeed causing a degradation in the radio? My Rev. P boards have just arrived and went to test its insertion loss figures. It was done in S21 mode, using the `IF In` and `SCP Out` ports - any signal absorption that could affect / desensitize the radio should be happening between these two ports.
+Feng got me worried - was it indeed causing a degradation in the radio? My Rev. P boards arrived this week - and I went to test its insertion loss figures. It was done in S21 mode, using the `IF In` and `SCP Out` ports - any signal absorption that could affect / desensitize the radio should be happening between these two ports.
 
 ### The inherent Insertion Loss
 In the below picture, I measured the board's minimum insertion loss - meaning, the connector loss. I have removed the first 1 nF capacitor before the RF switch. At this point it is essentially only the connectors:
