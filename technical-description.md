@@ -1,5 +1,5 @@
 # Technical Description
-The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency (69.450 MHz), taking advantage of the radio's front-end pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters - while not disturbing or desensitizing your radio RX stage. 
+The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency (69.450 MHz), taking advantage of the radio's front-end pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters - while not disturbing or [desensitizing](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss) your radio RX stage. 
 
 The IF signal is tapped from the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters.
 
@@ -7,7 +7,7 @@ The IF signal is tapped from the Scope Unit output (right after the RF switch pr
 
 *Radio Block Diagram and Tap point*
 
-In order to disrupt the IF signal to a minimal, the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
+In order to [disrupt the IF signal to a minimum](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss), the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
 
 The board has provisions to only tap the signal when the radio is not transmitting, using the `TX9` signal from the Radio. As soon the `TX9` signal is present, the RF switch isolates the SDR, avoiding potentially strong signals that could damage your SDR.
 
