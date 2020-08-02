@@ -102,10 +102,12 @@ The SDR rest nicely near the front panel, over the flat cables.
 * Unscrew a bit the nearby Main Unit screw and screw the GND cable to this screw, in order to secure a good ground connection.
 * Route the IF signal coax following the ATU unit to the panadapter board.
 
+**IMPORTANT**. **Do not** route the power, USB etc. cables close to the board. **avoid it**, as it can induce noise to the receive stage of the radio. Try to move the cables over the shield cans, as aerial as possible. **Do not let them lie close to the board**, the radio might pickup noise!!!!
+
 **ONLY IN FULL VERSION, NO NEED IN LITE VERSION** Route the GPIO cable and connect the respective GPIO cables to the `BYP`, `BPF` and `DIS` pads 
 
 ---
-![Install site](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/FT991-PAT_Installed.jpg)
+[![Install site](https://user-images.githubusercontent.com/3044503/89113450-ab4df180-d447-11ea-9ea5-c64708dd0e3f.JPG)](https://user-images.githubusercontent.com/3044503/89113450-ab4df180-d447-11ea-9ea5-c64708dd0e3f.JPG)
 
 *Panadapter and SDR Installed in FT-991A*
 
