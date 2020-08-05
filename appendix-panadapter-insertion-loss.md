@@ -7,7 +7,7 @@ For example, if you split the signal equally between two outputs, you are effect
 
 # PAT-991A findings
 ## Design and initial findings
-While G4HUP came out with a clever design that minimizes the insertion loss of the Panadapter board by using a JFET + LNA design, that should have translated to a minimal losses, surely within 1 dB or less.
+While [G4HUP came out with a clever design](http://icas.to/PAT/PAT%20V2%20description.pdf) that minimizes the insertion loss of the Panadapter board by using a JFET + LNA design, that should have translated to a minimal losses, surely within 1 dB or less.
 
 During the PAT-991A initial iterations, I tested the PAT-991A losses with less than empirical modes - since my (then) preferred band was 40m, I limited to watch the S-Meter in a known signal and looking for any kind of signal fading in the 991A built-in band scope, and of course, noticing the signal that was being outputted from the speakers. I found no S-Meter, Scope or Audio influence - and deemed that as kosher and moved along.
 
