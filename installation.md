@@ -102,9 +102,13 @@ The SDR rest nicely near the front panel, over the flat cables.
 * Unscrew a bit the nearby Main Unit screw and screw the GND cable to this screw, in order to secure a good ground connection.
 * Route the IF signal coax following the ATU unit to the panadapter board.
 
-**IMPORTANT**. **Do not** route the power, USB etc. cables close to the board. **avoid it**, as it can induce noise to the receive stage of the radio. Try to move the cables over the shield cans, as aerial as possible. **Do not let them lie close to the board**, the radio might pickup noise!!!!
+## IMPORTANT
+**Do not** route the power, USB etc. cables *close to the Main Unit board*. **Avoid it**, as it can induce noise to the receive stage of the radio. Try to move the cables over the shield cans, as aerial as possible. **Do not let them lie close to the board**, the radio might pickup noise!!!!
 
-**ONLY IN FULL VERSION, NO NEED IN LITE VERSION** Route the GPIO cable and connect the respective GPIO cables to the `BYP`, `BPF` and `DIS` pads 
+### Some Full Version Remarks (doesn't apply to the Lite Version)
+* Route the GPIO cable and solder the respective GPIO cables to the `BYP`, `BPF` and `DIS` pads. Remember to take note of which color/wire comes from its respective pad in the RTL-SDR, so you can manipulate it via the [RTL-SDR GPIO Control](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio).
+* You are not required to wire them all - None of them are required for board basic functionality. If you are not using the Amp Bypass, the BPF or the selectable Disable, spare yourself the hassle and stick to the Lite Edition.
+* If you went the Full Version route (and I'd love to hear your impressions), ensure to add a small patch of electrical tape, kapton, whatever isolation material covering the single RF switch at the top of the board. The radio bottom cover has an electrically conductive cushion that **will** touch the board and could short the RF switch leads - and that's no good. Refer to the below picture - I covered mine with electrical tape and done deal.
 
 ---
 [![Install site](https://user-images.githubusercontent.com/3044503/89113450-ab4df180-d447-11ea-9ea5-c64708dd0e3f.JPG)](https://user-images.githubusercontent.com/3044503/89113450-ab4df180-d447-11ea-9ea5-c64708dd0e3f.JPG)
