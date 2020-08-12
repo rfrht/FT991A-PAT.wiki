@@ -2,7 +2,7 @@
 
 **These pictures and instructions are for Board Revision: P, Lite Version**
 
-*Revision P Full Version notes are included along documentation.*
+*Full Version board features and notes are included along documentation.*
 
 This is the documentation of the [PY2RAF's](https://www.qrz.com/db/PY2RAF) respin of [OE2DOR's Panadapter board](https://github.com/Lightning1984/FT991A-PAT/), embedding a RTL-SDR in a FT-991/A Radio, using the radio's USB port to send the SDR data, with no extra cables, taps, chassis drill or IF ports, turning the FT-991/A into *a real SDR*.
 
