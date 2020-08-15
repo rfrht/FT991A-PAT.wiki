@@ -10,16 +10,12 @@ While in RTL-SDR you have the markings 29, 30, 31 and 32, these **does not corre
 
 Use the following table to translate the board numbers to the actual GPIO number:
 
-~~~
-+---------+-----------+
 | SDR PIN |  GPIO NR  |
-+---------+-----------+
+|  :--:   |    :--:   |
 |   29    |     5     |
 |   30    |     4     |
 |   31    |     2     |
 |   32    |     1     |
-+---------+-----------+ 
-~~~
 
 *RTL-SDR board GPIO and Software GPIO mapping*
 
