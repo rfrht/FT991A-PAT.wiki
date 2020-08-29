@@ -33,7 +33,7 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR, separating and effectively isolating from the IF line.
 
-[![Panadapter, Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)](https://user-images.githubusercontent.com/3044503/86501211-3c5c7a80-bd6d-11ea-8f81-a9152f28ee89.png)
+[![Panadapter, Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)
 
 *Panadapter, Full Version, Block diagram. Click to enlarge.*
 
