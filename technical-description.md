@@ -13,9 +13,9 @@ The board has provisions to only tap the signal when the radio is not transmitti
 
 This provides a good and steady 2.4 MHz-wide bandwidth which is enough to cover most of HF bands and good coverage of VHF and UHF bands within the 2.4 MHz bandwidth. The selected SDR for this project is a [RTL-SDR Dongle Version 3](https://www.rtl-sdr.com/v3) by Carl Laufer.
 
-[![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/86501212-3d8da780-bd6d-11ea-9667-4a524179a8db.png)](https://user-images.githubusercontent.com/3044503/86501212-3d8da780-bd6d-11ea-9667-4a524179a8db.png)
+[![Panadapter, Revision O - Lite Version, Block diagram](https://user-images.githubusercontent.com/3044503/91646754-d87ec700-ea28-11ea-96ca-ffd390b5c58f.png)](https://user-images.githubusercontent.com/3044503/91646754-d87ec700-ea28-11ea-96ca-ffd390b5c58f.png)
 
-*Panadapter, Revision O - Lite Version, Block diagram*
+*FT-991A Panadapter Board, Lite Version - Block diagram*
 
 I got a report of a [successful deployment of SDRPlay RSP1A](/rfrht/FT991A-PAT/wiki/appendix-rsp1a) instead of the RTL-SDR, which provides stunning 6 MHz of bandwidth.
 
@@ -33,7 +33,7 @@ There is also a "Bypass" switch, that will cause the IF signal to bypass the amp
 
 Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR, separating and effectively isolating from the IF line.
 
-[![Panadapter, Full Version, Block diagram](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)
+[![FT-991A Panadapter Board, Full Version - Block diagram](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)
 
 *Panadapter, Full Version, Block diagram. Click to enlarge.*
 
