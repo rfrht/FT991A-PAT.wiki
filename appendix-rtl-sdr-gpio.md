@@ -1,11 +1,11 @@
 # Appendix 2 - Using RTL-SDR GPIO
 
 ## Foreword - Some GPIO quirks
-* After some investigation, I've found that the Header 30 (`GPIO 4`) is turned **ON** by default (in biased state, +3.3V), as soon you plug in the USB dongle. It is by hardware design, not related to software or drivers. While you can flip its state normally using the tools, keep in mind that this line specifically is **on** by default.
+* After some investigation, I've found that the Header 30 (`GPIO 4`) is turned **ON** by default (in biased state, +3.3V), as soon you plug in the USB dongle. It is by hardware design, not related to software or drivers. While you can flip its state normally using the tools, keep in mind that this line specifically is **on** by default. This can be desirable in some designs.
 
-* Headers 29, 31 and 32 (GPIOs 5, 2 and 1, respectively) provide a vestigial 100 mV tension in its initial state - and this might be enough to signal "on" in some implementations. In order to drop the line to 0V, either use a pull-down resistor or just bias the GPIO line to `0` - By biasing the GPIO line to `0` drops the voltage to 0V.
+* Headers 29, 31 and 32 (GPIOs 5, 2 and 1, respectively) might provide a vestigial 100 mV tension in its initial state - and this can be enough to signal "on" in some implementations. In order to drop the line to 0V, either use a pull-down resistor or just bias the GPIO line to `0` - By biasing the GPIO line to `0` drops the voltage to 0V.
 
-* The **ON/UP** state in the lines signals 3.3V.
+* The **ON/UP** state in the GPIO lines signals +3.3V.
 
 * The RTL2832U GPIO lines are not protected against static discharge - If your project (or handling) involves external interfacing, ensure to provide proper [ESD protection](https://en.wikipedia.org/wiki/Electrostatic-sensitive_device).
 
@@ -32,14 +32,14 @@ Use the following table to translate the board numbers to the actual GPIO number
 
 After installing the required (if your Windows doesn't have it) Windows C++ runtimes, use the `rtl_biast.exe` file to flip the GPIO signal of interest.
 
-For example, flipping the GPIO Pin 30 to `ON`:
+For example, flipping the GPIO Pin 31 to `ON`:
 
-`> rtl_biast -d 0 -b 1 -g 4`
+`> rtl_biast -d 0 -b 1 -g 2`
 
 The above command translates to:
 
 * `-d 0` - RTL-SDR Board #0 (use the proper number if you have more than one dongles)
 * `-b 1` - Enable signal. Conversely, to turn the signal off use `-b 0`
-* `-g 4` - GPIO #4, translated from GPIO 30 from aforementioned table
+* `-g 2` - GPIO #2, translated from GPIO 31 from aforementioned table
 
 Currently, there are no software provisions to find out the current bias state of each GPIO port. There's a [pull request](https://github.com/rtlsdrblog/rtl_biast/pull/1) for showing the Bias Tee current state - But nothing involving the individual GPIO ports.
