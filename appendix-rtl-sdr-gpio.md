@@ -40,6 +40,6 @@ The above command translates to:
 
 * `-d 0` - RTL-SDR Board #0 (use the proper number if you have more than one dongles)
 * `-b 1` - Enable signal. Conversely, to turn the signal off use `-b 0`
-* `-g 2` - GPIO #2, translated from GPIO 31 from aforementioned table
+* `-g 2` - GPIO #2, translated from SDR Header 31 from aforementioned table
 
 Currently, there are no software provisions to find out the current bias state of each GPIO port. There's a [pull request](https://github.com/rtlsdrblog/rtl_biast/pull/1) for showing the Bias Tee current state - But nothing involving the individual GPIO ports.
