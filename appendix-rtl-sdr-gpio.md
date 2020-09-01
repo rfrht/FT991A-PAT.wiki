@@ -1,5 +1,16 @@
 # Appendix 2 - Using RTL-SDR GPIO
 
+## Foreword - Some GPIO quirks
+* After some investigation, I've found that the Header 30 (`GPIO 4`) is turned **ON** by default (in biased state, +3.3V), as soon you plug in the USB dongle. It is by hardware design, not related to software or drivers. While you can flip its state normally using the tools, keep in mind that this line specifically is **on** by default.
+
+* Headers 29, 31 and 32 (GPIOs 5, 2 and 1, respectively) provide a vestigial 100 mV tension in its initial state - and this might be enough to signal "on" in some implementations. In order to drop the line to 0V, either use a pull-down resistor or just bias the GPIO line to `0` - By biasing the GPIO line to `0` drops the voltage to 0V.
+
+* The **ON/UP** state in the lines signals 3.3V.
+
+* The RTL2832U GPIO lines are not protected against static discharge - If your project (or handling) involves external interfacing, ensure to provide proper [ESD protection](https://en.wikipedia.org/wiki/Electrostatic-sensitive_device).
+
+## Changing GPIO states
+
 In order to be able to use the RTL-SDR's GPIO ports, you will need the `rtl_biast` tool from this special [RTL-SDR Blog build]( https://github.com/rtlsdrblog/rtl_biast/releases/tag/1.0).
 
 While in RTL-SDR you have the markings 29, 30, 31 and 32, these **does not correspond** to the actual GPIO number.
