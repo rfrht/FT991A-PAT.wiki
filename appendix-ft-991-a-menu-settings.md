@@ -60,7 +60,7 @@ Front-End signal treatment
 * **WHAT:** This function enables the Attenuator. Reduces the receiving signal by 4 S-units in the meter (-12 dB).
 * **AVAILABLE OPTIONS:** On, Off
 * **RX or TX?** RX
-* **WHICH MODE?** All modes, but HF-6m only. Not available in 144 or UHF.
+* **WHICH MODE?** All modes, however only in HF-6m. Not available in 144 or UHF.
 * **WHEN TO USE:** It is useful to defend from a very strong signal, potentially overloading your front-end. In the manual, there's a caveat stating that the Attenuator is also useful if you have more than 3 S-units of fluctuation in your noise floor (QRN, etc.) - that's actually a good trick! Otherwise, you will want the attenuator to `Off`.
 * **CAVEAT:** If you need to attenuate a signal, ensure that you don't have any preamplifier active - Ensure that the [IPO](#ipo) function is in the `IPO` setting. If you see the `AMP1` or `AMP2` marking in display, move it back to `IPO` first. Doesn't make much sense to attenuate what you are amplifying beforehand...
 
