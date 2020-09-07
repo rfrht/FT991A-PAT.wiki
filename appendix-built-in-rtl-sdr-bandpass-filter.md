@@ -1,7 +1,9 @@
 # Using built-in RTL-SDR Bandpass Filters
-The R820T tuner used in the vast majority of RTL-SDR dongles features some High-Pass and Low-pass filters - by combining both, you can get a working band-pass filter.
+The R820T tuner used in the vast majority of RTL-SDR dongles (including Carl Laufer's [RTL-SDR.com](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/)) features some High-Pass and Low-pass filters - by combining both, you can get a working band-pass filter.
 
 Hayati Aygüen implemented [serious and various enhancements](https://github.com/librtlsdr/librtlsdr/blob/development/README_improvements.md) that were implemented in other sparse initiatives in [his librtlsdr fork](https://github.com/librtlsdr/librtlsdr).
+
+His ExtIO library (used by some software like HDSDR) implements a straightforward & easy-to-use, no-hassle user interface to command these powerful settings, directly, on-spot, without having to play with clumsy command lines.
 
 ## The Bandpass filter
 I use my panadapter to check for band activity. While the RTL-SDR total possible bandwidth does not span across the entire 2m or 70cm band, it is **well beyond** most HF bands. Take the 40m band for example:
