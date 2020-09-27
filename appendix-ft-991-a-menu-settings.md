@@ -27,10 +27,10 @@ Front-End signal treatment
 ## NAR/WIDE
 * **WHAT:** This toggles your transceiver receiving front-end width, from narrow or wide.
 * **AVAILABLE OPTIONS:** W (wide) or N (narrow)
-* **RX or TX?** RX
+* **RX or TX?** All modes: RX; except FM which affects both TX and RX.
 * **WHICH MODE?** All modes except C4FM
-* **WHEN TO USE** While the *Wide* (W) will be more comfortable for listening for signals, there may be times where you have a strong neighbouring throwing some signal in your passband. Move it to *Narrow* (N), so you can (try to) escape the interfering signal. Also, if you are DXing, you might want to use an narrower bandwidth, because with narrower signal, you also get less noise to cope with. The *Narrow* mode is also useful in digital modes and FT8, so you can dodge that nearby QRO station attacking your AGC - Learn more in [this article](/rfrht/FT-991A/wiki/Using-FT-991A-Filters-to-Improve-your-FT-8-Reception).
-* **CAVEAT:** Use this setting in tandem with the [WIDTH](#width) function, so if you are using phone modes the narrow audio won't be too... Narrow. Also, if you are doing SSB and the audio reception might sound too tight, you might have unintentionally entered the "N" mode. Switch back to "W" mode.
+* **WHEN TO USE** While the *Wide* (W) will be more comfortable for listening for signals, there may be times where you have a strong neighbouring throwing some signal in your passband. Move it to *Narrow* (N), so you can (try to) escape the interfering signal. Also, if you are DXing, you might want to use an narrower bandwidth, because with narrower signal, you also get less noise to cope with. The *Narrow* mode is also useful in digital modes and FT8, so you can dodge that nearby QRO station attacking your AGC - Learn more in [this article](/rfrht/FT-991A/wiki/Using-FT-991A-Filters-to-Improve-your-FT-8-Reception). *Narrow* can be useful in Contests or busy bands to filter out nearby interfering signals, and occupying less spectrum.
+* **CAVEAT:** Use this setting in tandem with the [WIDTH](#width) function, so if you are using phone modes the narrow audio won't be too... Narrow. Also, if you are doing SSB and the audio reception might sound too tight, you might have unintentionally entered the "N" mode. Switch back to "W" mode. In FM mode, the `NAR/WIDE` **also** affects the TX bandwidth.
 
 ## NB
 * **WHAT:** This is the noise blanker. What is a noise blanker? It is a filter that wipes out quick spikes/impulse noise, like electric fence clicking, car ignition, brushed motors
