@@ -32,14 +32,14 @@ While the project originally aimed to make everything contained inside the radio
 
 ## [Appendix 2 - Other install possibilities](appendix-assembly-variations)
 
-## [Appendix 3 - Directly tuning the IF frequency](Directly-Tune-FT-991-A-IF-Frequency)
+## [Appendix 3 - Raising the bar: Embedding an RSP1A instead of an RTL-SDR](appendix-rsp1a)
 
-## [Appendix 4 - Using RTL-SDR GPIO Ports](appendix-rtl-sdr-gpio)
+## [Appendix 4 - Directly tuning the IF frequency](Directly-Tune-FT-991-A-IF-Frequency)
 
-## [Appendix 5 - FT-991/A Input Preselector Filter characterization](appendix-preselector-rx-stage-characteristics)
+## [Appendix 5 - Using RTL-SDR GPIO Ports](appendix-rtl-sdr-gpio)
 
-## [Appendix 6 - Sharing your serial port with other applications](appendix-sharing-serial-port)
+## [Appendix 6 - FT-991/A Input Preselector Filter characterization](appendix-preselector-rx-stage-characteristics)
 
-## [Appendix 7 - Raising the bar: Embedding an RSP1A instead of an RTL-SDR](appendix-rsp1a)
+## [Appendix 7 - Sharing your serial port with other applications](appendix-sharing-serial-port)
 
-## [Appendix 8 - IC-7300 implementation](https://github.com/rfrht/FT991A-PAT/wiki/appendix-implementing-in-a-ic-7300)
+## [Appendix 8 - IC-7300 implementation](appendix-implementing-in-a-ic-7300)
