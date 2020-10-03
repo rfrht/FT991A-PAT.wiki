@@ -3,7 +3,7 @@
 ## Foreword - Some GPIO quirks
 * After some investigation, I've found that the Header 30 (`GPIO 4`) is turned **ON** by default (in biased state, +3.3V), as soon you plug in the USB dongle. It is by hardware design, not related to software or drivers. While you can flip its state normally using the tools, keep in mind that this line specifically is **on** by default. This can be desirable in some designs.
 
-* Headers 29, 31 and 32 (GPIOs 5, 2 and 1, respectively) might provide a vestigial 100 mV tension in its initial state - and this can be enough to signal "on" in some implementations. In order to drop the line to 0V, either use a pull-down resistor or just bias the GPIO line to `0` - By biasing the GPIO line to `0` drops the voltage to 0V.
+* Headers 29, 31 and 32 (GPIOs 5, 2 and 1, respectively) [might provide a vestigial 100 mV tension in its initial state](https://www.youtube.com/watch?v=MT7r5DgYFPU) - click the link for the video - and this can be enough to signal "on" in some implementations. In order to drop the line to 0V, either use a pull-down resistor or just bias the GPIO line to `0` - By biasing the GPIO line to `0` drops the voltage to 0V. 
 
 * The **ON/UP** state in the GPIO lines signals +3.3V.
 
