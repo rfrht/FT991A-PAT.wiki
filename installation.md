@@ -107,6 +107,7 @@ The SDR rest nicely near the front panel, over the flat cables.
 
 ### Some Full Version Remarks (doesn't apply to the Lite Version)
 * Route the GPIO cable and solder the respective GPIO cables to the `BYP`, `BPF` and `DIS` pads. Remember to take note of which color/wire comes from its respective pad in the RTL-SDR, so you can manipulate it via the [RTL-SDR GPIO Control](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio).
+* If you want your Panadapter board **disabled by default**, wire the `DIS` line to the SDR's GPIO pin 30 (`GPIO 4`). Reason: This pin is high by default, essentially disabling the panadapter by default. In order to enable the panadapter board, you will have to deliberately turn this pin **off/low**. For more information, refer to [RTL-SDR GPIO Control](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio) guide.
 * You are not required to wire them all - None of them are required for board basic functionality. If you are not using the Amp Bypass, the BPF or the selectable Disable, spare yourself the hassle and stick to the Lite Edition.
 * If you went the Full Version route (and I'd love to hear your impressions), ensure to add a small patch of electrical tape, kapton, whatever isolation material covering the single RF switch at the top of the board. The radio bottom cover has an electrically conductive cushion that **will** touch the board and could short the RF switch leads - and that's no good. Refer to the below picture - I covered mine with electrical tape and done deal.
 
