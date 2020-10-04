@@ -1,5 +1,5 @@
 # Technical Description
-The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency (69.450 MHz), taking advantage of the radio's front-end pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters - while not disturbing or [desensitizing](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss) your radio RX stage. 
+The objective of this project is to convert the FT-991A to a real SDR, providing [I/Q output](http://www.ni.com/tutorial/4805/en/), centred in the radio's IF frequency (69.450 MHz), taking advantage of the radio's front-end pre-filtering, amplifiers, attenuators, Band-pass and Low pass filters - while not disturbing or [desensitizing](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss) your radio RX stage. This project is built on top of the late [G4HUP (SK) Panadapter Project Version 2](http://icas.to/PAT/PAT%20V2%20description.pdf).
 
 The IF signal is tapped from the Scope Unit output (right after the RF switch prior to the roofing filters in non-A model), just before the Roofing filters.
 
