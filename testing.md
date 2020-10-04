@@ -8,7 +8,7 @@ And here are the results!
 Besides the obligatory multimeter, it helps *a lot* to have an VNA and knowing how to run it in S21 mode - This is how you can measure the gain and ensure that you have a working board.
 
 ## Power
-Revision N & later features a simpler configuration: The MC78L09A provides max. 100 mA when regulating from 13.8V to 9V - And the NCP553 provides max. 80 mA current to the 3V lines. Expect the 13.8V current draw to be less than 20 mA.
+The MC78L09A provides max. 100 mA when regulating from 13.8V to 9V - And the NCP553 provides max. 80 mA current to the 3V lines. Expect the 13.8V current draw to be less than 20 mA.
 
 [![Revision I Voltage & Current test](https://rf3.org:8443/q/pat-991a/03-current-draw-thumb.jpg)](https://rf3.org:8443/q/pat-991a/rev-i-tests/03-current-draw.jpg)
 
@@ -113,7 +113,7 @@ Still on basic trobleshooting, check the `sw` test pad - that's the the RF switc
 
 Next step, use your VNA as a signal generator (it generates a signal when sweeping for VSWR) at, say 30 MHz, for example (this is the max. frequency that some antenna testers can do and older 'scopes can view too).
 
-[![Testing the panadapter](/rfrht/FT991A-PAT/blob/PAT-Light/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/PAT-Light/Design/dut.jpg)
+[![Testing the panadapter](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)
 
 *The Revision O - Lite in Debug Mode. Click to enlarge*
 
