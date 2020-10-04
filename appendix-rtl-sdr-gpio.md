@@ -7,6 +7,8 @@
 
 * The **ON/UP** state in the GPIO lines signals +3.3V.
 
+* Conversely, the **OFF/DOWN** state presents 0V.
+
 * The RTL2832U GPIO lines are not protected against static discharge - If your project (or handling) involves external interfacing, ensure to provide proper [ESD protection](https://en.wikipedia.org/wiki/Electrostatic-sensitive_device).
 
 ## Changing GPIO states
