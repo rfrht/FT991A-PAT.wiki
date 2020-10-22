@@ -1,4 +1,5 @@
 # Building the board
+[Time-lapse video](https://youtu.be/GDGhqthAV7A )
 
 ## A testimonial on SMD soldering and required tools
 
