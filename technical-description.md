@@ -31,7 +31,7 @@ In this step, another RF switch will route the IF signal either straight out to 
 
 There is also a "Bypass" switch, that will cause the IF signal to bypass the amplifier and go straight to the SDR. Notice that it imposes a signal penalty to the Scope Unit - instead of having the IF signal 'tickling' the J310 FET, you are actually tapping it - translating to a -3dB decrease to the general IF signal - and causing to lose some sensitivity. Generally, you will not want to play with it, unless you really know what you are doing. Enable the "Bypass" mode by driving a 3V signal do the `BYP` pad in the board.
 
-Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR, separating and effectively isolating from the IF line.
+Finally, you can also inhibit the IF tap - By driving 3V to the `DIS` line, the RF switch grounds the SDR, separating and effectively isolating the Panadapter and the SDR from the IF line. You can also take advantage of the [on-by-default GPIO 4 line](https://github.com/rfrht/FT991A-PAT/wiki/appendix-rtl-sdr-gpio) from the SDR to keep the Panadapter isolated from the radio by default, enabling it on demand when you open your SDR software, by flipping the GPIO line state to low.
 
 [![FT-991A Panadapter Board, Full Version - Block diagram](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)](https://user-images.githubusercontent.com/3044503/91638913-312e6f80-e9e9-11ea-9a5a-3004514b5aa4.png)
 
