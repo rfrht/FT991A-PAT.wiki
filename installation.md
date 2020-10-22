@@ -83,7 +83,13 @@ The RTL-SDR will not fit inside the radio as is with its aluminum cover, USB and
 
 * Solder a thick cable to some large ground pad in the SDR (hint: The holes where the USB connector were soldered).
 
-Use some Kapton tape to isolate your SDR (it would be a nice touch to leave the borders exposed, because they are ground planes) and wrap your dongle with copper tape. You should have something like this:
+* Use [Kapton tape](https://www.digikey.com/en/products/detail/3m-tc/1-2-5-1205/2649768) to isolate your SDR, while leaving the **edges exposed**, since they are ground connections:
+
+![IMG_0186](https://user-images.githubusercontent.com/3044503/96862491-ec004a00-143b-11eb-942e-75239709762b.jpg)
+
+![IMG_0193](https://user-images.githubusercontent.com/3044503/96862498-ee62a400-143b-11eb-8c3e-7cfae7486e23.jpg)
+
+* Wrap your dongle with copper tape. You should have something like this:
 
 ![RTL-SDR ready for lodging](https://rf3.org:8443/q/pat-991a/sdr-connections.jpg)
 
