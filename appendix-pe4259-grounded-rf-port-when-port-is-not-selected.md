@@ -10,7 +10,7 @@ When the Inhibit signal goes high, the RF switch connects the `RFC` line to the 
 
 But - What happens to the `RF2` port when Inhibit is high - and we have `RF1` connected to `RFC`?
 
-When testing the Panadapter boards, I found in the VNA testing to X4 and X5 (I was measuring the board's insertion loss; S21), that when Inhibit is high, I have an non-neglectable signal loss in `RF2` line - I expected the RF switch, when the port is not selected, to disturb the signal to a minimum. See the VNA sweep from 10-100 MHz:
+When testing the Panadapter boards, I found in the VNA testing Insertion Loss (S21 mode) between `X4` and `X5`ports that when **Inhibit** is high, I have an non-neglectable signal loss in this line - I expected the RF switch, when the port is not selected, to disturb the signal to a minimum. See the VNA sweep from 10-100 MHz:
 
 [![Panadapter board Rev. O Insertion Loss in DIS/TX9 mode](https://user-images.githubusercontent.com/3044503/85957664-8e646100-b965-11ea-9848-a3866a0556c2.png)](https://user-images.githubusercontent.com/3044503/85957664-8e646100-b965-11ea-9848-a3866a0556c2.png)
 
@@ -25,7 +25,7 @@ However, in a closer look in the PE4259 diagram in datasheet reveals the followi
 Notice the red circles - For what I can see here, the default state for an unconnected `RF` port, is to have it **grounded inside the chip** - which would explain the signal loss.
 
 # Resolution
-The always competent Gordon Brown from [IntegralRF](https://integralrf.com/) explained me (and I got this confirmed from Peregrine Semiconductor, the RF switch manufacturer, tips hat to Alex o/) that while the PE4259 is indeed an **reflective** RF switch, there are *Reflective Open* and *Reflective Short* subtypes - And the PE4529 belongs to the **reflective short** RF switch type - which causes the **unselected** `RF` port to be in short to the ground state.
+The always competent Gordon Brown from [IntegralRF](https://integralrf.com/) explained me (and I got this confirmed from Peregrine Semiconductor, the RF switch manufacturer, tips hat to Alex from pSemi tech support o/) that while the PE4259 is indeed an **reflective** RF switch, there are *Reflective Open* and *Reflective Short* subtypes - And the PE4529 belongs to the **reflective short** RF switch type - which causes the **unselected** `RF` port to be in short to the ground state.
 
 In order to counteract it, I have flipped the RF Switch - and as a bonus point, taking advantage of the switch design, I was even able to get rid of a cap.
 
