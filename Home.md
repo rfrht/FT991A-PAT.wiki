@@ -4,6 +4,8 @@
 
 *Full Version board features and notes are included along documentation.*
 
+![panadapter-ft991a-waterfall-sdr](https://user-images.githubusercontent.com/3044503/98486830-6253c900-21fe-11eb-8a99-806ec43da337.png)
+
 This is the documentation of the [PY2RAF's](https://www.qrz.com/db/PY2RAF) respin of [OE2DOR's Panadapter board](https://github.com/Lightning1984/FT991A-PAT/), embedding a RTL-SDR in a FT-991/A Radio, using the radio's USB port to send the SDR data, with no extra cables, taps, chassis drill or IF ports, turning the FT-991/A into *a real SDR*.
 
 Check the [video](https://www.youtube.com/watch?v=WfEJoV_u_B8) for a glance of the final version working.
