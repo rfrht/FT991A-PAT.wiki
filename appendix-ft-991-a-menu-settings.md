@@ -12,7 +12,7 @@ See also: [FT-991/A Articles, hints, tips and tricks](https://github.com/rfrht/F
 | [Page 1 - Front-End signal treatment](#page-1) | [Page 2 - Digital Signal Processing and filtering](#page-2) |
 | [Page 3 - Miscellaneous](#page-3) | [Page 4 - CW Functions](#page-4) |
 | [Page 5 - Power & Gain Settings](#page-5) | [Page 6 - Ancillary Tuning options](#page-6) |
-| [Page 7 - FM Functions](#page-7) | [Page 8 - C4FM functions](#page-8) |
+| [Page 7 - FM Functions](#page-7) | [Page 8 - C4FM and Encoding functions](#page-8) |
 | [Page 9 - Pre-recorded playback messages](#page-9) | [Page 10 - Bottom Row Configuration Menu](#page-10) |
 
 ***
@@ -428,7 +428,7 @@ FM Functions
 * **CAVEAT:** I really can't find much of use of this functionality, what to say caveats...
 
 # Page 8
-C4FM functions
+C4FM & Encoding functions
 
 | [GM](#gm) | [AMS](#ams) | [X](#x) | [DIGITAL](#digital) |
 | --- | --- | --- | --- |
@@ -443,28 +443,28 @@ C4FM functions
 * **CAVEAT:** 
 
 ## AMS
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
+* **WHAT:** The AMS function enables or disables the "Auto Mode Set". What does that mean? Let a hybrid repeater, Analog & C4FM. With the AMS setting to `ON`, the radio will detect what's the signal type, C4FM or analog. During C4FM reception the radio decodes normally the audio stream. Now, if the incoming signal is a regular analog transmission, the radio will output the analog audio on the speakers. With the AMS `OFF`, the radio does not output in other streams than C4FM and stays silent.
+* **AVAILABLE OPTIONS:** On, Off
+* **RX or TX?** RX
 * **WHICH MODE?** C4FM
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHEN TO USE:** If you have a hybrid Analog and C4FM repeater leave it on. Otherwise, set it to off.
+* **CAVEAT:** If you have a hybrid **digital** repeater, like C4FM and DMR / D-Star- Set the AMS to off, otherwise it will output the other protocol's digital transmission - and it's unpleasant.
 
 ## X
-* **WHAT:** 
+* **WHAT:** Enables / Disables the Wires-X functionality. Wires-X is a very fine functionality that allows you to join other channels, and even rooms bridged with other networks such as DMR or D-Star. Requires a repeater with proper support.
 * **AVAILABLE OPTIONS:** Push button
-* **RX or TX?** 
+* **RX or TX?** RX, TX
 * **WHICH MODE?** C4FM
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHEN TO USE:** When using a C4FM repeater, hit the X button to enable the Wires-X functionality. After the connection is established, push `SEARCH & DIRECT` button. If you are not presented a numeric keypad, push the `ID` button - and finally, type the 5-number code of your desired room.
+* **CAVEAT:** Check [this directory](https://register.ysfreflector.de/) for C4FM/Fusion/Wires-X rooms. Use the "ID" field.
 
 ## DIGITAL
-* **WHAT:** 
-* **AVAILABLE OPTIONS:** 
-* **RX or TX?** 
+* **WHAT:** This option controls the C4FM encoding schema.
+* **AVAILABLE OPTIONS:** DN, VW
+* **RX or TX?** TX
 * **WHICH MODE?** C4FM
-* **WHEN TO USE:** 
-* **CAVEAT:** 
+* **WHEN TO USE:** The DN mode halves the total C4FM bandwidth, reserving half of it for audio and the other half for data and control. The `VW` mode provides a (zomg I hate this term) "Richer audio", while the `DN` mode is needed for repeater usage, because of the needed data and control that makes goes through the data channel.
+* **CAVEAT:** IF you are using a repeater or Wires-X, use the `DN` mode. Repeater won't work in `VW` mode. If you are ragchewing on simplex with a friend in C4FM mode, use the `VW` mode for better audio quality.
 
 ## TONE
 * **WHAT:** Defines the CTSS tone to be encoded or decoded in function [TONE/DCS](#tonedcs)
