@@ -40,7 +40,7 @@ The TX9 signal causes the panadapter board to disconnect from the IF line during
 
 The signal is tapped from the Main Unit, and it causes the RF Switch to connect the RF line to a RF ground, essentially disconnecting the SDR from the IF line during transmissions.
 
-[![FT-991/A TX9 tap point ](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/tx9.jpg)](https://github.com/rfrht/FT991A-PAT/blob/PAT-Light/Design/tx9.jpg)
+[![FT-991/A TX9 tap point ](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/tx9.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/tx9.jpg)
 
 *TX9 signal tap location - click to enlarge*
 
