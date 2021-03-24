@@ -407,17 +407,17 @@ FM Functions
 * **CAVEAT:** This is something more common in European continent. Do not mistake with CTSS/DCS tone, this is an entirely different animal.
 
 ## TONE/DCS
-* **WHAT:** Selects the radio tone or digital encoding to be sent along your signal.
+* **WHAT:** Controls Tone/DCS encoding or RX squelch
 * **AVAILABLE OPTIONS:** A number of options:
     1. **Off** - No tone/code encoding or decoding
     2. **ENC** - *Transmission only* - Encodes the configured CTSS [Tone](#tone) along your transmission for proper remote squelch. Very used in FM repeaters.
-    3. **CTCSS** - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured CTSS [Tone](#tone) setting. Useful if you have a friend and you guys have combined an specific tone for your conversation - So when the signal matches the tone, your radio opens squelch and outputs the other party signal.
+    3. **CTCSS** - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured CTSS [Tone](#tone) setting. Useful if you have a friend and you guys have combined an specific tone for your conversation - So when the received signal has the specified the tone, your radio opens squelch and outputs the other party signal. Otherwise, the radio remain silent, even in the presence of signal.
     4. **D.ENC** - *Transmission only* - Encodes the configured [DCS](#dcs) code along your transmission for proper remote squelch. Very used in FM repeaters.
     5. **DCS** - *Receiving only* - Only open the radio squelch if the incoming/receiving signal matches the configured [DCS](#dcs) code setting. Useful if you have a friend and you guys have combined an specific DCS code for your conversation - So when the signal matches the code, your radio opens squelch and outputs the other party signal.
 * **RX or TX?** RX and TX
 * **WHICH MODE?** FM
 * **WHEN TO USE:** Explained in each option.
-* **CAVEAT:** --
+* **CAVEAT:** This is the cause of lots of complaints of "My radio is mute in 2 meter band" or "I can't receive in FM mode" - You probably have set either `CTCSS` or `DCS` modes. Disable (`OFF`) or set it accordingly.
 
 ## MUTE
 * **WHAT:** Quickly mute the receiving signal
@@ -425,7 +425,7 @@ FM Functions
 * **RX or TX?** RX
 * **WHICH MODE?** All modes
 * **WHEN TO USE:** Hit the Mute button if you find inconvenient to just reduce the main radio volume.
-* **CAVEAT:** I really can't find much of use of this functionality, what to say caveats...
+* **CAVEAT:** I really can't find much of use of this functionality, what to say about caveats...
 
 # Page 8
 C4FM & Encoding functions
