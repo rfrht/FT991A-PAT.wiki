@@ -40,7 +40,7 @@ The TX9 signal causes the panadapter board to disconnect from the IF line during
 
 The signal is tapped from the Main Unit, and it causes the RF Switch to flip open, essentially disconnecting the SDR from the IF line during transmissions.
 
-This signal is tapped close to the 13.8V tap point. Thanks to [Ian M7WMT](https://www.qrz.com/db/M7WMT) for pointing it.
+This signal is tapped close to the 13.8V tap point and close/underneath a internal coaxial cable. Thanks to [Ian M7WMT](https://www.qrz.com/db/M7WMT) for [pointing it](https://github.com/rfrht/FT991A-PAT/issues/16).
 
 [![FT-991/A TX9 tap point ](https://user-images.githubusercontent.com/3044503/113495252-a6ee4280-94c6-11eb-875c-8ce383a69b07.png)](https://user-images.githubusercontent.com/3044503/113495252-a6ee4280-94c6-11eb-875c-8ce383a69b07.png)
 
