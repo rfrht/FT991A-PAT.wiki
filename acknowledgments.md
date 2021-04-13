@@ -12,6 +12,7 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [Trent Pierce](https://www.qrz.com/db/N5NXZ) for providing [FT-991 tap pictures](installation#ft-991-if) and the [heads up](https://forums.qrz.com/index.php?threads/ft-991-panadapter-and-hdsdr-huge-signal-at-tuned-frequency.703576/) on HupRF suggested tap point and its slew of problems.
 * [Seth Rhodes](https://www.qrz.com/db/KN4ZXN) for trying the project and running the extra mile: He actually [deployed an RSP1A](appendix-rsp1a) in his 991A instead of the RTL-SDR!
 * [Karl-Arne](https://www.qrz.com/db/SM0AOM) for the [BPF design](https://github.com/rfrht/FT991A-PAT/wiki/testing#band-pass-filter)
+* [Ian Penovich](https://www.qrz.com/db/M7WMT) for [pointing](https://github.com/rfrht/FT991A-PAT/issues/16) an incompatible TX9 tap point in Install Wiki
 
 ## THANK YOU!! \o/
 
