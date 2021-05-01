@@ -38,7 +38,7 @@ Front-End signal treatment
 * **RX or TX?** RX
 * **WHICH MODE?** All **except** FM & C4FM
 * **WHEN TO USE:** If you hear some repetitive clicking or something sounding like electric QRM, give NB a go!
-* **CAVEAT:** You can improve *significantly* the NB performance by tweaking the Configuration clauses `023`, `024` and `025`.This is also useful in SSB digital modes. And do not mistake with [DNR](#dnr).
+* **CAVEAT:** You can improve *significantly* the NB performance by tweaking the Configuration clauses `023`, `024` and `025`. Play with them until you get the maximum noise removal. This functionality is also useful in SSB digital modes. And do not mistake with [DNR](#dnr).
 
 ## AGC
 * **WHAT:** This is the Automatic Gain Control. Seriously, what's that? The AGC controls the gain (doh) of the receiving stage of your equipment. Let an example, you are having an contact with that hard to copy station and then all of sudden, you get some S9+ static crash - the signal goes away and takes some time so you can hear the station again. That's the AGC slowly recovering from the spike, gradually increasing the gain until it get to the signal. That's the `Slow` behaviour. Now, if your AGC is set to `Fast`, the AGC recovers way faster and you will get to the signal in a shorter time. However, the `Fast` tends to be uncomfortable in SSB phone when the participants have fair or better signal, getting back to the noise floor quickly and making noisier speech pauses/silence.
