@@ -114,7 +114,7 @@ Digital Signal Processing and filtering
 ## SHIFT
 * **WHAT:** The shift function "shifts" (doh again) your receiving bandpass to above or below (or left or right), removing either the bass or treble part of the signal depending to the direction that you set the shift - narrowing the received signal.
 * **AVAILABLE OPTIONS:** -1200 Hz to +1200 Hz.  `0` means no shift, disabled. Set with "Multi" encoder.
-* **RX or TX?** TX
+* **RX or TX?** RX
 * **WHICH MODE?** AM, SSB, CW
 * **WHEN TO USE:** The primary use is to defend from an adjacent signal over the lower or higher edge of your receiving signal. Use shift to dodge this interfering signal.
 * **CAVEAT:** This is also useful to make the receiving less tiring, irrespective of having or not an interfering signal - Try using Shift between `-600` and `-200` together with [DNR](#DNR) - I promise you will love it!
