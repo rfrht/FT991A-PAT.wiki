@@ -23,8 +23,10 @@ With the hot air, the IC is replaced in less than 5 minutes. Remember that this 
 
 *USB Controller and pins of interest - Hub Port 03*
 
+**WARNING:** this picture shows the `ENABLE` pin wired. It is NOT needed and not use in the current revision. Spare yourself the hassle of soldering it!!!
+
 ## Attaching terminals
-You WON'T want to run a cable straight off the new hub leads - These are **tiny** terminals and any minimal traction/stranding will immediately break the solder joint or even the chip's terminal. And making the repair harder and harder.
+You WON'T want to run a cable straight off the new hub leads - These are **tiny** terminals and any minimal traction/stranding will immediately break the solder joint or even the chip's terminal - it is FRAGILE. And making the repair harder and harder (you can see from my pics…)
 
 Instead, run a thin wire from each lead of interest and glue it on top of the chip. See below:
 
@@ -32,7 +34,9 @@ Instead, run a thin wire from each lead of interest and glue it on top of the ch
 
 *USB Controller and lead terminals - Hub Port 04*
 
-From here, make sure to **anchor** a thin wire somewhere else in the radio, so it **won't move** when you solder, move or work the cable's other side.
+**WARNING:** this picture shows the `ENABLE` pin wired. It is NOT needed and not use in the current revision. Spare yourself the hassle of soldering it!!!
+
+From here, make sure to **anchor** the wire somewhere else in the radio, so it **won't move** when you solder, move or work the cable's other side. Prefer a shielded cable.
 
 **IMPORTANT**. Take the opportunity and solder at the other end of the wire a 22 Ohm resistor, on both USBDP (+, white) and USBDM (-, green) wires. The SDR **won't be recognized** by the computer/USB Hub if you miss this resistor. 
 
