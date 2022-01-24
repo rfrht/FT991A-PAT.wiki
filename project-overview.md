@@ -7,7 +7,7 @@ No extra external wires, ports or drilling holes in the radio.
 
 There's a RF switch that either connects the IF signal to the amplifier (during RX), or isolate the amplifier (during TX). This is controlled by the `TX9` radio signal - When the radio enters the TX mode, this signal actuates the RF switch, by isolating the Panadapter/SDR board.
 
-[![Panadapter Block Diagram](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)](https://user-images.githubusercontent.com/3044503/85232658-03202400-b3d7-11ea-9f06-8c5defe82519.png)
+[![Panadapter Block Diagram](https://user-images.githubusercontent.com/3044503/150855252-528678f3-9ca6-4cb5-a6cf-576a5742bd4a.png)](https://user-images.githubusercontent.com/3044503/150855252-528678f3-9ca6-4cb5-a6cf-576a5742bd4a.png)
 
 *Panadapter Block Diagram and radio connections*
 
