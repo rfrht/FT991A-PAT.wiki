@@ -21,9 +21,11 @@ Coupled with a [rosin pen](https://www.digikey.com/product-detail/en/mg-chemical
 
 2. The Bill of Materials is provided in a format that contains Digikey's part number - Just upload the [BOM .CSV file](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/bom-ft991-panadapter.csv) to [Digi-key's shopping cart](https://www.digikey.com/ordering/ShoppingCart). It will load automagically in your shopping cart.
 
+    *A quick note*. Thanks to the IC shortage/electronic supply chain disruption, as of now it's been challenging to find the key ICs for this project: RF switch, transistors, voltage regulators. 
+
 Revision O - Lite Version currently costs $2 for PCB and around $14 for parts (before shipping & tax).
 
-Consider buying extra quantity of components in order to be able to fix any wrongdoing.
+Consider buying extra quantity of components in order to be able to fix any error/mistake.
 
 ![Panadapter Board FT-991 Revision O Lite board - top side](https://user-images.githubusercontent.com/3044503/85232894-38c60c80-b3d9-11ea-8f6c-947286e7b079.jpg)
 
@@ -40,11 +42,11 @@ Estimated effort: Around 1h-1h30 to solder the entire board.
 
 Some devices (all Q and D devices) are ESD-sensitive. So ensure that you have countermeasures against it, especially in low humidity environments.
 
-I also found (the hard way) that the El-Cheapo soldering iron that not only is not isolated, but it is also **hot on 5V** in its tip! So ensure to not have your board grounded when soldering it, otherwise you might zap the components.
+I also found (the hard way) that the El-Cheapo soldering iron that not only is not isolated, but it is also **hot on 5V** in its tip! So ensure to **not have** your board grounded when soldering it, otherwise you might zap the components.
 
 Another *pro-tip*: Ensure to have the CAD file opened nearby so you can check pin 1 layout from some ICs - It doesn't hurt to thave the Data Sheet of the ICs handy too.
 
-Last but not least, after finishing the board, do not skip the obvious testing: checking continuity, looking for shorts in close solderings and a dry run outside the radio checking for heating. The board should draw **no more than 10 mA** in the 13.8V supply line. Check for more information in the upcoming [testing](https://github.com/rfrht/FT991A-PAT/wiki/testing) section.
+Last but not least, after finishing the board, do not skip the obvious testing: checking continuity, looking for shorts in close solderings and a dry run outside the radio checking for heating (use your fingers, you should have **no** heated components). The board should draw **no more than 10 mA** in the 13.8V supply line. Check for more information in the upcoming [testing](https://github.com/rfrht/FT991A-PAT/wiki/testing) section.
 
 Do yourself this favour.
 
