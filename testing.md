@@ -15,17 +15,24 @@ The MC78L09A provides max. 100 mA when regulating from 13.8V to 9V - And the NCP
 *Revision I Board Current Draw Test*
 
 # RF Performance
-The panadapter Lite board provides around 1.3 dB gain around 69.450 MHz - which is a significant gain above the previous versions.
+### Board gain
+The panadapter board provides around 1.55 dB gain around 69.450 MHz:
 
-[![FT-991A Panadapter RF Gain](https://user-images.githubusercontent.com/3044503/85223596-70fa2a80-b39a-11ea-8495-4aaf66739f54.png)](https://user-images.githubusercontent.com/3044503/85223596-70fa2a80-b39a-11ea-8495-4aaf66739f54.png)
+[![FT-991A Panadapter RF Gain](https://user-images.githubusercontent.com/3044503/151600513-25a9e716-3c87-41f2-bde4-d67e7685adba.png)](https://user-images.githubusercontent.com/3044503/151600513-25a9e716-3c87-41f2-bde4-d67e7685adba.png)
 
-*FT-991A Panadapter RF Gain - Revision O, Light version*
+*FT-991A Panadapter RF Gain - Revision R, Full version*
 
-The below chart depicts the isolation level between the SDR output and the IF Tap point when the `TX9` signal goes high. This chart was obtained while enabling `TX9` signal during the VNA sweep.
+### Isolation
+The below chart depicts the isolation level between the SDR output and the IF Tap point when the `TX9` signal goes high. This chart was obtained while enabling `TX9` signal during the VNA sweep. The chart is erratic due to the lack of VNA dynamic range - yet providing a hefty ~ -60 dB signal isolation.
 
-[![FT-991A Panadapter RF Isolation. Revision O, Light Version](https://user-images.githubusercontent.com/3044503/85223600-72c3ee00-b39a-11ea-8519-c22674ebebef.png)](https://user-images.githubusercontent.com/3044503/85223600-72c3ee00-b39a-11ea-8519-c22674ebebef.png)
+[![FT-991A Panadapter RF Isolation. Revision R, Full Version](https://user-images.githubusercontent.com/3044503/151600928-42bcc626-6379-4572-97af-f4a672cf0961.png)](https://user-images.githubusercontent.com/3044503/151600928-42bcc626-6379-4572-97af-f4a672cf0961.png)
 
-*FT-991A Panadapter RF Isolation. Revision O, Light Version*
+### Insertion Loss
+This is the board insertion at the input level loss when the TX9 signal (or `DIS` in full version) is on:
+
+[![FT-991A Panadapter Insertion Loss. Revision R, Full Version](https://user-images.githubusercontent.com/3044503/151601237-bb666e4e-48f3-42f7-9a67-fbacfc43a262.png)](https://user-images.githubusercontent.com/3044503/151601237-bb666e4e-48f3-42f7-9a67-fbacfc43a262.png)
+
+*FT-991A Panadapter Insertion Loss. Revision R, Full Version*
 
 ## Previous versions gain figures
 
@@ -39,7 +46,7 @@ This is the gain figure from Revision I board, using [J310](https://www.digikey.
 
 #### BFS17 Gain
 
-Starting Revision N, I have removed the original G4HUP LPF. That caused to move the needle from a -11.3 dB gain (well, loss :-P), to some actual gain:
+Starting in Revision N, I have removed the original G4HUP LPF. That caused to move the needle from a -11.3 dB gain (well, loss :-P), to some actual gain:
 
 [![Revision N Gain Figures - BFS17](https://rf3.org:8443/q/pat-991a/gain-rev-n-bfs17.png)](https://rf3.org:8443/q/pat-991a/gain-rev-n-bfs17.png)
 
@@ -59,44 +66,35 @@ So here is the result:
 
 We moved the needle from 0.7 to 0.8 dB - 13% more gain (in dB), yay! 
 
-### Passthrough
+### What does that means in the end?
 
-Revision O **Full** Board also sports a *passthrough* mode, moving the signal straight from the tap to the SDR, bypassing amplifiers and stuff. Notice that this mode taps (splits) the signal, weakening your radio reception. -3dB loss, right off the bat. The below chart depicts the panadapter board insertion loss - from the IF tap port to the SDR port, in Passhtrough mode.
+In revision I, I had to make a lot of use of the SDR's internal amplifier, and I found around 9 dB of gain to be the sweet spot. With Rev. R, I just use 1 dB of gain from the SDR, leaving plenty of room (and less noise) to work weaker signals.
 
-[![Panadapter Insertion Loss](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)](https://rf3.org:8443/q/pat-991a/panadapter-insertion-loss.png)
-
-*Passthrough Insertion Loss Figures. Frequency of Interest in the blue vertical line.*
-
-At 69.450 MHz I got around -2.5 dB gain (well, loss :-P)
-
-## What does that means in the end?
-
-In revision I, I had to make a lot of use of the SDR's internal amplifier, and I found around 9 dB of gain to be the sweet spot. With Rev. O, I just use 1 dB of gain from the SDR, leaving plenty of room (and less noise) to work weaker signals.
-
-From -2.5 dB in Passthrough mode to 0.8 dB with amplifier, we have 3.3 dB of net gain provided by the amplifiers.
+Over the course of the revisions, by removing unneeded components, testing new boards, PCB tracks, component placement and optimization, we started with -13 dB in Rev. I to +1.55 dB in Rev. R.
 
 ![SDR Gain Configuration](https://rf3.org:8443/q/pat-991a/sdr-gain-configuration.png)
 
 *SDR Gain Configuration*
 
-## Band-Pass Filter
-In Revision O Full Version, [Karl-Arne](https://www.qrz.com/db/SM0AOM) [helped me design](https://forums.qrz.com/index.php?threads/filter-design-help.671664/page-2) a tentatively 3 MHz wide 69.450 MHz BPF - after a [botched](https://github.com/rfrht/FT991A-PAT/wiki/testing/26bec48227a0cf7ab6ffdc0ff33cf839735a2ec3#band-pass-filter) first attempt building this filter.
+# Full Version Extras
 
-Considering the intricacies of such filter, to my surprise we got a near-hit in the filter!
+### Passthrough
+The **Full Version** Board also sports a *passthrough* mode, moving the signal straight from the tap to the SDR, bypassing amplifiers and stuff. Notice that this mode taps (splits) the signal, weakening your radio reception. -3dB loss, right off the bat. The below chart depicts the panadapter board insertion loss - from the IF tap port to the SDR port, in Passhtrough mode.
 
-While originally we [projected the filter center frequency around 69.5 MHz](https://user-images.githubusercontent.com/3044503/85908507-af08ab80-b7eb-11ea-8404-67eba5e752c5.png), I got a fully working BPF centered at 67 MHz and around 2 MHz wide - only a 2.5 MHz miss! <grins>
+[![Insertion Loss in Passthrough mode](https://user-images.githubusercontent.com/3044503/151601623-44f5b433-4b54-4ba7-9b66-af5cf721ea91.png)](https://user-images.githubusercontent.com/3044503/151601623-44f5b433-4b54-4ba7-9b66-af5cf721ea91.png)
 
-[![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)](https://user-images.githubusercontent.com/3044503/85224027-c08e2580-b39d-11ea-91a8-aa051b744e31.png)
+*Insertion Loss in Passthrough mode*
 
-*Revision O Full Version Band-Pass Filter - With amplifier*
+At 69.450 MHz I got around -2.25 dB gain.
 
-The linearity improves a lot if you disable the amplifier and put the board in Bypass mode:
+### Band-Pass Filter
+After a [botched](https://github.com/rfrht/FT991A-PAT/wiki/testing/26bec48227a0cf7ab6ffdc0ff33cf839735a2ec3#band-pass-filter) first attempt to build a tentatively 3 MHz wide 69.450 MHz BPF, [Karl-Arne](https://www.qrz.com/db/SM0AOM) [helped me design](https://forums.qrz.com/index.php?threads/filter-design-help.671664/page-2) this filter - The proper way.
 
-[![Panadapter Revision O Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/85224028-c1bf5280-b39d-11ea-8fa9-9a3cd1ac49c6.png)](https://user-images.githubusercontent.com/3044503/85224028-c1bf5280-b39d-11ea-8fa9-9a3cd1ac49c6.png)
+While originally we [projected the filter center frequency around 69.5 MHz](https://user-images.githubusercontent.com/3044503/85908507-af08ab80-b7eb-11ea-8404-67eba5e752c5.png), I got a fully working BPF centered at 70 MHz and around 2 MHz wide!
 
-*Revision O Full Version Band-Pass Filter - Without amplifier*
+[![Panadapter Revision R Full Version Band-Pass Filter - With amplifier](https://user-images.githubusercontent.com/3044503/151602950-2c078e5a-4d14-40eb-adf5-a8820bb8fc41.png)](https://user-images.githubusercontent.com/3044503/151602950-2c078e5a-4d14-40eb-adf5-a8820bb8fc41.png)
 
-By playing with component values in LTSpice, I found that changing the 62 pF caps to 56 pF might do the trick - at least in LTSpice I got the [BPF skewed towards higher frequencies](https://user-images.githubusercontent.com/3044503/85908693-7cab7e00-b7ec-11ea-8107-274c6a912918.png). Will test it in the coming months.
+*Revision R Full Version Band-Pass Filter - With amplifier*
 
 Tips hat to Karl-Arne - **Thank you**.
 
