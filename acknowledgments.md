@@ -13,6 +13,7 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [Seth Rhodes (NK4ZXN)](https://www.qrz.com/db/KN4ZXN) for trying the project and running the extra mile: He actually [deployed an RSP1A](appendix-rsp1a) in his 991A instead of the RTL-SDR!
 * [Karl-Arne (SM0AOM)](https://www.qrz.com/db/SM0AOM) for the [BPF design](https://github.com/rfrht/FT991A-PAT/wiki/testing#band-pass-filter)
 * [Ian Penovich (M7WMT)](https://www.qrz.com/db/M7WMT) for [pointing](https://github.com/rfrht/FT991A-PAT/issues/16) an incompatible TX9 tap point in Install Wiki
+* [Feng Zhao (BG0AUB)](https://www.qrz.com/db/BG0AUB) for tickling my mind on [insertion loss](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss)
 
 ## THANK YOU!! \o/
 
