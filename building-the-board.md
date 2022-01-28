@@ -25,15 +25,15 @@ Coupled with a [rosin pen](https://www.digikey.com/product-detail/en/mg-chemical
 
 Revision O - Lite Version currently costs $2 for PCB and around $14 for parts (before shipping & tax).
 
-Consider buying extra quantity of components in order to be able to fix any error/mistake.
+Consider buying extra quantity of components in order to account for any error/mistake.
 
-![Panadapter Board FT-991 Revision O Lite board - top side](https://user-images.githubusercontent.com/3044503/85232894-38c60c80-b3d9-11ea-8f6c-947286e7b079.jpg)
+![Panadapter Board FT-991 Revision Q Lite board - top side](https://user-images.githubusercontent.com/3044503/151598723-8a4b613b-85b3-41ac-93d6-ef4ec3f63ec6.jpeg)
 
-*Revision O Lite Version unpopulated board - top side*
+*Revision Q Lite Version unpopulated board - top side*
 
-![Panadapter Board FT-991 Revision O Lite board - bottom side](https://user-images.githubusercontent.com/3044503/85232892-3663b280-b3d9-11ea-985d-51dca8d7ff63.jpg)
+![Panadapter Board FT-991 Revision Q Lite board - bottom side](https://user-images.githubusercontent.com/3044503/151598800-496fc705-c70a-46c0-8d34-ea440458808d.jpeg)
 
-*Revision O Lite Version - bottom side*
+*Revision Q Lite Version - bottom side*
 
 ## Assembling the board
 
@@ -42,20 +42,20 @@ Estimated effort: Around 1h-1h30 to solder the entire board.
 
 Some devices (all Q and D devices) are ESD-sensitive. So ensure that you have countermeasures against it, especially in low humidity environments.
 
-I also found (the hard way) that the El-Cheapo soldering iron that not only is not isolated, but it is also **hot on 5V** in its tip! So ensure to **not have** your board grounded when soldering it, otherwise you might zap the components.
+I also found (the hard way) that the El-Cheapo soldering iron that not only is not isolated, but it is also **hot on 5V** in its tip! So ensure to **not have** your board grounded when soldering it, otherwise you might zap the components. You can mitigate it by using a powerbank - since different ground references, it renders the iron essentially isolated.
 
-Another *pro-tip*: Ensure to have the CAD file opened nearby so you can check pin 1 layout from some ICs - It doesn't hurt to thave the Data Sheet of the ICs handy too.
+Another *pro-tip*: Start soldering the small parts, like the RF switch, the transistors, 0805 capacitors, then move to the larger parts.
 
 Last but not least, after finishing the board, do not skip the obvious testing: checking continuity, looking for shorts in close solderings and a dry run outside the radio checking for heating (use your fingers, you should have **no** heated components). The board should draw **no more than 10 mA** in the 13.8V supply line. Check for more information in the upcoming [testing](https://github.com/rfrht/FT991A-PAT/wiki/testing) section.
 
-Do yourself this favour.
+Do yourself this favor.
 
 ## Finished board
 
 Look ma, no hands!
 
-![Revision O - Lite fully assembled board - bottom side](https://user-images.githubusercontent.com/3044503/85232888-32d02b80-b3d9-11ea-9ec0-6748dcaf4b3d.jpg)
+![Revision R - Full fully assembled board - bottom side](https://user-images.githubusercontent.com/3044503/151598916-a67a61e1-e25f-45a6-b920-8d41547c6e24.JPG)
 
-*Revision O - Lite fully assembled board - bottom side*
+*Revision R, **Full version** - fully assembled board - bottom side*
 
 ## [05 - Testing](https://github.com/rfrht/FT991A-PAT/wiki/testing)
