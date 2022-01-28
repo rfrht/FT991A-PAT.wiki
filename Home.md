@@ -1,6 +1,6 @@
 ﻿# FT-991/A Panadapter - Documentation and Instructions
 
-**These pictures and instructions are for Board Revision: P, Lite Version**
+**Pictures and instructions for the latest current revision, Light version, except when noted**
 
 *Full Version board features and notes are included along documentation.*
 
