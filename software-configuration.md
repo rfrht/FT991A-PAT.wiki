@@ -2,7 +2,7 @@
 [Here](https://people.redhat.com/rfreire/panadapter-final-test.mov).
 
 # Software Configuration
-In my setup, I use the HDSDR SDR Software, [RTL-SDR ExtIO](https://www.youtube.com/watch?v=fVT5RwDCwLA) and OmniRig.
+In my setup, I use the [HDSDR](https://www.hdsdr.de/) SDR Software, [RTL-SDR ExtIO](https://www.youtube.com/watch?v=fVT5RwDCwLA) and [OmniRig](http://www.dxatlas.com/omnirig/).
 
 The following configurations were made:
 
