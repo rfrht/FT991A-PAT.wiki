@@ -7,7 +7,7 @@ The IF signal is tapped from the Scope Unit output (right after the RF switch pr
 
 *Radio Block Diagram and Tap point*
 
-In order to [disrupt the IF signal to a minimum](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss), the signal is tapped by a J310 FET, and subsequently fed to a 2SC5086 low noise amplifier, which generates the signal to be sent to the SDR.
+In order to [disrupt the IF signal to a minimum](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss), the signal is tapped by a J310 FET, and subsequently fed to a ~~2SC5086~~ (EOLed, using BFR193 effective [Revision S](https://github.com/rfrht/FT991A-PAT/tree/Rev-S-Lite)) low noise amplifier, which generates the signal to be sent to the SDR.
 
 The board has provisions to only tap the signal when the radio is not transmitting, using the `TX9` signal from the Radio. As soon the `TX9` signal is present, the RF switch isolates the SDR, avoiding potentially strong signals that could damage your SDR.
 
