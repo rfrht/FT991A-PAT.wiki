@@ -21,7 +21,9 @@ This is by far the simplest and least intrusive design. Actually, this was my fi
 * The cable might radiate RF inside the radio (*)
 * Needs choking in the FI cable (*)
 
-(*) - These can be mitigated if you attach an [SMA flange connector](https://www.google.com/search?client=firefox-b-d&q=sma+connector+flange) to your radio chassis - but I'm positive that would break some hearts.
+(*) - These can be mitigated if you attach an [SMA flange connector](https://www.google.com/search?client=firefox-b-d&q=sma+connector+flange) to your radio chassis. Just like [Andreas DM7AK](https://www.qrz.com/db/DM7AK) did:
+
+![FT991_final-port](https://user-images.githubusercontent.com/3044503/165001539-bda63640-43b0-4767-a5fe-63683c4c5659.jpg)
 
 ## 2. Panadapter and SDR in the radio, external USB connection
 ![FT-991/A - SDR lodged inside the radio, SDR's USB cable coming out of the radio. Notice the 1-wind clip-on ferrite choke.](https://rf3.org:8443/q/pat-991a/ft991a-sdr-external-usb.jpg)
