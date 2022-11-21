@@ -15,6 +15,7 @@ This board would not be possible with the help of many GREAT persons. A special 
 * [Ian Penovich (M7WMT)](https://www.qrz.com/db/M7WMT) for [pointing](https://github.com/rfrht/FT991A-PAT/issues/16) an incompatible TX9 tap point in Install Wiki
 * [Feng Zhao (BG0AUB)](https://www.qrz.com/db/BG0AUB) for tickling my mind on [insertion loss](https://github.com/rfrht/FT991A-PAT/wiki/appendix-panadapter-insertion-loss)
 * [Andreas Köhler (DM7AB)](https://www.qrz.com/db/DM7AB) for also giving it a try and other than providing crisp pictures on his RF tap spot for the 991 (non-A), was also kind enough to provide [VNA test results](https://user-images.githubusercontent.com/3044503/165001334-bbee61b0-44bb-49aa-bf14-ebc486745b0f.png) and picture for his [flange mount](https://user-images.githubusercontent.com/3044503/165001539-bda63640-43b0-4767-a5fe-63683c4c5659.jpg)
+* The fine [r/rfelectronics](https://www.reddit.com/r/rfelectronics/) community, for [helping me understand](https://www.reddit.com/r/rfelectronics/comments/yzsyzt/help_choosing_a_transistor/) important factors to take into account when selecting a transistor in a design
 
 ## THANK YOU!! \o/
 
