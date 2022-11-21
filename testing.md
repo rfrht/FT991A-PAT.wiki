@@ -88,7 +88,7 @@ The **Full Version** Board also sports a *passthrough* mode, moving the signal s
 At 69.450 MHz I got around -2.25 dB gain.
 
 ### Band-Pass Filter
-After a [botched](https://github.com/rfrht/FT991A-PAT/wiki/testing/26bec48227a0cf7ab6ffdc0ff33cf839735a2ec3#band-pass-filter) first attempt to build a tentatively 3 MHz wide 69.450 MHz BPF, [Karl-Arne](https://www.qrz.com/db/SM0AOM) [helped me design](https://forums.qrz.com/index.php?threads/filter-design-help.671664/page-2) this filter - The proper way.
+After a [botched](https://github.com/rfrht/FT991A-PAT/wiki/testing/26bec48227a0cf7ab6ffdc0ff33cf839735a2ec3#band-pass-filter) first attempt to build a tentatively 3 MHz wide 69.450 MHz BPF, [Karl-Arne](https://www.qrz.com/db/SM0AOM) helped me designthis filter - The proper way ([page 1](https://github.com/rfrht/FT991A-PAT/files/10057441/sm0aom-filter-p1.pdf), [page 2](https://github.com/rfrht/FT991A-PAT/files/10057442/sm0aom-filter-p2.pdf)).
 
 While originally we [projected the filter center frequency around 69.5 MHz](https://user-images.githubusercontent.com/3044503/85908507-af08ab80-b7eb-11ea-8404-67eba5e752c5.png), I got a fully working BPF centered at 70 MHz and around 2 MHz wide!
 
