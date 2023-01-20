@@ -123,9 +123,9 @@ Digital Signal Processing and filtering
 * **WHAT:** Changes the receiving Audio/signal Bandpass. The larger, more detailed (or full, or rich, or heavy) the audio (and more interference too); the narrow, less detail, more strong on mid-level tones (and less interference) too.
 * **AVAILABLE OPTIONS:** Varies with each mode. For example sake, in SSB in [Narrow](#narwide) mode goes from 200-1800 Hz, while in [Wide](#narwide) the bandpass goes from 1800-3200 Hz. Use with "Multi" encoder.
 * **RX or TX?** RX
-* **WHICH MODE?** SSB, CW, RRY/PSK
+* **WHICH MODE?** SSB, CW, RTTY/PSK
 * **WHEN TO USE:** If you are receiving strong phone signals, you will want it as wide as possible. When working that challenging signal, move it to narrow and set a according bandwidth to the minimum copyable signal.
-* **CAVEAT:** In CW mode you will want it as narrow as possible.
+* **CAVEAT:** In SSB phone, in order to dodge some lateral signal interferring with your signal of interest, you can set the width as narrow as `1500 Hz` - and compensate with [SHIFT](#shift) set to `-400`. In CW mode you will want it as narrow as *possible*.
 
 # Page 3
 Miscellaneous 
