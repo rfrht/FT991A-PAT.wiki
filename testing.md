@@ -13,21 +13,19 @@ Moving along, check the `sw` test pad - that's the the RF switch control. You sh
 
 Next step, use your VNA as a signal generator (it generates a signal when running its sweeps) at, say 30 MHz, for example (this is the max. frequency that some antenna testers can do and older 'scopes can view too).
 
-[![Testing the panadapter](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)
+[![Testing the panadapter](https://github.com/user-attachments/assets/8209a773-044c-4531-9a85-e1e2381ea0d8)](https://github.com/user-attachments/assets/8209a773-044c-4531-9a85-e1e2381ea0d8)
 
+*Revision U - Lite in Debug Mode. Click to enlarge*
 
+If you have a oscilloscope - use the [probe tip ground spring](https://electronics.stackexchange.com/questions/491355/oscilloscope-probe-points), in order to provide a way cleaner output to your Oscilloscope. Use the ground plane holes to anchor the coil. Use the scale around 200 mV in your scope.
 
-*The Revision O - Lite in Debug Mode. Click to enlarge*
+The 1000 pF caps are your friends - They easy to identify, access and are only involved in RF stages. Inject the signal in the `IF_IN` port and follow it in the first 1000 pF cap, before the RF switch - you should have a strong signal here. That's your reality check. If it is not, you have a problem with your U.FL connector or the signal generator.
 
-If you have it - use the [probe tip ground spring](https://electronics.stackexchange.com/questions/491355/oscilloscope-probe-points), in order to provide a way cleaner output to your Oscilloscope. Use the ground plane holes to anchor the coil. Use the scale around 200 mV in your scope.
+So, sanity check done - got the signal, start following it. Start with the 1000 pF cap right after the IF port. Then, the cap right after the RF switch.
 
-The 1 nF caps are your friends - They are large, easy to identify, access and are only involved in RF stages. Inject the signal in the `IF_IN` port and follow it in the first 1 nF cap, before the RF switch - you should have a strong signal here. That's your reality check. If it is not, you have a problem with your UMCC connector or the signal generator.
+To test the J310, remove the 1K resistor near the NCP553 regulator - And then test the left side of the 1000 pF cap between the 2SC5086 and the J310. If you have signal at the left side of the cap, it's your BFR193 soldering. Happened to me, a number of times.
 
-So, sanity check done - got the signal, start following it. Start with the 1nF right after the IF port. Then, the 1 nF after the RF switch.
-
-To test the J310, remove the 1K resistor near the NCP553 regulator - And then test the left side of the 1 nF between the 2SC5086 and the J310. If you have signal at the left side of the cap, it's your 2SC5086 soldering. Happened to me, twice.
-
-After you got this working, then try the upper side of the 1 nF next to the 100R - that's the final DC isolation prior to the SDR out.
+After you got this working, then try the upper side of the 1000 pF cap next to the 82 nH inductor - that's the final DC isolation prior to the SDR out.
 
 ## Performance
 
@@ -47,9 +45,11 @@ The MC78L09A provides max. 100 mA when regulating from 13.8V to 9V - And the NCP
 
 # RF Performance
 ### Board gain
-The panadapter board provides around 1.55 dB gain around 69.450 MHz:
+The panadapter board provides around 7 dB gain around 69.450 MHz:
 
-*FT-991A Panadapter RF Gain - Revision R, Full version*
+[![Panadapter, Version U Lite - Gain figures](https://github.com/user-attachments/assets/64b0b9f8-5bce-48fb-9119-18461b5b6cf5)](https://github.com/user-attachments/assets/64b0b9f8-5bce-48fb-9119-18461b5b6cf5)
+
+*FT-991A Panadapter RF Gain - Revision U, Lite version*
 
 ### Isolation
 The below chart depicts the isolation level between the SDR output and the IF Tap point when the `TX9` signal goes high. This chart was obtained while enabling `TX9` signal during the VNA sweep. The chart is erratic due to the lack of VNA dynamic range - yet providing a hefty ~ -60 dB signal isolation.
