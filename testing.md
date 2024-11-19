@@ -54,7 +54,7 @@ The panadapter board provides around 7 dB gain around 69.450 MHz:
 ### Isolation
 The below chart depicts the isolation level between the SDR output and the IF Tap point when the `TX9` signal goes high. This chart was obtained while enabling `TX9` signal during the VNA sweep. The chart is erratic due to the lack of VNA dynamic range - yet providing a hefty ~ -60 dB signal isolation.
 
-[![FT-991A Panadapter RF Isolation. Revision R, Full Version](https://user-images.githubusercontent.com/3044503/151600928-42bcc626-6379-4572-97af-f4a672cf0961.png)](https://user-images.githubusercontent.com/3044503/151600928-42bcc626-6379-4572-97af-f4a672cf0961.png)
+[![FT-991A Panadapter RF Isolation. Revision R, Full Version](https://github.com/user-attachments/assets/fbbaf9c3-59a9-44cf-a20e-3b5b6528cbce)](https://github.com/user-attachments/assets/fbbaf9c3-59a9-44cf-a20e-3b5b6528cbce)
 
 ### Insertion Loss
 This is the board insertion at the input level loss when the TX9 signal (or `DIS` in full version) is on:
