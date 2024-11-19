@@ -1,5 +1,36 @@
 # Testing
 
+## Troubleshooting
+If your board does not work right off the bat, do not panic. It happens - yes!
+
+In my case, it was because of forgetting entirely to solder the other side of a component, wrong orientation, shorts, insufficient soldering.
+
+How to track the problem?
+
+Start with the basics - Power. Do you have power at the fuse input and output? And the 9V pad? And the 3V pad?
+
+Moving along, check the `sw` test pad - that's the the RF switch control. You should have no voltage in that line during RX mode. Conversely, it is expected to have around 3V in that test pad when 9V is applied in the `TX9` test pad.
+
+Next step, use your VNA as a signal generator (it generates a signal when running its sweeps) at, say 30 MHz, for example (this is the max. frequency that some antenna testers can do and older 'scopes can view too).
+
+[![Testing the panadapter](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)
+
+
+
+*The Revision O - Lite in Debug Mode. Click to enlarge*
+
+If you have it - use the [probe tip ground spring](https://electronics.stackexchange.com/questions/491355/oscilloscope-probe-points), in order to provide a way cleaner output to your Oscilloscope. Use the ground plane holes to anchor the coil. Use the scale around 200 mV in your scope.
+
+The 1 nF caps are your friends - They are large, easy to identify, access and are only involved in RF stages. Inject the signal in the `IF_IN` port and follow it in the first 1 nF cap, before the RF switch - you should have a strong signal here. That's your reality check. If it is not, you have a problem with your UMCC connector or the signal generator.
+
+So, sanity check done - got the signal, start following it. Start with the 1nF right after the IF port. Then, the 1 nF after the RF switch.
+
+To test the J310, remove the 1K resistor near the NCP553 regulator - And then test the left side of the 1 nF between the 2SC5086 and the J310. If you have signal at the left side of the cap, it's your 2SC5086 soldering. Happened to me, twice.
+
+After you got this working, then try the upper side of the 1 nF next to the 100R - that's the final DC isolation prior to the SDR out.
+
+## Performance
+
 Prior to integrate the panadapter with the radio, besides the obvious [testing](https://rf3.org:8443/q/pat-991a/testing.jpg), I wanted to compare how did the new board performed against the initial Revision I board.
 
 And here are the results!
@@ -18,8 +49,6 @@ The MC78L09A provides max. 100 mA when regulating from 13.8V to 9V - And the NCP
 ### Board gain
 The panadapter board provides around 1.55 dB gain around 69.450 MHz:
 
-[![FT-991A Panadapter RF Gain](https://user-images.githubusercontent.com/3044503/151600513-25a9e716-3c87-41f2-bde4-d67e7685adba.png)](https://user-images.githubusercontent.com/3044503/151600513-25a9e716-3c87-41f2-bde4-d67e7685adba.png)
-
 *FT-991A Panadapter RF Gain - Revision R, Full version*
 
 ### Isolation
@@ -35,7 +64,7 @@ This is the board insertion at the input level loss when the TX9 signal (or `DIS
 *FT-991A Panadapter Insertion Loss. Revision R, Full Version*
 
 ## Previous versions gain figures
-
+#### BFS17 Gain
 [Revision I](https://github.com/rfrht/FT991A-PAT/tree/1229923e65076e3270b55f3ed081959d502874ed) board used G4HUP's LPF design, rolling down around 80-90 MHz. This design was used up to [Revision K](https://github.com/rfrht/FT991A-PAT/tree/f8704b47d58688ad61490a2bbd6183fa44a0cda4).
 
 This is the gain figure from Revision I board, using [J310](https://www.digikey.com/product-detail/en/MMBFJ310/MMBFJ310CT-ND/2053134/?itemSeq=294282414) in tandem with [BFS17](https://www.digikey.com/product-detail/en/0/BFS17PE6327HTSA1CT-ND) and G4HUP's LPF:
@@ -43,8 +72,6 @@ This is the gain figure from Revision I board, using [J310](https://www.digikey.
 [![Revision I Gain](https://rf3.org:8443/q/pat-991a/gain-rev-i.png)](https://rf3.org:8443/q/pat-991a/gain-rev-i.png)
 
 *Revision I gain figures. Frequency of interest in the blue vertical line.*
-
-#### BFS17 Gain
 
 Starting in Revision N, I have removed the original G4HUP LPF. That caused to move the needle from a -11.3 dB gain (well, loss :-P), to some actual gain:
 
@@ -55,7 +82,6 @@ Starting in Revision N, I have removed the original G4HUP LPF. That caused to mo
 W00t: 0.7 dB of gain - A lot of improvement when comparing with the previous design!
 
 #### 2SC5086 Gain
-
 Remember, BFS17 was the low noise amplifier in use in the original design by OE2DOR. However, I tried my luck (and my eyes, because it is TINY) with a [2SC5086](https://www.digikey.com/products/en/discrete-semiconductor-products/transistors-bipolar-bjt-rf/283?k=2SC5086&k=&pkeyword=2SC5086&sv=0&pv7=2&pv1989=0&sf=0&quantity=&ColumnSort=0&page=1&stock=1&pageSize=25) LNA instead of BFS17.
 
 So here is the result:
@@ -64,13 +90,17 @@ So here is the result:
 
 *Revision N and 2SC5086 LNA - Frequency of interest in the blue vertical line.*
 
-We moved the needle from 0.7 to 0.8 dB - 13% more gain (in dB), yay! 
+We moved the needle from 0.7 to 0.8 dB - Not a lot of gain. Then I revamped the board circuits, with several incremental improvements. This is how it looked on the last revision based on 2SC5086:
+
+[![FT-991A Panadapter RF Gain](https://user-images.githubusercontent.com/3044503/151600513-25a9e716-3c87-41f2-bde4-d67e7685adba.png)](https://user-images.githubusercontent.com/3044503/151600513-25a9e716-3c87-41f2-bde4-d67e7685adba.png)
+
+*[Revision R](https://github.com/rfrht/FT991A-PAT/tree/Rev-R-Lite) gain figures* 
 
 ### What does that means in the end?
 
-In revision I, I had to make a lot of use of the SDR's internal amplifier, and I found around 9 dB of gain to be the sweet spot. With Rev. R, I just use 1 dB of gain from the SDR, leaving plenty of room (and less noise) to work weaker signals.
+Over the course of the revisions, by removing unneeded components, testing new boards, PCB tracks, component placement and optimization, we jumped from -13 dB in Rev. I to 7 dB+ in Rev. U.
 
-Over the course of the revisions, by removing unneeded components, testing new boards, PCB tracks, component placement and optimization, we started with -13 dB in Rev. I to +1.55 dB in Rev. R.
+In revision I, I had to make a lot of use of the SDR's internal amplifier, and I found around 9 dB of gain to be the sweet spot. With Rev. R, I just use 1 dB of gain from the SDR, leaving plenty of room (and less noise) to work weaker signals.
 
 ![SDR Gain Configuration](https://rf3.org:8443/q/pat-991a/sdr-gain-configuration.png)
 
@@ -97,32 +127,5 @@ While originally we [projected the filter center frequency around 69.5 MHz](http
 *Revision R Full Version Band-Pass Filter - With amplifier*
 
 Tips hat to Karl-Arne - **Thank you**.
-
-## Troubleshooting
-If your board does not work right off the bat, do not panic. It happens - yes!
-
-In my case, it was because of forgetting entirely to solder the other side of a component, wrong orientation, shorts, insufficient soldering.
-
-How to track the problem?
-
-Start with the basics - Power. Ensure that you have 3V in the NCP553 regulator - if you got voltage, that automatically implies that you have 13.8V and 9V a-ok. From Revision P Onwards there are test points for 3V and 9V lines.
-
-Still on basic trobleshooting, check the `sw` test pad - that's the the RF switch control. You should have no voltage in that line during RX mode. Conversely, it is expected to have around 3V in that test pad when 9V is applied in the `TX9` test pad.
-
-Next step, use your VNA as a signal generator (it generates a signal when sweeping for VSWR) at, say 30 MHz, for example (this is the max. frequency that some antenna testers can do and older 'scopes can view too).
-
-[![Testing the panadapter](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)](https://raw.githubusercontent.com/rfrht/FT991A-PAT/master/Design/dut.jpg)
-
-*The Revision O - Lite in Debug Mode. Click to enlarge*
-
-If you have it - use the [probe tip ground spring](https://electronics.stackexchange.com/questions/491355/oscilloscope-probe-points), in order to provide a way cleaner output to your Oscilloscope. Use the ground plane holes to anchor the coil. Use the scale around 200 mV in your scope.
-
-The 1 nF caps are your friends - They are large, easy to identify, access and are only involved in RF stages. Inject the signal in the `IF_IN` port and follow it in the first 1 nF cap, before the RF switch - you should have a strong signal here. That's your reality check. If it is not, you have a problem with your UMCC connector or the signal generator.
-
-So, sanity check done - got the signal, start following it. Start with the 1nF right after the IF port. Then, the 1 nF after the RF switch.
-
-To test the J310, remove the 1K resistor near the NCP553 regulator - And then test the left side of the 1 nF between the 2SC5086 and the J310. If you have signal at the left side of the cap, it's your 2SC5086 soldering. Happened to me, twice.
-
-After you got this working, then try the upper side of the 1 nF next to the 100R - that's the final DC isolation prior to the SDR out.
 
 ## [06 - Main Unit USB Controller Replacement](https://github.com/rfrht/FT991A-PAT/wiki/usb-controller-replacement)
